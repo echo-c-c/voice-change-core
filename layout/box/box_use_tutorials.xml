@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<Include source="x_common_styles" />
+	<TVerticalLayout childalign="center" childvalign="vcenter">
+		<TLabel text="使用教程" autocalcwidth="true" style="tv_main_16"/>
+	</TVerticalLayout>
+</Window>

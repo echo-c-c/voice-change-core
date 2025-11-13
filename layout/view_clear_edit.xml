@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<HorizontalLayout childvalign="vcenter" childpadding="10" inset="12,2,10,2">
+		<Control name="xx_edit_icon" width="26" height="26" bkimage="drawable/icon_search.png"/>
+		<Edit name="xx_edit_content" font="20" resourcetext="true" bkcolor="#00000000" nativebkcolor="#00000000" textcolor="#FF3D3F52" tipvaluecolor="#FF94919E"/>
+		<HorizontalLayout width="24" childvalign="vcenter">
+			<Button name="xx_edit_clear" cursor="hand" width="24" height="24" visible="false" bkimage="drawable/icon_text_delete.png"/>
+		</HorizontalLayout>
+	</HorizontalLayout>
+</Window>

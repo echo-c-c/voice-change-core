@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="304, 304" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout bkimage="file='drawable/bg_ffffff_r15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_r15.png' corner='15,15,15,15'" >
+		<VerticalLayout width="172" height="172" padding="66,42,66,0">
+			<CircleProgress name="curProgressLabel" height="172" width="172" circlewidth="10" min="1" max="100" value="33" bgcolor="#3394919E" fgcolor="#ff4d58fe" valign="vcenter" textcolor="#ff4d58fe" />
+			<RoundImage name="voiceAvatarImage" float="true" pos="30,30,142,142" width="112" height="112" float="true" mouse="false" bkimage="drawable/icon_download1.png" />
+		</VerticalLayout>
+		<HorizontalLayout padding="0,24,0,0" childalign="center" height="20">
+			<Label text="downResource" resourcetext="true" textcolor="#FF94919E" font="18" autocalcwidth="true" />
+			<Control width="6" />
+			<Label name="percentValue" text="10%" textcolor="#FF4D58FE" font="18" autocalcwidth="true" />
+		</HorizontalLayout>
+		<Control />
+	</TVerticalLayout>
+</Window>

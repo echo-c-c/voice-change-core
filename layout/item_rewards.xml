@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<RewardsItemView width="138" height="140">
+		<RoundImage name="ivCover" xy="20,0" width="98" height="98" iscircle="false" placeHolder="drawable/icon_rewards_default.png"/>
+		<TMLabel name="ivNum" xy="0,70" width="138" height="28" font="1802" textcolor="#FF3C2B8A" darktextcolor="#FFFFFFFF" align="right"/>
+		<TMControl name="ivDisable" xy="20,0" width="98" height="98" bkimage="drawable/icon_disable_rewards.png" darkbkimage="drawable/icon_disable_rewards_dark.png"/>
+		<TMLabel name="tvName" xy="10,112" width="118" height="28" font="16" textcolor="textmain" align="center" valign="vcenter" endellipsis="true"/>
+	</RewardsItemView>
+</Window>

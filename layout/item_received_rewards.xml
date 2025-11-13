@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<VerticalLayout childalign="center" width="240" height="414">
+		<TMAbsLayout width="134" height="134" padding="0,160,0,10">
+			<RoundImage name="voiceAvatarImage" xy="0,0" width="134" height="134" placeHolder="drawable/icon_rewards_default_180.png"/>
+			<TMLabel name="numImage" xy="0,96" width="134" height="38" font="241" align="right" textcolor="#FF3C2B8A"/>
+		</TMAbsLayout>
+		<Label name="voiceNameLabel" height="30" align="center" font="20"/>
+	</VerticalLayout>
+</Window>

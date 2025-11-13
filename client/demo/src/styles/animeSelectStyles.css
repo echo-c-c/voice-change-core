@@ -1,0 +1,401 @@
+/**
+ * AnimeSelect Styles
+ * 深蓝/紫色主题下拉选择器样式
+ */
+
+/* ===== 深蓝/紫色主题色 ===== */
+:root {
+    /* 主色调 - 深蓝/紫色 */
+    --select-color-primary: #667eea;       /* 深蓝紫色 */
+    --select-color-primary-light: #7c3aed; /* 亮紫色 */
+    --select-color-primary-dark: #4c51bf;  /* 深蓝色 */
+    --select-gradient: linear-gradient(135deg, #667eea 0%, #7c3aed 100%);
+
+    /* 背景色 */
+    --select-bg-main: rgba(30, 30, 40, 0.85);          /* 深色半透明背景 */
+    --select-bg-hover: rgba(40, 40, 55, 0.95);         /* hover背景 */
+    --select-bg-dropdown: rgba(25, 25, 35, 0.98);      /* 下拉框背景 */
+
+    /* 边框 */
+    --select-border-default: rgba(102, 126, 234, 0.3); /* 默认边框 */
+    --select-border-focus: rgba(102, 126, 234, 0.8);   /* 焦点边框 */
+    --select-border-error: #ef4444;                     /* 错误边框 */
+
+    /* 文字颜色 */
+    --select-text-primary: #e5e7eb;    /* 主文字 */
+    --select-text-secondary: #9ca3af; /* 次要文字 */
+    --select-text-disabled: #6b7280;  /* 禁用文字 */
+
+    /* 选项颜色 */
+    --select-option-hover-bg: rgba(102, 126, 234, 0.2);    /* 选项hover背景 */
+    --select-option-selected-bg: rgba(124, 58, 237, 0.3);  /* 选项选中背景 */
+
+    /* 阴影 */
+    --select-shadow-small: 0 2px 8px rgba(102, 126, 234, 0.15);
+    --select-shadow-medium: 0 4px 16px rgba(102, 126, 234, 0.25);
+    --select-shadow-focus: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* ===== Select Container ===== */
+.anime-select-container {
+    position: relative;
+    margin-bottom: 16px;
+}
+
+/* ===== Label ===== */
+.anime-select-label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--select-text-primary);
+    font-weight: 500;
+    font-size: 14px;
+}
+
+/* ===== Select Control ===== */
+.anime-select-control {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    background: var(--select-bg-main);
+    backdrop-filter: blur(10px);
+    border: 2px solid var(--select-border-default);
+    border-radius: 12px;
+    color: var(--select-text-primary);
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-height: 44px;
+    user-select: none;
+}
+
+.anime-select-control:hover {
+    background: var(--select-bg-hover);
+    border-color: var(--select-border-focus);
+    box-shadow: var(--select-shadow-small);
+}
+
+.anime-select-control-open {
+    border-color: var(--select-border-focus);
+    box-shadow: var(--select-shadow-focus);
+}
+
+.anime-select-control-disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    background: var(--select-bg-main);
+}
+
+.anime-select-control-disabled:hover {
+    border-color: var(--select-border-default);
+    box-shadow: none;
+}
+
+.anime-select-control-error {
+    border-color: var(--select-border-error);
+}
+
+/* ===== Value Display ===== */
+.anime-select-value {
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* ===== Arrow Icon ===== */
+.anime-select-arrow {
+    display: flex;
+    align-items: center;
+    margin-left: 12px;
+    color: var(--select-color-primary);
+    font-size: 12px;
+    transition: transform 0.3s ease;
+}
+
+.anime-select-arrow-open {
+    transform: rotate(180deg);
+}
+
+/* ===== Dropdown Menu ===== */
+.anime-select-dropdown {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    right: 0;
+    max-height: 300px;
+    overflow-y: auto;
+    background: var(--select-bg-dropdown);
+    backdrop-filter: blur(15px);
+    border: 2px solid var(--select-border-focus);
+    border-radius: 12px;
+    box-shadow: var(--select-shadow-medium);
+    z-index: 1000;
+    animation: slideDown 0.2s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Scrollbar ===== */
+.anime-select-dropdown::-webkit-scrollbar {
+    width: 8px;
+}
+
+.anime-select-dropdown::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+}
+
+.anime-select-dropdown::-webkit-scrollbar-thumb {
+    background: var(--select-gradient);
+    border-radius: 8px;
+    border: 2px solid transparent;
+}
+
+.anime-select-dropdown::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #7c3aed 0%, #667eea 100%);
+}
+
+/* ===== Options ===== */
+.anime-select-option {
+    padding: 12px 16px;
+    color: var(--select-text-primary);
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+.anime-select-option:hover {
+    background: var(--select-option-hover-bg);
+}
+
+.anime-select-option-highlighted {
+    background: var(--select-option-hover-bg);
+}
+
+.anime-select-option-selected {
+    background: var(--select-option-selected-bg);
+    color: #ffffff;
+    font-weight: 600;
+    position: relative;
+}
+
+.anime-select-option-selected::after {
+    content: '✓';
+    position: absolute;
+    right: 16px;
+    color: var(--select-color-primary-light);
+    font-weight: bold;
+}
+
+.anime-select-option-disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    color: var(--select-text-disabled);
+}
+
+.anime-select-option-disabled:hover {
+    background: transparent;
+}
+
+/* ===== Error Message ===== */
+.anime-select-error {
+    margin-top: 8px;
+    color: var(--select-border-error);
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* ===== Helper Text ===== */
+.anime-select-helper {
+    margin-top: 8px;
+    color: var(--select-text-secondary);
+    font-size: 12px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .anime-select-control {
+        padding: 10px 14px;
+        font-size: 13px;
+        min-height: 40px;
+    }
+
+    .anime-select-option {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+
+    .anime-select-dropdown {
+        max-height: 250px;
+    }
+}
+
+/* ===== Focus Visible (Accessibility) ===== */
+.anime-select-control:focus-visible {
+    outline: 2px solid var(--select-color-primary);
+    outline-offset: 2px;
+}
+
+/* ===== 按钮样式（深蓝/紫色主题） ===== */
+
+/* 通用按钮基础样式 */
+.character-area-control-button-active,
+.character-area-control-button-stanby,
+.character-area-control-passthru-button-active,
+.character-area-control-passthru-button-stanby,
+.config-sub-area-button,
+.config-sub-area-button-active {
+    position: relative;
+    padding: 8px 16px !important;
+    min-width: 80px;
+    height: auto !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    user-select: none;
+}
+
+/* Start/Stop 按钮 - 激活状态 */
+.character-area-control-button-active {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.2) 0%, rgba(124, 58, 237, 0.2) 100%) !important;
+    border: 2px solid var(--select-color-primary) !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 15px rgba(102, 126, 234, 0.4);
+    animation: pulse-border 2s ease-in-out infinite;
+}
+
+@keyframes pulse-border {
+    0%, 100% {
+        box-shadow: 0 0 15px rgba(102, 126, 234, 0.4);
+    }
+    50% {
+        box-shadow: 0 0 25px rgba(102, 126, 234, 0.6);
+    }
+}
+
+/* Start/Stop 按钮 - 待机状态 */
+.character-area-control-button-stanby {
+    background: rgba(30, 30, 40, 0.6) !important;
+    border: 2px solid rgba(102, 126, 234, 0.4) !important;
+    color: #9ca3af !important;
+}
+
+.character-area-control-button-stanby:hover {
+    background: rgba(40, 40, 55, 0.8) !important;
+    border: 2px solid var(--select-color-primary) !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Passthru 按钮 - 待机状态 */
+.character-area-control-passthru-button-stanby {
+    background: rgba(30, 30, 40, 0.6) !important;
+    border: 2px solid rgba(102, 126, 234, 0.4) !important;
+    color: #9ca3af !important;
+    border-radius: 20px !important;
+    padding: 6px 16px !important;
+}
+
+.character-area-control-passthru-button-stanby:hover {
+    background: rgba(40, 40, 55, 0.8) !important;
+    border: 2px solid var(--select-color-primary) !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Passthru 按钮 - 激活状态（带闪烁效果） */
+.character-area-control-passthru-button-active {
+    background: linear-gradient(135deg, rgba(239, 68, 68, 0.3) 0%, rgba(220, 38, 38, 0.3) 100%) !important;
+    border: 2px solid #ef4444 !important;
+    color: #ffffff !important;
+    border-radius: 20px !important;
+    padding: 6px 16px !important;
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.5);
+}
+
+.character-area-control-passthru-button-active.blinking {
+    animation: blink-red 1s ease-in-out infinite;
+}
+
+@keyframes blink-red {
+    0%, 100% {
+        box-shadow: 0 0 20px rgba(239, 68, 68, 0.5);
+        border-color: #ef4444;
+    }
+    50% {
+        box-shadow: 0 0 35px rgba(239, 68, 68, 0.8);
+        border-color: #dc2626;
+    }
+}
+
+/* 配置区域按钮 - 默认状态 */
+.config-sub-area-button {
+    background: rgba(30, 30, 40, 0.6) !important;
+    border: 2px solid rgba(102, 126, 234, 0.4) !important;
+    color: #e5e7eb !important;
+    padding: 6px 12px !important;
+}
+
+.config-sub-area-button:hover {
+    background: rgba(40, 40, 55, 0.8) !important;
+    border: 2px solid var(--select-color-primary) !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+    transform: translateY(-2px);
+}
+
+/* 配置区域按钮 - 激活状态 */
+.config-sub-area-button-active {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.3) 0%, rgba(124, 58, 237, 0.3) 100%) !important;
+    border: 2px solid var(--select-color-primary) !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 15px rgba(102, 126, 234, 0.4);
+}
+
+.config-sub-area-button-active:hover {
+    box-shadow: 0 0 25px rgba(102, 126, 234, 0.6);
+}
+
+/* 按钮禁用状态 */
+.character-area-control-button-disable {
+    background: rgba(30, 30, 40, 0.4) !important;
+    border: 2px solid rgba(107, 114, 128, 0.3) !important;
+    color: #6b7280 !important;
+    cursor: not-allowed !important;
+    opacity: 0.6;
+}
+
+.character-area-control-button-disable:hover {
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* 按钮点击效果 */
+.character-area-control-button-active:active,
+.character-area-control-button-stanby:active,
+.character-area-control-passthru-button-active:active,
+.character-area-control-passthru-button-stanby:active,
+.config-sub-area-button:active,
+.config-sub-area-button-active:active {
+    transform: scale(0.95);
+}
+

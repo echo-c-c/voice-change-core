@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<CarnivalRoot width="186" height="220" childalign="center" childvalign="vcenter">
+		<!--底部-->
+		<Control name="carnivalBottomImage" width="138" height="28" bkimage="file='drawable/icon_carnival_cover_bg.png' corner='10,10,10,10'" padding="0,102,0,0"/>
+		
+		<!--音色头像-->
+		<RoundImage name="carnivalAvatarImage" cursor="hand" width="136" height="136" float="true" pos="25,25,161,161"/>
+
+		<!--解锁-->
+		<Button name="carnivalLuckBtn" cursor="hand" visible="false" width="92" height="42" float="true" pos="46,125,138,167" font="16" textcolor="#ffffffff" disabledtextcolor="#ffffffff" normalimage="drawable/icon_carnival_unlock.png" hotimage="drawable/icon_carnival_unlock_hover.png" disabledimage="drawable/icon_carnival_owned.png"/>
+
+		<!--边框-->
+		<Control name="carnivalBorderImage" visible="false" width="186" height="186" float="true" pos="0,0,186,186" bkimage="file='drawable/icon_carnival_select_bg.png' corner='10,10,10,10'" mouse="false"/>
+
+		<!--音色名-->
+		<Label name="carnivalNameLabel" float="true" pos="0,180,186,220" font="18" align="center"/>
+		
+	</CarnivalRoot>
+</Window>

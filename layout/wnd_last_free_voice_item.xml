@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<HorizontalLayout height="50" childvalign="vcenter">
+		<Button name="btnVoiceName" cursor="hand" text="小奇" padding="8,5,8,5" height="40" textpadding="46,0,8,0" align="left" font="18" textcolor="#FF000000" hottextcolor="#4d58fe" hotimage="res='i_1a4d58fe_r10' corner='10,10,10,10'" />
+		<RoundImage name="ivVoiceAvatar" width="30" height="30" float="true" pos="15,10,45,40" mouse="false" />
+	</HorizontalLayout>
+</Window>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window caption="0,0,0,40" sizebox="4,4,6,6">
+	<Include source="x_default_res" />
+	<TVerticalLayout themeroot="true" bkcolor="#FFFFFFFF" darkbkcolor="#FF262937">
+		<HorizontalLayout height="30" bkcolor="#F2F2F2F2">
+			<Include source="x_top_bar"/>
+		</HorizontalLayout>
+		<TMHorizontalLayout name="hlLoginRoot" childpadding="64" childalign="center" childvalign="vcenter" bkimage="drawable/icon_login_bg.png" darkbkimage="drawable/icon_login_bg_dark.png">
+			<TMControl name="vLoginInset" width="762" height="812" bkimage="drawable/icon_login_cover.png" darkbkimage="drawable/icon_login_cover_dark.png"/>
+			<horizontallayout inset="0,-1,20,0" float="true" height="40" width="160" floatalign="right,top">
+				<Label name="versionLabel" resourcetext="true"  textcolor="#FFFFFFFF"  font="14" align="right" />
+			</horizontallayout>
+			<LoginInputPanel name="mainLoginLayout" width="562" height="828" minheight="828" bkimage="res='i_fff_r40' corner='40,40,40,40'" darkbkimage="file='drawable/icon_181922_r40.png' corner='40,40,40,40'">
+				<Include source="x_login_input_panel" />
+				<Include source="x_login_forget_panel" />
+				<Include source="x_login_register_panel" />
+				<Include source="x_login_setpwd_panel" />
+			</LoginInputPanel>
+		</TMHorizontalLayout>
+	</TVerticalLayout>
+</Window>

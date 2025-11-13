@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="638, 350" bktrans="true" textrenderinghint="4">
+	<VerticalLayout bkimage="file='drawable/image_message_bg.png' corner='100,100,100,100'" inset="50,32,40,32">
+		<HorizontalLayout height="53">
+			<Label text="ticketTitleText" resourcetext="true" font="221" textcolor="#FF3D3F52" />
+			<Control width="12" />
+			<Button cursor="hand" name="closebtn" tooltip="closeText" resourcetext="true" width="45" height="45" normalimage="file='drawable/icon_close.png'" />
+		</HorizontalLayout>
+
+		<VerticalLayout childvalign="vcenter" padding="0,0,10,20">
+			<Label text="ticketContent1Text" resourcetext="true" height="20" font="18" textpadding="20,0,0,0" foreimage="file='drawable/point.png' dest='0,2,16,18'"/>
+			<Label text="ticketContent2Text" resourcetext="true" padding="0,20,0,20" height="50" font="18" textpadding="20,0,0,0" foreimage="file='drawable/point.png' dest='0,2,16,18'" wordbreak="true"/>
+			<Label text="ticketContent3Text" resourcetext="true" height="50" font="18" textpadding="20,0,0,0" foreimage="file='drawable/point.png' dest='0,4,16,20'" wordbreak="true"/>
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

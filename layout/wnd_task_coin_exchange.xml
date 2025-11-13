@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="694, 546" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout themeroot="true" name="rootLayout" height="100" inset="30,30,30,30" childalign="center" bkimage="file='drawable/bg_white_15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_15.png' corner='15,15,15,15'">
+		<!--title / close btn-->
+		<HorizontalLayout height="45">
+			<TLabel width="300" height="40" font="2801" text="exchangeRewardsText" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+			<Control/>
+			<TButton name="closebtn" width="45" height="45" cursor="hand" tooltip="closeText" resourcetext="true" bkimage="file='drawable/icon_close.png'" darkbkimage="file='drawable/icon_close_white.png'"/>
+		</HorizontalLayout>
+
+		<HorizontalLayout childvalign="vcenter" padding="0,10,0,10">
+			<VerticalLayout name="coinLayout" height="174" childalign="center">
+				<Control width="134" height="134" bkimage="drawable/task/icon_d_coin_134.png"/>
+				<TLabel name="coinLabel" height="40" font="20" autocalcwidth="true" text="D-Coin" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+			</VerticalLayout>
+			<Control name="exchangeArrow" width="172" height="204" bkimage="drawable/task/exchange_arrow.png"/>
+			<VerticalLayout height="174" childalign="center">
+				<UrlImage name="exchangeImage" width="134" height="134" bkimage="drawable/blank.png"/>
+				<TLabel name="exchangeName" height="40" font="20" autocalcwidth="true" text="All In One" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" endellipsis="true"/>
+			</VerticalLayout>
+		</HorizontalLayout>
+
+		<Button name="confirmExchangeBtn" width="266" height="52" cursor="hand" font="20" text="confirmExchangeText" padding="0,0,0,10" resourcetext="true" textcolor="#FFFFFFFF" bkimage="file='drawable/icon_4d58fe_r10.png' corner='10,10,10,10'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'"/>
+		<Label name="couponTipLabel" height="20" font="16" visible="true" text="exchangeCouponTipText" resourcetext="true" align="center" textcolor="#FF94919E" padding="0,0,0,5"/>
+		<Label height="20" font="16" text="exchangeTipText" resourcetext="true" align="center" textcolor="#FF94919E"/>
+	</TVerticalLayout>
+</Window>

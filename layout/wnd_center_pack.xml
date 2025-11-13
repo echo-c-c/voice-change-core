@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<TabLayout name="packRootLayout" vscrollbar="false">
+		<!--捆绑包列表-->
+		<VerticalScrollBar name="packLayout" vscrollbar="true" vbarstyle="halo" scrollstepsize="40">
+			<TileLayoutEx name="packList" vscrollbar="false" itemsize="366,282" childpadding="10" padding="20,10,20,10" maxheight="1000000">
+			</TileLayoutEx>
+		</VerticalScrollBar>
+
+		<!--捆绑包详情-->
+		<VerticalLayout inset="20,20,20,20">
+			<!--返回-->
+			<Button name="btnBackToList" width="130" height="40" cursor="hand" font="20" resourcetext="true" textcolor="#94919E" text="otherPack" textpadding="30,0,0,0" foreimage="file='drawable/arrow_left_gray.png' dest='0,8,24,32'" hotforeimage="file='drawable/arrow_left_theme.png' dest='0,8,24,32'"/>
+
+			<VerticalScrollBar name="packInfoLayout" vscrollbar="true" vbarstyle="halo" scrollstepsize="40">
+				<!--捆绑包信息-->
+				<HorizontalLayout height="200" padding="0,10,0,0" inset="6,0,6,0" childpadding="20" childalign="center">
+					<RoundImage name="ivPackCover" width="350" height="200" iscircle="false" radius="10"/>
+
+					<VerticalLayout childpadding="15">
+						<!--名称-->
+						<HorizontalLayout height="30" childvalign="vcenter" childpadding="10">
+							<TLabel name="tvPackName" height="30" autocalcwidth="true" font="241" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+							<TipButton tip="packTip" tipwidth="316" resourcetext="true" height="22"  width="22"  normalimage="drawable/icon_pro_tip_switch.png"  hotimage="drawable/tip_switch_hot.png" pushedimage="drawable/tip_switch_hot.png" />
+						</HorizontalLayout>
+
+						<!--数量-->
+						<HorizontalLayout height="24" childvalign="vcenter" childpadding="10">
+							<Label name="tvSpeakerCount" height="24" autocalcwidth="true" textpadding="24,0,6,0" font="1401" text="x1" textcolor="#4D58FE" foreimage="file='drawable/pack/microphone_small.png' dest='2,2,22,22'" bkimage="file='drawable/pack/bg_theme_r3_a10.png' corner='3,3,3,3'"/>
+							<Label name="tvSoundCount" height="24" autocalcwidth="true" padding="5,0,0,0" textpadding="24,0,6,0" font="1401" text="x1" textcolor="#4D58FE" foreimage="file='drawable/pack/music_small.png' dest='2,2,22,22'" bkimage="file='drawable/pack/bg_theme_r3_a10.png' corner='3,3,3,3'"/>
+						</HorizontalLayout>
+
+						<!--价格和状态-->
+						<HorizontalLayout height="52" width="308" childalign="center" childvalign="vcenter" padding="0,20,0,0">
+							<Button name="btnPackBuy" height="52" width="308" float="true" cursor="hand" resourcetext="true" font="1802" disabledtextcolor="#FFFFFF" bkimage="file='drawable/icon_4d58fe_r10.png' corner='10,10,10,10'" disabledimage="file='drawable/bg_disable_r10.png' corner='10,10,10,10'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'"/>
+							<Label name="tvPriceNow" height="30" autocalcwidth="true" font="2002" text="¥100" textcolor="#FFFFFF" mouse="false"/>
+							<StrikeThroughLabel name="tvPriceOrigin" autocalcwidth="true" height="30" text="¥0" font="16" textcolor="#FFFFFF" linecolor="#FFFFFFFF" textpadding="6,0,6,0" padding="6,3,0,0" mouse="false"/>
+						</HorizontalLayout>
+
+						<!--协议-->
+						<HorizontalLayout height="22" childvalign="vcenter">
+							<TLabel autocalcwidth="true" font="16" text="packProtocolBefroe" textcolor="#94919E" resourcetext="true" darktextcolor="#FFFFFFFF"/>
+							<Button name="btnPackProtocol" autocalcwidth="true" font="16" text="packProtocol" textcolor="#4d58fe" resourcetext="true" cursor="hand" textpadding="6,0,0,0"/>
+							<TLabel autocalcwidth="true" font="16" text="packProtocolAfter" textcolor="#94919E" resourcetext="true" darktextcolor="#FFFFFFFF"/>
+						</HorizontalLayout>
+					</VerticalLayout>
+				</HorizontalLayout>
+
+				<TLabel height="30" font="16" text="商品包含" textcolor="#94919E" darktextcolor="#FFFFFFFF" padding="8,22,0,0"/>
+				<TControl height="1" bkcolor="#FFE9E9EB" darkbkcolor="#ff393c49" padding="12,22,24,22"/>
+
+				<!--声音标题和列表-->
+				<TLabel name="packVoiceLabel" height="30" font="2002" text="声音" textcolor="#94919E" darktextcolor="#FFFFFFFF" padding="8,0,0,20" visible="false"/>
+				<TileLayoutEx name="packVoiceList" vscrollbar="false" itemsize="140,200" childpadding="20" padding="-8,0,30,10"/>
+				
+				<!--音效标题和列表-->
+				<TLabel name="packSoundLabel" height="30" font="2002" text="语音包" textcolor="#94919E" darktextcolor="#FFFFFFFF" padding="8,10,0,20" visible="false"/>
+				<AutoVerticalLayout name="packSoundListLayout" vscrollbar="false" padding="-8,0,0,20"/>
+			</VerticalScrollBar>
+
+			<!--捆绑包信息(顶部)-->
+			<VerticalLayout name="topPackLayout" width="100000" height="136" inset="0,60,6,6" float="true" mouse="false" visible="false">
+				<THorizontalLayout height="70" bkcolor="#FFF4F5FF" darkbkcolor="#FF181922" mouse="false" inset="26,0,0,0">
+					<!--名称-->
+					<TLabel name="tvPackNameTop" height="30" autocalcwidth="true" minwidth="150" font="241" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" mouse="false"/>
+
+					<!--价格和状态-->
+					<HorizontalLayout height="52" width="308" childalign="center" childvalign="vcenter" padding="20,6,0,0" mouse="false">
+						<Button name="btnPackBuyTop" height="52" width="308" float="true" cursor="hand" resourcetext="true" font="1802" disabledtextcolor="#FFFFFF" bkimage="file='drawable/icon_4d58fe_r10.png' corner='10,10,10,10'" disabledimage="file='drawable/bg_disable_r10.png' corner='10,10,10,10'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'"/>
+						<Label name="tvPriceNowTop" height="30" autocalcwidth="true" font="2002" text="¥100" textcolor="#FFFFFF" mouse="false"/>
+						<StrikeThroughLabel name="tvPriceOriginTop" autocalcwidth="true" height="30" text="¥0" font="16" textcolor="#FFFFFF" linecolor="#FFFFFFFF" textpadding="6,0,6,0" padding="6,3,0,0" mouse="false"/>
+					</HorizontalLayout>
+				</THorizontalLayout>
+
+				<!--数量-->
+				<HorizontalLayout width="150" height="24" childvalign="vcenter" childpadding="10" padding="26,-34,0,0" mouse="false">
+					<Label name="tvSpeakerCountTop" height="24" autocalcwidth="true" textpadding="24,0,5,0" font="1401" text="x1" textcolor="#4D58FE" foreimage="file='drawable/pack/microphone_small.png' dest='2,2,22,22'" bkimage="file='drawable/pack/bg_theme_r3_a10.png' corner='3,3,3,3'"/>
+					<Label name="tvSoundCountTop" height="24" autocalcwidth="true" padding="5,0,0,0" textpadding="24,0,5,0" font="1401" text="x1" textcolor="#4D58FE" foreimage="file='drawable/pack/music_small.png' dest='2,2,22,22'" bkimage="file='drawable/pack/bg_theme_r3_a10.png' corner='3,3,3,3'"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+		</VerticalLayout>
+	</TabLayout>
+</Window>

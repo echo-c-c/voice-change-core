@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<TVerticalLayout width="140" height="200" childalign="center">
+		<RoundImage name="ivItemCover" width="120" height="120"/>
+		<TLabel name="tvItemName" height="30" font="2002" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" align="center" padding="0,6,0,6" endellipsis="true"/>
+		<Label name="tvItemPrice" height="26" autocalcwidth="true" textpadding="16,0,13,0" font="1601" textcolor="#94919E" align="center" bkimage="file='drawable/pack/bg_price.png' corner='20,12,10,12'"/>
+		<Label name="tvItemOwn" height="26" width="72" font="14" align="center" text="alreadyOwnedText" textcolor="#FFFFFF" resourcetext="true" bkimage="drawable/round_94919E_a60.png" visible="false"/>
+	</TVerticalLayout>
+</Window>

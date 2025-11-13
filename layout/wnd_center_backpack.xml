@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<Style name="tab_style" value="font=&quot;20&quot; selectedfont=&quot;2002&quot; cursor=&quot;hand&quot; textcolor=&quot;#FF94919E&quot; hottextcolor=&quot;#FF5A5666&quot; selectedtextcolor=&quot;#FF4D58FE&quot; darktextcolor=&quot;#FFBBBBBB&quot; darkhottextcolor=&quot;#FFE3E0ED&quot; darkselectedtextcolor=&quot;#FFFFFFFF&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; selectedimage=&quot;file='drawable/line_bottom_theme.png' corner='2,2,2,3'&quot;"/>
+
+	<VerticalLayout childalign="center" vscrollbar="false">
+		<!--Tab-->
+		<THorizontalLayout name="backpackTabbarLayout" height="36" padding="24,20,24,0" childvalign="vcenter">
+			<TOption name="opTabAll" selected="true" group="backTabBtn" text="allText" style="tab_style"/>
+			<TOption name="opTabExchange" group="backTabBtn" padding="88,0,6,0" text="exchangeText" style="tab_style"/>
+			<TOption name="opTabCoupon" group="backTabBtn" padding="88,0,6,0" text="coupon2Text" style="tab_style"/>
+			<TOption name="opTabSignInCard" group="backTabBtn" padding="88,0,6,0" text="signInCardText" style="tab_style"/>
+		</THorizontalLayout>
+		
+		<TControl height="1" bkcolor="#FFE9E9EB" darkbkcolor="#ff393c49" padding="24,0,24,20"/>
+		
+		<TabLayout name="backpackTabLayout" selectedid="3">
+			<VerticalScrollBar vscrollbar="true" vbarstyle="halo">
+				<TileLayoutEx name="allList" vscrollbar="false" itemsize="170,212" maxheight="1000000" padding="10,10,10,10">
+				</TileLayoutEx>
+			</VerticalScrollBar>
+			
+			<VerticalScrollBar vscrollbar="true" vbarstyle="halo">
+				<TileLayoutEx name="exchangeList" vscrollbar="false" itemsize="170,212" maxheight="1000000" padding="10,10,10,10">
+				</TileLayoutEx>
+			</VerticalScrollBar>
+			
+			<VerticalScrollBar vscrollbar="true" vbarstyle="halo">
+				<TileLayoutEx name="couponList" vscrollbar="false" itemsize="170,222" maxheight="1000000" padding="10,10,10,10">
+				</TileLayoutEx>
+			</VerticalScrollBar>
+			
+			<VerticalScrollBar vscrollbar="true" vbarstyle="halo">
+				<TileLayoutEx name="signInCardList" vscrollbar="false" itemsize="170,222" maxheight="1000000" padding="10,10,10,10">
+				</TileLayoutEx>
+			</VerticalScrollBar>
+
+			<!--空视图-->
+			<VerticalLayout childalign="center" childvalign="vcenter">
+				<Control width="366" height="344" bkimage="drawable/icon_empty.png"/>
+				<HorizontalLayout childalign="center" height="30">
+					<Label text="emptyBackpack1" resourcetext="true" align="center" font="20" textcolor="#ff888888" autocalcwidth="true"/>
+					<Button name="gotoMallBtn" text="exchange" resourcetext="true" cursor="hand" align="center" font="20" textcolor="#4D58FE" autocalcwidth="true" padding="6,0,6,0"/>
+					<Label text="emptyBackpack2" resourcetext="true" align="center" font="20" textcolor="#ff888888" autocalcwidth="true"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+		</TabLayout>
+	</VerticalLayout>
+</Window>

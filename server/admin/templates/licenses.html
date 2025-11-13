@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>授权码管理 - Voice Changer 管理后台</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/dashboard">Voice Changer 管理</a>
+            <div class="navbar-nav ms-auto">
+                <span class="navbar-text me-3">
+                    <i class="bi bi-person-circle"></i> {{ username }}
+                </span>
+                <a class="nav-link" href="/logout">
+                    <i class="bi bi-box-arrow-right"></i> 退出
+                </a>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container-fluid">
+        <div class="row">
+            <nav class="col-md-2 d-md-block bg-light sidebar">
+                <div class="position-sticky pt-3">
+                    <ul class="nav flex-column">
+                        <li class="nav-item">
+                            <a class="nav-link" href="/dashboard">
+                                <i class="bi bi-speedometer2"></i> 仪表盘
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/licenses">
+                                <i class="bi bi-key"></i> 授权码管理
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/devices">
+                                <i class="bi bi-laptop"></i> 设备管理
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/logs">
+                                <i class="bi bi-clock-history"></i> 验证日志
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/settings">
+                                <i class="bi bi-gear"></i> 系统设置
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+            
+            <main class="col-md-10 ms-sm-auto px-md-4">
+                <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+                    <h1 class="h2">授权码管理</h1>
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#createModal">
+                        <i class="bi bi-plus-circle"></i> 生成授权码
+                    </button>
+                </div>
+                
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>授权码</th>
+                                <th>产品类型</th>
+                                <th>最大设备数</th>
+                                <th>已绑定</th>
+                                <th>创建时间</th>
+                                <th>过期时间</th>
+                                <th>状态</th>
+                                <th>备注</th>
+                                <th>操作</th>
+                            </tr>
+                        </thead>
+                        <tbody id="licensesTable">
+                            <tr>
+                                <td colspan="10" class="text-center">加载中...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <nav id="pagination"></nav>
+            </main>
+        </div>
+    </div>
+    
+    <!-- 创建授权码模态框 -->
+    <div class="modal fade" id="createModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">生成新授权码</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="createForm">
+                        <div class="mb-3">
+                            <label for="product_type" class="form-label">产品类型</label>
+                            <select class="form-select" id="product_type" name="product_type">
+                                <option value="standard">标准版</option>
+                                <option value="professional">专业版</option>
+                                <option value="enterprise">企业版</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="max_devices" class="form-label">最大设备数</label>
+                            <input type="number" class="form-control" id="max_devices" name="max_devices" value="1" min="1">
+                        </div>
+                        <div class="mb-3">
+                            <label for="expires_days" class="form-label">有效期（天）</label>
+                            <input type="number" class="form-control" id="expires_days" name="expires_days" placeholder="留空表示永久">
+                        </div>
+                        <div class="mb-3">
+                            <label for="notes" class="form-label">备注</label>
+                            <textarea class="form-control" id="notes" name="notes" rows="2"></textarea>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">取消</button>
+                    <button type="button" class="btn btn-primary" onclick="createLicense()">生成</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{{ url_for('static', filename='js/admin.js') }}"></script>
+    <script>
+        let currentPage = 1;
+        
+        async function loadLicenses(page = 1) {
+            try {
+                const response = await fetch(`/admin/api/licenses?page=${page}&per_page=20`);
+                const data = await response.json();
+                
+                const tbody = document.getElementById('licensesTable');
+                tbody.innerHTML = '';
+                
+                if (data.licenses.length === 0) {
+                    tbody.innerHTML = '<tr><td colspan="10" class="text-center">暂无数据</td></tr>';
+                    return;
+                }
+                
+                data.licenses.forEach(lic => {
+                    const tr = document.createElement('tr');
+                    tr.innerHTML = `
+                        <td>${lic.id}</td>
+                        <td><code>${lic.license_key}</code></td>
+                        <td>${lic.product_type}</td>
+                        <td>${lic.max_devices}</td>
+                        <td>${lic.device_count}</td>
+                        <td>${formatDate(lic.created_at)}</td>
+                        <td>${lic.expires_at ? formatDate(lic.expires_at) : '永久'}</td>
+                        <td>
+                            <span class="badge ${lic.is_active ? 'bg-success' : 'bg-secondary'}">
+                                ${lic.is_active ? '激活' : '禁用'}
+                            </span>
+                        </td>
+                        <td>${lic.notes || '-'}</td>
+                        <td>
+                            <button class="btn btn-sm btn-${lic.is_active ? 'warning' : 'success'}" 
+                                    onclick="toggleLicense(${lic.id}, ${!lic.is_active})">
+                                ${lic.is_active ? '禁用' : '启用'}
+                            </button>
+                            <button class="btn btn-sm btn-danger" onclick="deleteLicense(${lic.id})">删除</button>
+                        </td>
+                    `;
+                    tbody.appendChild(tr);
+                });
+                
+                // 更新分页
+                renderPagination(data.total, data.page, data.per_page);
+                
+            } catch (error) {
+                console.error('加载授权码失败:', error);
+            }
+        }
+        
+        async function createLicense() {
+            const formData = {
+                product_type: document.getElementById('product_type').value,
+                max_devices: document.getElementById('max_devices').value,
+                expires_days: document.getElementById('expires_days').value || null,
+                notes: document.getElementById('notes').value
+            };
+            
+            try {
+                const response = await fetch('/admin/api/licenses', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(formData)
+                });
+                
+                const data = await response.json();
+                
+                if (data.success) {
+                    alert(`授权码生成成功：\n${data.license_key}`);
+                    bootstrap.Modal.getInstance(document.getElementById('createModal')).hide();
+                    document.getElementById('createForm').reset();
+                    loadLicenses(currentPage);
+                } else {
+                    alert('生成失败：' + data.error);
+                }
+            } catch (error) {
+                alert('生成失败：' + error.message);
+            }
+        }
+        
+        async function toggleLicense(id, isActive) {
+            try {
+                const response = await fetch(`/admin/api/licenses/${id}`, {
+                    method: 'PUT',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ is_active: isActive })
+                });
+                
+                const data = await response.json();
+                if (data.success) {
+                    loadLicenses(currentPage);
+                }
+            } catch (error) {
+                alert('操作失败：' + error.message);
+            }
+        }
+        
+        async function deleteLicense(id) {
+            if (!confirm('确定要删除这个授权码吗？')) return;
+            
+            try {
+                const response = await fetch(`/admin/api/licenses/${id}`, {
+                    method: 'DELETE'
+                });
+                
+                const data = await response.json();
+                if (data.success) {
+                    loadLicenses(currentPage);
+                }
+            } catch (error) {
+                alert('删除失败：' + error.message);
+            }
+        }
+        
+        function renderPagination(total, page, perPage) {
+            const totalPages = Math.ceil(total / perPage);
+            const pagination = document.getElementById('pagination');
+            pagination.innerHTML = '';
+            
+            if (totalPages <= 1) return;
+            
+            const ul = document.createElement('ul');
+            ul.className = 'pagination';
+            
+            for (let i = 1; i <= totalPages; i++) {
+                const li = document.createElement('li');
+                li.className = `page-item ${i === page ? 'active' : ''}`;
+                li.innerHTML = `<a class="page-link" href="#" onclick="loadLicenses(${i}); return false;">${i}</a>`;
+                ul.appendChild(li);
+            }
+            
+            pagination.appendChild(ul);
+        }
+        
+        function formatDate(dateString) {
+            if (!dateString) return '-';
+            const date = new Date(dateString);
+            return date.toLocaleString('zh-CN');
+        }
+        
+        loadLicenses();
+    </script>
+</body>
+</html>
+

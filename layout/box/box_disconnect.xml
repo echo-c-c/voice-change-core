@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<Include source="x_common_styles" />
+	<TVerticalLayout childalign="center" childvalign="top" inset="0,62,0,10">
+
+		<RoundImage name="abcde" float="0,0,1,1" iscircle="false" radius="0" bkimage="drawable/box/box_bg.png" darkbkimage="drawable/box/box_bg_dark.png"/>
+
+		<RoundImage width="1212" height="707" iscircle="false" radius="0" bkimage="drawable/box/box_disconnect.png" darkbkimage="drawable/box/box_disconnect_dark.png"/>
+
+		<Button name="btnBuyBox" width="683" height="146" padding="0,-20,0,0" cursor="hand" normalimage="drawable/box/btn_buy_normal.png" hotimage="drawable/box/btn_buy_hot.png"/>
+
+		<THorizontalLayout height="42" childalign="center">
+			<TLabel text="haveBoxText" autocalcwidth="true" style="tv_main_16" textcolor="#000000" font="24" height="42"/>
+			<TButton name="btnStartConfig" text="startConfig" autocalcwidth="true" cursor="hand" style="tv_theme_16" font="24" height="42" darktextcolor="#FF00E7E7" hotimage="file='drawable/line_bottom_theme.png' corner='2,2,2,3'" darkhotimage="file='drawable/line_bottom_00e7e7.png' corner='2,2,2,3'"/>
+		</THorizontalLayout>
+	</TVerticalLayout>
+</Window>

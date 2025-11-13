@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window bktrans="true" size="564,734">
+	<Control bkimage="drawable/DubbingVC_splash.png"></Control>
+</Window>

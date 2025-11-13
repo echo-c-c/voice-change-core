@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="1000, 800"  bktrans="true" textrenderinghint="4">
+	<VerticalLayout childalign="center" childvalign="vcenter">
+		<Button float="0,0,1,1" bkcolor="#01000000"/>
+		<AnimImageEx name="loadingGif" width="78" height="78" />
+	</VerticalLayout>
+</Window>

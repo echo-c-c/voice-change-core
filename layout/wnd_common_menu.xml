@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="224,200" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout themeroot="true" name="menuLayout" bkimage="file='drawable/bg_white_10_shadow_2.png' corner='21,21,21,21'" darkbkimage="file='drawable/bg_dark_10_shadow.png' corner='10,10,10,10'">
+	</TVerticalLayout>
+</Window>

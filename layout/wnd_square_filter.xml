@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="416,494" bktrans="true" textrenderinghint="4">
+	<Include source="x_common_styles" />
+	<Style name="tab_option_style" value="width=&quot;110&quot; height=&quot;40&quot; cursor=&quot;hand&quot; resourcetext=&quot;true&quot; font=&quot;16&quot; textcolor=&quot;#94919E&quot; hottextcolor=&quot;#262937&quot; selectedtextcolor=&quot;#ffffffff&quot; normalimage=&quot;file='drawable/icon_4d58fe_r10_a6.png' corner='10,10,10,10'&quot; hotimage=&quot;file='drawable/bg_4d58fe_r10_a10.png' corner='10,10,10,10'&quot; selectedimage=&quot;file='drawable/icon_4d58fe_r10.png' corner='10,10,10,10'&quot; darkhottextcolor=&quot;#ffffffff&quot; darknormalimage=&quot;file='drawable/bg_ffffff_r10_a6.png' corner='10,10,10,10'&quot; darkhotimage=&quot;file='drawable/bg_ffffff_r10_a10.png' corner='10,10,10,10'&quot;"/>
+
+	<TVerticalLayout themeroot="true" name="filterListLayout" inset="40,40,30,40" bkimage="drawable/filter_popup_bg.png" darkbkimage="drawable/popup_bg_dark.png">
+		<TLabel height="28" resourcetext="true" autocalcwidth="true" text="sortText" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" font="18" align="center"/>
+		<THorizontalLayout height="42" childpadding="8" padding="0,10,0,24">
+			<TOption name="sortNormal" group="sortType" text="sortNormalText" style="tab_option_style" selected="true" padding="0,2,0,0"/>
+			<TOption name="sortNewest" group="sortType" text="newstText" style="tab_option_style" padding="0,2,0,0"/>
+			<Control name="squareRedFlag" cursor="hand" width="12" height="42" visible="false" padding="-18,0,0,0" bkimage="file='drawable/task/task_red.png' dest='0,0,12,12'"/>
+			<TOption name="sortHot" group="sortType" text="sortHotText" style="tab_option_style" padding="0,2,0,0"/>
+		</THorizontalLayout>
+
+		<TLabel height="28" resourcetext="true" autocalcwidth="true" text="genderText" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" font="18" align="center"/>
+		<THorizontalLayout height="40" childpadding="8" padding="0,12,0,24">
+			<TOption name="genderAll" group="genderType" text="allText" style="tab_option_style" selected="true"/>
+			<TOption name="genderMale" group="genderType" text="maleText" style="tab_option_style"/>
+			<TOption name="genderFemale" group="genderType" text="femaleText" style="tab_option_style"/>
+		</THorizontalLayout>
+
+		<TLabel height="28" resourcetext="true" autocalcwidth="true" text="priceText" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" font="18" align="center"/>
+		<TileLayoutEx name="priceList" vscrollbar="false" columns="3" childpadding="8" maxheight="1000000" />
+
+		<HorizontalLayout height="52" childpadding="16" padding="0,32,0,0">
+			<Button name="btnReset" text="resetText" style="btn_border_style" width="165"/>
+			<Button name="btnChoose" text="okText" style="btn_fill_style" width="165"/>
+		</HorizontalLayout>
+	</TVerticalLayout>
+</Window>

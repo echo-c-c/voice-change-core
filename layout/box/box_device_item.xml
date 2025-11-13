@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<Include source="x_common_styles" />
+	<TVerticalLayout childvalign="vcenter" inset="44,0,44,0" height="90">
+		<Button name="btnBluetoothDevice" float="0,0,1,1" cursor="hand"/>
+		<THorizontalLayout height="90" childvalign="vcenter" mouse="false" mousechild="true" bkcolor="">
+			<Control width="32" height="32" padding="20,0,12,0" bkimage="drawable/box/bluetooth_headset.png"/>
+			<TLabel name="tvBluetoothDeviceName" text="DESKTOP-J9iii" style="tv_main_20" mouse="false"/>
+		</THorizontalLayout>
+	</TVerticalLayout>
+</Window>

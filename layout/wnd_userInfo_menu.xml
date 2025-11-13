@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="224,292" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout themeroot="true" bkimage="file='drawable/bg_white_10_shadow.png' corner='10,10,10,10'" darkbkimage="file='drawable/bg_dark_10_shadow.png' corner='10,10,10,10'">
+		<VerticalLayout width="188" height="263" padding="18,16,18,16" >
+			<HorizontalLayout width="188" height="46" >
+				<RoundImage name="avatarBtn" width="44" height="44" bkimage="drawable/avatar_default.png" />
+				<TLabel name="usernameLabel" padding="12,0,0,0" text="小迷糊小迷糊" font="20" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" endellipsis="true"/>
+				<Control width="46" height="46" bkimage="drawable/ring_44_white.png" float="true" mouse="false"/>
+			</HorizontalLayout>
+			<TControl height="1" bkcolor="#FFE9E9EB" darkbkcolor="#ff393c49" padding="0,16,0,0"/>
+			<TButton name="personalInfoBtn" cursor="hand" padding="0,16,0,0" text="personalInfoText" resourcetext="true" width="188" height="48" textcolor="#333333" darktextcolor="#FFFFFFFF" hottextcolor="#4D58FE" font="20" foreimage="file='drawable/icon_user_info_unselect.png' dest='16,9,46,39'" hotforeimage="file='drawable/icon_user_info_select.png' dest='16,9,46,39'" hotimage="res='i_1a4d58fe_r10' corner='10,10,10,10'"  />
+			<TButton name="purchaseRecordBtn" cursor="hand" padding="0,8,0,0" text="purchaseRecordText" resourcetext="true" width="188" height="48" textcolor="#333333" darktextcolor="#FFFFFFFF" hottextcolor="#4D58FE" font="20" foreimage="file='drawable/icon_purchase_record_unselect.png' dest='16,9,46,39'" hotforeimage="file='drawable/icon_purchase_record_select.png' dest='16,9,46,39'" hotimage="res='i_1a4d58fe_r10' corner='10,10,10,10'" />
+			<TControl height="1" bkcolor="#FFE9E9EB" darkbkcolor="#ff393c49" padding="0,16,0,0"/>
+			<TButton name="logoutBtn" cursor="hand" padding="0,16,0,0" text="logoutText" resourcetext="true" width="188" height="48" textcolor="#333333" darktextcolor="#FFFFFFFF" hottextcolor="#4D58FE" font="20" foreimage="file='drawable/icon_checkout_unselect.png' dest='16,9,46,39'" hotforeimage="file='drawable/icon_checkout_select.png' dest='16,9,46,39'" hotimage="res='i_1a4d58fe_r10' corner='10,10,10,10'" />
+		</VerticalLayout>
+	</TVerticalLayout>
+</Window>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="924, 962" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout themeroot="true" name="rootLayout" height="100" inset="20,30,20,20" childalign="center" bkimage="file='drawable/bg_white_15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_15.png' corner='15,15,15,15'">
+		<!--right top image-->
+		<VerticalLayout width="380" height="166" float="true" floatalign="right" mouse="false" childvalign="vcenter">
+			<Control width="318" height="154" cursor="hand" richevent="true" bkimage="drawable/task/icon_home_top.png"/>
+		</VerticalLayout>
+		
+		<VerticalLayout width="860" height="340" inset="20,0,20,0" padding="0,32,0,0" bkimage="drawable/task/icon_task_top_bg.png">
+			<Label height="30" font="20" text="myDCoin" resourcetext="true" textcolor="#FF94919E" autocalcwidth="true" padding="0,20,0,0"/>
+			<HorizontalLayout height="60" childvalign="vcenter">
+				<Control width="40" height="40" bkimage="drawable/task/icon_d_coin.png"/>
+				<Coin name="myCoinView" width="140" height="60" padding="10,0,10,0" color="#ff3D3F52" darkcolor="#ffffffff"/>
+				<Button name="exchangeBtn" width="129" height="40" font="18" cursor="hand" text="exchange" resourcetext="true" textcolor="#FF4D58FE" textpadding="0,0,20,0" foreimage="file='drawable/arrow_right_theme.png' dest='96,8,120,32'" bkimage="file='drawable/bg_4D58FE_a10_8.png' corner='10,10,10,10'" hotimage="file='drawable/bg_4D58FE_a12_8.png' corner='10,10,10,10'"/>
+				<Button name="testBtn" width="60" height="40"/>
+			</HorizontalLayout>
+
+			<!--补签卡-->
+			<HorizontalLayout height="130" width="400" inset="0,0,20,2" childalign="right" childvalign="bottom" mouse="false" float="true" floatalign="right">
+				<HorizontalLayout height="30" childalign="right" childvalign="bottom">
+					<Control width="38" height="26" padding="0,0,3,2" bkimage="drawable/task/signIn_card_small.png"/>
+					<TLabel height="30" font="16" text="signInCardText" textcolor="#FF5A5666" darktextcolor="#94919E" autocalcwidth="true" resourcetext="true"/>
+					<Label name="tvSignInCardCount" height="30" font="16" text="0" textcolor="#FF4D58FE" autocalcwidth="true" padding="8,0,8,0"/>
+					<TLabel height="30" font="16" text="zhCount" textcolor="#FF5A5666" darktextcolor="#94919E" autocalcwidth="true" resourcetext="true"/>
+					<Control width="48"/>
+					<Button name="tvGoExchange" height="30" font="16" text="goExchange" valign="bottom" padding="0,0,0,4" textcolor="#FF4D58FE" autocalcwidth="true" resourcetext="true" cursor="hand" hotimage="file='drawable/line_bottom_theme.png' corner='2,2,2,3'"/>
+				</HorizontalLayout>
+			</HorizontalLayout>
+
+			<!--weekdays-->
+			<HorizontalLayout name="weekdayLayout" height="148" padding="0,20,0,0" childpadding="16" childvalign="vcenter">
+				
+			</HorizontalLayout>
+
+			<Control/>
+			<!--bottom签到天数信息-->
+			<HorizontalLayout height="40" childalign="center" childvalign="vcenter" padding="0,0,46,0">
+				<TLabel name="megaBoxNeedDay" height="30" font="16" text="needDays" textcolor="#FF5A5666" darktextcolor="#94919E" autocalcwidth="true" resourcetext="true" padding="3,0,0,0"/>
+				<Control/>
+				<TLabel height="30" font="16" text="dailyInfo" textcolor="#FF5A5666" darktextcolor="#94919E" autocalcwidth="true" resourcetext="true"/>
+				<Label name="signInDayNumLabel" height="30" font="16" text="0 Days" textcolor="#FF4D58FE" autocalcwidth="true" padding="8,0,0,0"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+
+		<!--bottom大盒子图标-->
+		<HorizontalLayout width="66" height="58" float="true" pos="826,340,892,398">
+			<BkImgAnimUI name="megaBoxBtn" width="61" height="50" cursor="hand" padding="0,5,0,0" richevent="true" autoplay="false" totalFrame="20" realFrame="20" duration="2000" imgPrefix="drawable/box_mega_small/box"/>
+			<Label name="megaBoxCount" width="18" height="18" text="1" font="13" textcolor="#FFFFFF" align="center" bkimage="drawable/bg_red_round.png" float="true" pos="44,0,62,18"/>
+		</HorizontalLayout>
+
+		<!--小盒子Tip-->
+		<VerticalLayout name="miniBoxTipLayout" width="924" height="226" childalign="right" childvalign="bottom" float="true" visible="false" mouse="false" mousechild="false">
+			<VerticalLayout name="containLayout" inset="10,10,10,10" padding="0,0,36,0">
+				<Control bkimage="file='drawable/bg_tip_top.png' corner='12,12,20,20'" float="0,0,1,1"/>
+				<Label name="tvTipSubject" height="20" font="13" text="boxTipTitle" textcolor="#FFFFFF" autocalcwidth="true" resourcetext="true" padding="0,0,0,3"/>
+			</VerticalLayout>
+			<Control width="11" height="6" bkimage="drawable/tip_arrow_down.png" padding="0,-6,100,0"/>
+		</VerticalLayout>
+
+		<!--大盒子Tip-->
+		<VerticalLayout name="megaBoxTipLayout" width="924" height="340" childalign="right" childvalign="bottom" float="true" visible="false" mouse="false" mousechild="false">
+			<VerticalLayout name="containLayout" inset="10,10,10,10" padding="0,0,36,0">
+				<Control bkimage="file='drawable/bg_tip_top.png' corner='12,12,20,20'" float="0,0,1,1"/>
+				<Label name="tvTipSubject" height="20" font="13" text="boxTipTitle" textcolor="#FFFFFF" autocalcwidth="true" resourcetext="true" padding="0,0,0,3"/>
+			</VerticalLayout>
+			<Control width="11" height="6" bkimage="drawable/tip_arrow_down.png" padding="0,-6,63,0"/>
+		</VerticalLayout>
+		
+		<!--task list-->
+		<VerticalScrollBar name="taskListLayout" width="860" vscrollbar="true" vbarstyle="halo_" childalign="center" padding="0,20,0,10">
+			<TLabel name="dailyTaskLabel" height="30" font="18" text="dailyTasks" resourcetext="true" textcolor="#FF5A5666" darktextcolor="#FF94919E" textpadding="20,,0,0" foreimage="file='drawable/line_theme_a60.png' dest='10,8,14,22'"/>
+			<VerticalLayout name="dailyTaskLayout" height="10" vscrollbar="false" padding="0,0,0,30" inset="10,0,10,0"/>
+			
+			<TLabel name="basicTaskLabel" height="30" font="18" text="basicTasks" resourcetext="true" textcolor="#FF5A5666" darktextcolor="#FF94919E" textpadding="20,0,0,0" foreimage="file='drawable/line_theme_a60.png' dest='10,8,14,22'"/>
+			<VerticalLayout name="basicTaskLayout" height="10" vscrollbar="false" inset="10,0,10,0" sepheight="4"/>
+		</VerticalScrollBar>
+		
+		<!--close btn-->
+		<HorizontalLayout width="85" height="85" float="true" floatalign="right" inset="20,20,20,20" mouse="false">
+			<TButton name="closebtn" width="45" height="45" cursor="hand" tooltip="closeText" resourcetext="true" bkimage="file='drawable/icon_close.png'" darkbkimage="file='drawable/icon_close_white.png'"/>
+		</HorizontalLayout>
+
+		<VerticalLayout name="taskAnimLoadingLayout" width="924" height="962" childalign="center" childvalign="vcenter" float="true" visible="false">
+			<BkImgAnimUI width="78" height="78" xy="331,196" autoplay="true" totalFrame="34" realFrame="24" duration="1100" imgPrefix="drawable/loading/icon_loading"/>
+		</VerticalLayout>
+		
+		<TLabel name="loadingLabel" width="900" height="940" font="18" float="true" floatalign="center,vcenter" text="loading..." align="center" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" bkcolor="#ffffffff" darkbkcolor="#ff262937" />
+	</TVerticalLayout>
+</Window>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<THorizontalLayout themeroot="true" height="50" childvalign="vcenter">
+		<Button name="voiceBtn" cursor="hand" text="小奇" padding="8,5,8,5" height="40" textpadding="52,0,0,0" align="left" font="14" textcolor="#FF94919E" hotimage="res='i_1a4d58fe_r10' corner='10,10,10,10'" disabledbkcolor="#FFFF0000" />
+		<RoundImage name="voiceAvatarImage" float="true" pos="20,10,50,40" width="30" height="30" mouse="false"  />
+		<TControl name="maskControl" float="true" pos="0,0,192,50" bkcolor="#88FFFFFF" darkbkcolor="#88262937" visible="false" />
+	</THorizontalLayout>
+</Window>

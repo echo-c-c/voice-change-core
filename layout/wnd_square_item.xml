@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<SquareRoot width="200" height="266" childalign="center" padding="0,0,0,26">
+		<!--音色图-->
+		<RoundImage name="voiceCoverImage" width="198" height="198" iscircle="false" radius="9" padding="1,1,1,1"/>
+
+		<!--边框-->
+		<TButton name="voiceBorderImage" width="200" height="266" float="true" bkimage="file='drawable/icon_square_item_bg.png' corner='16,16,16,16'" darkbkimage="file='drawable/icon_square_item_bg_dark.png' corner='10,10,10,10'"/>
+
+		<!--音色名-->
+		<TLabel name="voiceNameLabel" height="20" font="1802" valign="vcenter" textcolor="#3D3333" darktextcolor="#ffffffff" padding="15,-38,15,0" textpadding="0,0,40,0"/>
+
+		<Control name="ivNewFlag" width="44" height="20" bkimage="drawable/new_44.png" float="true" pos="150,138,194,158" mouse="false" visible="false"/>
+
+		<!--音色标签-->
+		<HorizontalLayout name="voiceTagLayout" height="22" childvalign="vcenter" childpadding="5" padding="15,5,15,0">
+		</HorizontalLayout>
+
+		<TControl height="1" bkcolor="#FFE9E9EB" darkbkcolor="#ff393c49" padding="15,6,15,6"/>
+
+		<!--Shadow-->
+		<Button name="voiceShadowImage" cursor="hand" visible="false" width="200" height="266" float="true" bkimage="file='drawable/border_theme_r9_a10.png' corner='18,18,18,18'"/>
+
+		<!--价格和状态-->
+		<HorizontalLayout height="28" childvalign="vcenter" padding="15,0,15,0">
+			<TLabel name="tvVoicePrice" autocalcwidth="true" font="2002" text="0" textcolor="#3D3F52" textpadding="24,0,0,0" darktextcolor="#FFFFFFFF" foreimage="file='drawable/mb_22.png' dest='0,3,22,25'"/>
+			<Control/>
+			<Button name="voiceStatusBtn" cursor="hand" width="84" height="28" font="1601" textcolor="#ffffff" disabledtextcolor="#FFFFFF" resourcetext="true" autocalcwidth="true" align="center" valign="vcenter" normalimage="drawable/btn_unlock.png"/>
+		</HorizontalLayout>
+		
+		<!--上面的热度和播放-->
+		<HorizontalLayout name="hotLayout" height="34" childvalign="vcenter" float="true" pos="12,8,190,42">
+			<TButton name="hotLabel" richevent="true" cursor="hand" height="20" font="1401" textpadding="22,0,10,0" valign="vcenter" autocalcwidth="true" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" foreimage="file='drawable/icon_square_item_hot_bg.png' dest='6,3,18,17'" bkimage="file='drawable/bg_white_round_a60.png' corner='10,10,10,10'" darkbkimage="file='drawable/bg_3C4054_round_a30.png' corner='10,10,10,10'"/>
+			<Control mouse="false"/>
+			<PlayButton name="voicePlayBtn" cursor="hand" width="34" height="34"/>
+		</HorizontalLayout>
+		
+		<!--喜欢-->
+		<TButton name="btnLove" richevent="true" cursor="hand" width="22" height="22" float="true" pos="165,190,187,212" normalimage="drawable/love_normal.png" hotimage="drawable/love_hot.png"/>
+
+		<HorizontalLayout name="loveTipLayout" width="180" height="112" float="true" floatalign="right, bottom" childalign="right" mouse="false" visible="false">
+			<Label name="tvLoveTip" height="36" autocalcwidth="true" text="添加至我的喜欢" font="14" padding="0,0,20,0" textpadding="10,0,10,5" textcolor="#ffffff" bkimage="file='drawable/bg_tip_right.png' corner='10,10,10,20'"/>
+		</HorizontalLayout>
+	</SquareRoot>
+</Window>

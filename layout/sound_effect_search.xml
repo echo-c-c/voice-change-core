@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<AutoVerticalLayout>
+		<THorizontalLayout height="32" padding="40,20,0,0" childpadding="10">
+			<RoundImage name="ivSoundTagCover" width="32" height="32" iscircle="false" radius="6"/>
+			<TLabel name="tvSoundTagName" height="32" font="2002" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+		</THorizontalLayout>
+		
+		<TileLayoutEx name="layoutSearchSound" itemsize="170,228" visiable="false" padding="5,10,0,0">
+
+		</TileLayoutEx>
+	</AutoVerticalLayout>
+</Window>

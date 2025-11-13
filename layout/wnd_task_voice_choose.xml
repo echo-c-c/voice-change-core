@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="1094, 869" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout themeroot="true" name="rootLayout" height="100" inset="30,30,30,30" childalign="center" bkimage="file='drawable/bg_white_15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_15.png' corner='15,15,15,15'">
+		<!--back / close btn-->
+		<HorizontalLayout height="45">
+			<TLabel width="300" height="40" font="2801" text="chooseVoiceText" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+			<Control/>
+			<TButton name="closebtn" width="45" height="45" cursor="hand" tooltip="closeText" resourcetext="true" bkimage="file='drawable/icon_close.png'" darkbkimage="file='drawable/icon_close_white.png'"/>
+		</HorizontalLayout>
+
+		<HorizontalLayout height="45" padding="0,10,0,10">
+			<!--搜索-->
+			<THorizontalLayout childvalign="vcenter" height="45" width="400" bkimage="res='i_b_1a4d58fe_ffffff_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'">
+				<Control width="26" height="26" bkimage="drawable/icon_search.png" padding="10,0,10,0" />
+				<TEdit name="searchEdit" tipvalue="searchText" resourcetext="true" font="20" bkcolor="#00000000" nativebkcolor="#00000000" textcolor="#ff000000" darktextcolor="#ff999999"/>
+				<Button cursor="hand" name="searchCleanBtn" width="24" height="24" bkimage="" padding="10,0,10,0"/>
+			</THorizontalLayout>
+		</HorizontalLayout>
+
+		<VerticalScrollBar vscrollbar="true" vbarstyle="halo" childalign="center" inset="15,15,15,15" padding="0,10,0,10" bkimage="file='drawable/task/bg_task_exchange.png' corner='12,12,12,12'">
+			<TileLayoutEx name="voiceList" vscrollbar="false" itemsize="194,176" maxheight="1000000" childpadding="28" >
+			</TileLayoutEx>
+			<!--未找到音色的空视图-->
+			<VerticalLayout name="emptyLayout" height="640" childalign="center" childvalign="vcenter" visible="false">
+				<Control width="366" height="344" bkimage="drawable/icon_empty.png"/>
+				<Label text="squareEmptyText" resourcetext="true" align="center" font="20" textcolor="#ff888888"/>
+			</VerticalLayout>
+		</VerticalScrollBar>
+		
+	</TVerticalLayout>
+</Window>

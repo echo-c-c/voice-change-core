@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="1440, 1064" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout themeroot="true" bkcolor="#01ffcc00" childalign="right" childvalign="bottom">
+		<Button name="emptyBtn" float="0,0,1,1"/>
+		<TVerticalLayout name="contentLayout" width="346" height="534" inset="32,32,32,32" padding="0,0,60,90" bkimage="file='drawable/bg_white_10_shadow.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_10_shadow.png' corner='15,15,15,15'">
+			<HorizontalLayout height="30">
+				<TLabel text="audioSetText" resourcetext="true" autocalcwidth="true" font="221" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+				<Control />
+				<TButton name="settingBtn" cursor="hand" width="30" height="30" normalimage="drawable/icon_audio_setting_unselect.png"/>
+			</HorizontalLayout>
+			<!--回声消除-->
+			<HorizontalLayout padding="0,36,0,0" height="28">
+				<TLabel text="echoCancellationText" resourcetext="true" autocalcwidth="true" font="18" textcolor="#FF3D3F52" darktextcolor="#FFCCCCCC"/>
+				<Control />
+				<TOption name="aecOption" cursor="hand" width="54" height="28" padding="0,1,0,0" normalimage="drawable/switch_off.png" selectedimage="drawable/switch_on.png" darknormalimage="drawable/switch_off_dark.png"/>
+			</HorizontalLayout>
+			<!--降噪-->
+			<HorizontalLayout padding="0,20,0,0" height="28">
+				<TLabel text="denoiseText" resourcetext="true" autocalcwidth="true" font="18" textcolor="#FF3D3F52" darktextcolor="#FFCCCCCC"/>
+				<Control />
+				<TOption name="ansOption" cursor="hand" width="54" height="28" padding="0,1,0,0" normalimage="drawable/switch_off.png" selectedimage="drawable/switch_on.png" darknormalimage="drawable/switch_off_dark.png"/>
+			</HorizontalLayout>
+			<!--输入音量-->
+			<HorizontalLayout padding="0,30,0,0" height="28">
+				<TLabel text="inputVolumeText" resourcetext="true" autocalcwidth="true" font="18" textcolor="#FF3D3F52" darktextcolor="#FFCCCCCC"/>
+				<Control />
+				<TEdit name="voiceVolumeEdit" text="50" width="52" height="28" font="16" align="center" numberonly="true" maxchar="3" textcolor="#FF3D3F52" bkcolor="#00000000" nativebkcolor="#00000000" bkimage="res='i_b_e9e9eb_white_5' corner='5,5,5,5'" darkbkimage="file='drawable/border_dark_5.png' corner='5,5,5,5'" darktextcolor="#FFCCCCCC"/>
+			</HorizontalLayout>
+			<HorizontalLayout padding="0,16,0,0" height="20">
+				<TSlider name="voiceVolumeSlider" width="275" sendmove="true" bkimage="file='drawable/slider_bg.png' mask='#ffff00ff'" foreimage="drawable/slider_progress.png"  value="50" min="0" max="100" padding="5,4,0,0"  height="16" thumbimage="drawable/slider_thumb.png" thumbsize="16, 16" darkbkimage="file='drawable/slider_bg_dark.png' mask='#ffff00ff'"/>
+			</HorizontalLayout>
+			<!--耳返音量-->
+			<HorizontalLayout padding="0,30,0,0" height="28">
+				<TLabel text="earbackVolumeText" resourcetext="true" maxwidth="230" autocalcwidth="true" font="18" textcolor="#FF3D3F52" darktextcolor="#FFCCCCCC" endellipsis="true"/>
+				<Control />
+				<TEdit name="earbackVolumeEdit" text="50" width="52" height="28" font="16" align="center" numberonly="true" maxchar="3" textcolor="#FF3D3F52" bkcolor="#00000000" nativebkcolor="#00000000" bkimage="res='i_b_e9e9eb_white_5' corner='5,5,5,5'" darkbkimage="file='drawable/border_dark_5.png' corner='5,5,5,5'" darktextcolor="#FFCCCCCC"/>
+			</HorizontalLayout>
+			<HorizontalLayout padding="0,10,0,0" height="36">
+				<TSlider name="earbackVolumeSlider" width="275" sendmove="true" bkimage="file='drawable/slider_bg.png' mask='#ffff00ff'" foreimage="drawable/slider_progress.png"  value="50" min="0" max="100" padding="5,4,0,0"  height="16" thumbimage="drawable/slider_thumb.png" thumbsize="16, 16" darkbkimage="file='drawable/slider_bg_dark.png' mask='#ffff00ff'"/>
+			</HorizontalLayout>
+
+			<TLabel text="menuSoundBoardText" resourcetext="true" autocalcwidth="true" font="221" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" padding="0,20,0,10"/>
+			<!--SoundBoard音量-->
+			<HorizontalLayout height="28">
+				<TLabel text="soundBoardVolume" resourcetext="true" maxwidth="230" autocalcwidth="true" font="18" textcolor="#FF3D3F52" darktextcolor="#FFCCCCCC" endellipsis="true"/>
+				<Control />
+				<TEdit name="soundBoardVolumeEdit" text="50" width="52" height="28" font="16" align="center" numberonly="true" maxchar="3" textcolor="#FF3D3F52" bkcolor="#00000000" nativebkcolor="#00000000" bkimage="res='i_b_e9e9eb_white_5' corner='5,5,5,5'" darkbkimage="file='drawable/border_dark_5.png' corner='5,5,5,5'" darktextcolor="#FFCCCCCC"/>
+			</HorizontalLayout>
+			<HorizontalLayout padding="0,10,0,0" height="36">
+				<TSlider name="soundBoardVolumeSlider" width="275" sendmove="true" bkimage="file='drawable/slider_bg.png' mask='#ffff00ff'" foreimage="drawable/slider_progress.png"  value="50" min="0" max="100" padding="5,4,0,0"  height="16" thumbimage="drawable/slider_thumb.png" thumbsize="16, 16" darkbkimage="file='drawable/slider_bg_dark.png' mask='#ffff00ff'"/>
+			</HorizontalLayout>
+		</TVerticalLayout>
+	</TVerticalLayout>
+</Window>

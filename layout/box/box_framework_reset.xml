@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<Include source="x_common_styles" />
+	<TVerticalLayout width="952" childalign="center">
+		<TTabLayout name="resetTabLayout" selectedid="0">
+			<!--reset-->
+			<TVerticalLayout height="586" childalign="center" padding="0,0,0,80" inset="64,40,64,10" bkimage="file='drawable/bg_white_r20.png' corner='20,20,20,20'" darkbkimage="file='drawable/bg_1d1f2a_r20.png' corner='20,20,20,20'">
+				<CircleProgress name="boxResetProgress" height="320" width="320" circlewidth="30" min="0" max="100" value="1" bgcolor="#FFEAE9EC" fgcolor="#ff4d58fe" fillcolor="#ffffffff" darkbgcolor="#1AEAE9EC" darkfillcolor="#ff262937" valign="vcenter" textcolor="#3D3F52" darktextcolor="#ffffffff" font="32" resourcetext="true" text="boxReseting"/>
+				
+				<TLabel text="boxResetTip1" style="tv_main_20" font="22" width="515" height="60" wordbreak="true" align="center" padding="0,32,0,18"/>
+
+				<TLabel text="boxResetTip2" style="tv_main_20" font="18" padding="0,10,0,32"/>
+
+			</TVerticalLayout>
+
+			<!--processing after reset-->
+			<TVerticalLayout childalign="center" childvalign="vcenter" padding="0,0,0,80" inset="64,40,64,10" bkimage="file='drawable/bg_white_r20.png' corner='20,20,20,20'" darkbkimage="file='drawable/bg_1d1f2a_r20.png' corner='20,20,20,20'">
+				<Control width="408" height="324" bkimage="drawable/box/box_pic.png"/>
+				<THorizontalLayout height="40" childalign="center" childvalign="vcenter" padding="0,26,0,0">
+					<TLabel text="boxIniting" style="tv_gray_20" font="22"/>
+					<!--刷新-->
+					<RotateImage name="btnBoxResetRefresh" cursor="hand" height="28" width="28" bkimage="drawable/box/refresh.png" padding="10,0,0,0"/>
+				</THorizontalLayout>
+			</TVerticalLayout>
+		</TTabLayout>
+	</TVerticalLayout>
+</Window>

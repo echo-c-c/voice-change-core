@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window size="788,546" bktrans="true" textrenderinghint="4">
+	<TMAbsLayout bkimage="file='drawable/bg_white_15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_r15.png' corner='15,15,15,15'">
+		<TMLabel xy="32,32" width="200" height="32" text="email" resourcetext="true" font="2801" textcolor="textmain"/>
+		<TMButton cursor="hand" name="btnClose" xy="727,16" width="45" height="45" bkimage="drawable/icon_close.png" darkbkimage="drawable/icon_close_white.png" />
+		<TMLabel name="tvNoEmail" visible="false" xy="0,250" width="788" height="46" font="16" textcolor="texttip" resourcetext="true" text="noEmail" align="center"/>
+		<VerticalScrollBar vscrollbar="true" vbarstyle="halo" name="vlList" xy="32,101" width="720" height="445">
+
+		</VerticalScrollBar>
+	</TMAbsLayout>
+</Window>

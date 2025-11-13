@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<Default shared="true" name="VScrollBar" value="bordersize=&quot;1&quot; width=&quot;0&quot; bkcolor=&quot;#00FF00FF&quot; thumbnormalimage=&quot;drawable/transparent.png&quot; button1normalimage=&quot;drawable/transparent.png&quot; button2normalimage=&quot;drawable/transparent.png&quot;" />
+	<VerticalLayout width="588" childvalign="vcenter" inset="0,20,0,20">
+
+		<!--输入(麦克风)-->
+		<Control width="78" height="78" bkimage="drawable/icon_microphone.png" />
+		<HorizontalLayout padding="0,13,0,0" height="44" >
+			<Label text="selectMicText" resourcetext="true" width="300"  font="20" textcolor="#94919E" />
+			<Control />
+			<!--刷新-->
+			<RotateImage name="inputRefreshImage" cursor="hand" height="36" width="36" bkimage="drawable/icon_refresh.png" padding="25,10,12,0"/>
+		</HorizontalLayout>
+		<Combo name="inputDeviceCombo" padding="0,13,0,0" height="62" cursor="hand" scrollselect="false" font="20" textpadding="20,0,45,0" textcolor="#FF0A1629" bkimage="res='i_f2f4f7_r10' corner='10,10,10,10'" foreimage="file='drawable/down.png' dest='540,13,576,49'" itemtextpadding="20,0,20,0" itemfont="18" itemendellipsis="true" itemvalign="vcenter" >
+			<ListLabelElement text="麦克风阵列（适用于数字麦克风）" selected="true" height="62" />
+		</Combo>
+		<HorizontalLayout padding="0,13,0,0" height="44" >
+			<Label text="inputVolumeText" resourcetext="true" width="300" font="20" textcolor="#94919E" />
+			<Control />
+			<TEdit name="inputVolumeEdit" text="50" padding="0,5,0,0" width="68" height="34" textcolor="#3D3F52" font="20" bkimage="res='i_b_e9e9eb_white_5' corner='5,5,5,5'" align="center" bkcolor="#00000000" nativebkcolor="#00000000" darkbkimage="file='drawable/border_dark_5.png' corner='5,5,5,5'" darktextcolor="#FFCCCCCC"/>
+		</HorizontalLayout>
+		<TSlider name="inputVolumeSlider" width="580" sendmove="true" bkimage="file='drawable/slider_bg.png' mask='#ffff00ff'" foreimage="drawable/slider_progress.png"  value="50" min="0" max="100" padding="0,18,0,0"  height="16" thumbimage="drawable/slider_thumb.png" thumbsize="16, 16" darkbkimage="file='drawable/slider_bg_dark.png' mask='#ffff00ff'"/>
+
+		<HorizontalLayout height="50" padding="0,30,0,0" >
+			<Slider name="sliderAudio" width="592" step="1" bkimage="res='drawable/point_1.png'  xtiled='true' ytiled='true'" isstretchfore="false" foreimage="res='drawable/point.png'  xtiled='true' ytiled='true'"  value="0" min="0" max="100" height="20" mouse="false"/>
+		</HorizontalLayout>
+
+		<!--输出(耳机)-->
+		<Control padding="0,36,0,0" width="78" height="78" bkimage="drawable/icon_earphone.png" />
+		<HorizontalLayout padding="0,18,0,0" height="44" >
+			<Label text="selectSpeakerText" resourcetext="true" width="300"  font="20" textcolor="#94919E" />
+			<Control />
+			<!--刷新-->
+			<RotateImage name="outputRefreshImage" cursor="hand" height="36" width="36" bkimage="drawable/icon_refresh.png" padding="25,10,12,0"/>
+		</HorizontalLayout>
+		<Combo name="outputDeviceCombo" padding="0,13,0,0" height="62" cursor="hand" font="20" scrollselect="false" textpadding="20,0,45,0" textcolor="#FF0A1629" bkimage="res='i_f2f4f7_r10' corner='10,10,10,10'" foreimage="file='drawable/down.png' dest='540,13,576,49'" itemtextpadding="20,0,20,0" itemfont="18" itemendellipsis="true" itemvalign="vcenter" >
+			<ListLabelElement text="扬声器（适用于数字麦克风）" selected="true" height="62" width="800" />
+		</Combo>
+		<HorizontalLayout padding="0,13,0,0" height="44" >
+			<Label text="outputVolumeText" resourcetext="true" width="300" font="20" textcolor="#94919E" />
+			<Control />
+			<TEdit name="outputVolumeEdit" text="50" padding="0,5,0,0" width="68" height="34" textcolor="#3D3F52" font="20" bkimage="res='i_b_e9e9eb_white_5' corner='5,5,5,5'" align="center" bkcolor="#00000000" nativebkcolor="#00000000" darkbkimage="file='drawable/border_dark_5.png' corner='5,5,5,5'" darktextcolor="#FFCCCCCC"/>
+		</HorizontalLayout>
+		<TSlider name="outputVolumeSlider" width="580" sendmove="true" bkimage="file='drawable/slider_bg.png' mask='#ffff00ff'" foreimage="drawable/slider_progress.png"  value="50" min="0" max="100" padding="0,18,0,0"  height="16" thumbimage="drawable/slider_thumb.png" thumbsize="16, 16" darkbkimage="file='drawable/slider_bg_dark.png' mask='#ffff00ff'"/>
+
+	</VerticalLayout>
+</Window>

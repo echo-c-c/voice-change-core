@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<VerticalLayout vscrollbar="false">
+		<VerticalScrollBar name="homeVoiceLayout" vscrollbar="true" vbarstyle="halo">
+			<!--Banner-->
+			<BannerLayoutAnim name="topBannerLayoutAnim" height="246" padding="20,20,20,20" visible="false">
+				<Include source="layout/wnd_banner_root.xml" />
+				<Button name="btnTopBannerClose" width="46" height="46" cursor="hand" float="true" floatalign="top,right" normalimage="drawable/circle_close_normal.png" hotimage="drawable/circle_close_hot.png"/>
+			</BannerLayoutAnim>
+
+			<Control name="vTempHolder" height="50"/>
+			
+			<!--每日惊喜盲盒-->
+			<HorizontalLayout name="blindBoxVoiceLayout" height="30" padding="20,20,0,10">
+				<Option name="blindBoxVoiceOpt" width="30" height="30" cursor="hand" normalimage="drawable/icon_voice_panel_opened.png" selectedimage="drawable/icon_arrow_right.png" />
+				<Label text="dailyBlindBox" resourcetext="true" padding="10,0,0,0" textcolor="#FF94919E" autocalcwidth="true" font="18" />
+				<Label height="30" padding="12,0,0,0" textpadding="38,0,12,0" text="早8:00更新" autocalcwidth="true" textcolor="#FF4D58FE" font="18" foreimage="file='drawable/icon_free_time.png' dest='15,6,33,24'" bkimage="res='i_1a4d58fe_r10' corner='10,10,10,10'" />
+			</HorizontalLayout>
+			<TileLayoutEx name="blindBoxVoiceList" vscrollbar="false" itemsize="156,192" maxheight="1000000">
+			</TileLayoutEx>
+
+			<!--本周免费音色：标题+倒计时-->
+			<HorizontalLayout name="freeVoiceLayout" height="45" childvalign="vcenter" padding="20,20,0,20">
+				<Option name="freeVoiceOpt" width="30" height="30" cursor="hand" normalimage="drawable/icon_voice_panel_opened.png" selectedimage="drawable/icon_arrow_right.png" />
+				<Label height="30" text="nextSoundRefreshText" resourcetext="true" padding="10,0,0,0" textcolor="#FF94919E" autocalcwidth="true" font="18" />
+				<Label name="freeTimeLabel" height="30" padding="12,0,0,0" textpadding="38,0,12,0" text="0天20时42分" autocalcwidth="true" textcolor="#FF4D58FE" font="18" foreimage="file='drawable/icon_free_time.png' dest='15,6,33,24'" bkimage="res='i_1a4d58fe_r10' corner='10,10,10,10'" />
+				<Control/>
+				<!--上期免费音色-->
+				<TButton name="btnLastFreeVoice" text="lastFreeVoices" width="218" height="45" font="18" textcolor="#949494" align="left" cursor="hand" textpadding="10,0,0,0" padding="0,0,15,0" resourcetext="true" foreimage="file='drawable/down_26.png' dest='182,10,208,36'" bkimage="res='i_b_1a4d58fe_ffffff_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'"/>
+			</HorizontalLayout>
+	
+			<!--距离下次声音刷新：免费领取活动 + 声音列表-->
+			<TileLayoutEx name="freeVoiceList" vscrollbar="false" itemsize="156,192" maxheight="1000000">
+				<VerticalLayout name="freeActivityLayout" width="156" height="192" childalign="center" visible="false">
+					<HorizontalLayout width="162" height="162" bkimage="file='drawable/icon_free_activity_bg.png' dest='21,21,141,141'">
+						<AnimImageEx name="adGif" float="true" pos="21,21,141,141" width="120" height="120" bkimage="drawable/icon_free_activity_123.png" />
+						<Button cursor="hand" name="freeActivityBtn" float="true" pos="0,0,162,162" width="162" height="162" />
+					</HorizontalLayout>
+					<TLabel name="voiceLabel" text="freeCollectionText" resourcetext="true" float="true" pos="6,152,158,180" height="28" font="20" align="center" textcolor="#FF3D3F52" darktextcolor="#FFFFFF" />
+				</VerticalLayout>
+			</TileLayoutEx>
+
+			<!--定制声音-->
+			<HorizontalLayout name="customVoiceLayout" height="30" padding="20,20,0,10">
+				<Option name="customVoiceOpt" width="30" height="30" cursor="hand" normalimage="drawable/icon_voice_panel_opened.png" selectedimage="drawable/icon_arrow_right.png" />
+				<Label text="customVoiceText" resourcetext="true" padding="10,0,0,0" textcolor="#FF94919E" autocalcwidth="true" font="18" />
+			</HorizontalLayout>
+			<TileLayoutEx name="customVoiceList" vscrollbar="false" itemsize="156,192" maxheight="1000000">
+			</TileLayoutEx>
+
+			<!--我的声音资产-->
+			<HorizontalLayout name="myVoiceLayout" height="30" padding="20,20,0,10">
+				<Option name="myVoiceOpt" width="30" height="30" cursor="hand" normalimage="drawable/icon_voice_panel_opened.png" selectedimage="drawable/icon_arrow_right.png" />
+				<Label text="myVoiceAssetsText" resourcetext="true" padding="10,0,0,0" textcolor="#FF94919E" autocalcwidth="true" font="18" />
+			</HorizontalLayout>
+			<TileLayoutEx name="myVoiceList" vscrollbar="false" itemsize="156,192" maxheight="1000000">
+			</TileLayoutEx>
+			
+			<Control height="20"/>
+		</VerticalScrollBar>
+
+
+		<VerticalLayout name="searchLayout" float="0,0,1,1" mouse="false">
+			<VerticalLayout mouse="false" padding="0,0,20,0">
+				<Control name="searchHolder" width="100" height="0" mouse="false" visible="false"/>
+				<!--搜索和过滤-->
+				<THorizontalLayout height="70" childvalign="vcenter" inset="20,0,20,0" mouse="false" bkcolor="#fff4f5ff" darkbkcolor="#ff181922">
+					<!--搜索-->
+					<THorizontalLayout height="45" width="400" bkimage="res='i_b_1a4d58fe_ffffff_r10' corner='10,10,10,10'" childvalign="vcenter" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'">
+						<Control width="26" height="26" bkimage="drawable/icon_search.png" padding="10,0,10,0"/>
+						<TEdit name="homeSearchEdit" tipvalue="searchText" resourcetext="true" font="20" bkcolor="#00000000" nativebkcolor="#00000000" textcolor="#ff000000" darktextcolor="#ff999999"/>
+						<Button cursor="hand" name="homeSearchCleanBtn" width="24" height="24" bkimage="drawable/icon_text_delete.png" padding="10,0,10,0" visible="false"/>
+					</THorizontalLayout>
+
+					<Control mouse="false"/>
+
+					<!--过滤-->
+					<THorizontalLayout width="180" height="45" childvalign="vcenter" padding="20,0,0,0" bkimage="res='i_b_1a4d58fe_ffffff_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'">
+						<Control width="46" height="44" bkimage="file='drawable/bg_4D58FE_a7_r10_left.png' corner='10,10,10,10'" foreimage="file='drawable/icon_filter.png' dest='10,9,36,35'"/>
+						<TCombo name="homeFilterCombo" textpadding="10,0,10,0" height="50" font="18" textcolor="#949494" itemtextpadding="10,0,0,0"  bkimage="res='drawable/down_26.png' dest='90,10,116,36'" itemfont="16" itemtextcolor="#FF0A1629" itemendellipsis="true" itemselectedbkcolor="#FFF2F4F7" itemhotbkcolor="#FFF2F4F7" itemvalign="vcenter">
+							<ListLabelElement name="homeFilterAll" text="全部" selected="true" height="50" />
+							<ListLabelElement name="homeFilterMale" text="男" height="50" />
+							<ListLabelElement name="homeFilterFemale" text="女" height="50" />
+						</TCombo>
+						<Button name="homeFilterBtn" cursor="hand" width="180" height="45" float="true"/>
+					</THorizontalLayout>
+
+					<!--刷新-->
+					<RotateImage name="homeRefreshBtn" repeat="1000" clickplay="false" cursor="hand" height="34" width="34" bkimage="drawable/icon_refresh_voice.png" padding="25,10,0,0"/>
+				</THorizontalLayout>
+			</VerticalLayout>
+		</VerticalLayout>
+
+		<!--上期免费音色提示-->
+		<Label name="tvLastFreeVoiceTip" width="218" height="63" textpadding="0,10,0,0" align="center" float="true" pos="0,0,0,0" text="lastFreeVoiceTip" resourcetext="true" textcolor="#FF4D58FE" font="14" showhtml="true" wordbreak="true" bkimage="file='drawable/bg_bubble_theme.png' corner='15,30,15,15'"/>
+		
+		<!--回到顶部-->
+		<VerticalLayout name="gotoTopHomeLayout" width="73" height="200" float="true" floatalign="right,bottom" visible="false" mouse="false">
+			<Button name="gotoTopHomeBtn" cursor="hand" width="44" height="44" normalimage="drawable/icon_goto_top.png" hotimage="drawable/icon_goto_top_hover.png"/>
+		</VerticalLayout>
+
+		<!--迎新活动入口-->
+		<VerticalLayout name="nuActivityBannerLayout" float="true" floatalign="bottom,right" width="262" height="197" visible="false" mouse="false">
+			<MovedBanner name="nuActivityBannerBtn" float="true" floatalign="bottom,right" width="180" height="180" cursor="hand" bkimage="drawable/icon_big_reward_entry.png" iscircle="false"/>
+			<Control visible="false" name="nuActivityTip" float="true" width="232" height="43" bkimage="drawable/icon_big_reward_tip.png"/>
+		</VerticalLayout>
+		<!--tip-->
+		<Label name="tvVITipText" valign="top" height="35" autocalcwidth="true" float="true" textpadding="8,4,8,0" font="14" textcolor="#FFFFFFFF" resourcetext="true"/>
+	</VerticalLayout>
+</Window>

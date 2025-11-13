@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="698, 754" bktrans="true" textrenderinghint="4">
+	<Include source="x_common_styles" />
+
+	<TVerticalLayout childvalign="bottom">
+		<TVerticalLayout height="698" childalign="center" themeroot="true" bkimage="file='drawable/bg_ffffff_r15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_r15.png' corner='15,15,15,15'">
+			<Control width="600" height="428" padding="0,20,0,0" bkimage="drawable/box/box_connect.png"/>
+
+			<TLabel text="uncheckBoxTitle" style="tv_main_22" padding="0,20,0,0"/>
+			<TLabel text="uncheckBoxContent" style="tv_5a5666_18" padding="60,10,60,50" wordbreak="true" height="50" align="center" darktextcolor="#FF94919E"/>
+
+			<THorizontalLayout height="52" childalign="center" childpadding="20">
+				<Button name="btnBack" width="200" height="52" text="backText" style="btn_border_style"/>
+				<LoadingButton name="btnRefresh" width="200" height="52" text="connectAndRefresh" style="btn_fill_style"/>
+			</THorizontalLayout>
+		</TVerticalLayout>
+
+		<Button name="btnBuyBox" width="265" height="112" cursor="hand" float="true" floatalign="right" bkimage="drawable/box/box_buy_top.png"/>
+	</TVerticalLayout>
+</Window>

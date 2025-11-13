@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="373,560" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout themeroot="true">
+		<TVerticalLayout width="346" inset="0,0,0,20" name="filterListLayout" bkimage="drawable/filter_popup_bg.png" darkbkimage="drawable/filter_popup_bg_dark.png">
+			<TLabel height="28" padding="40,26,20,0" resourcetext="true" autocalcwidth="true" text="近期使用列表" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" font="221" align="center"/>
+
+			<VerticalScrollBar name="recentVoiceScrollbar" vscrollbar="true" vbarstyle="halo" padding="30,20,30,20">
+			</VerticalScrollBar>
+		</TVerticalLayout>
+
+		<Label name="tvLoveTip" width="120" height="36" float="true" pos="253,30,373,66" visible="false" mouse="false" text="添加至我的喜欢" font="14" textpadding="10,0,8,5" textcolor="#ffffff" bkimage="file='drawable/bg_tip_left_common.png' corner='30,10,10,20'"/>
+	</TVerticalLayout>
+</Window>

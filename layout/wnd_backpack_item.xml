@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<BackpackRoot width="170" height="222" childalign="center" childvalign="top">
+		<VerticalLayout height="152" childalign="center" childvalign="vcenter" padding="0,20,0,0">
+			<!--外边框-->
+			<Control name="borderImage" visible="false" width="152" height="152" float="true" floatalign="center,vcenter" bkimage="file='drawable/out_border.png'" mouse="false"/>
+			<!--图标-->
+			<UrlImage name="picImage" cursor="hand" width="134" height="134" bkimage="drawable/icon_default_clone_voice.png"/>
+		</VerticalLayout>
+		<!--立即使用-->
+		<HorizontalLayout name="useNowLayout" visible="false" float="true" pos="0,144,164,176" width="164" height="32" childalign="center">
+			<Button name="useNowBtn" cursor="hand" font="16" text="useNow" autocalcwidth="true" width="86" height="30" resourcetext="true" textpadding="0,0,0,2" textcolor="#ffffffff" disabledtextcolor="#ffffffff" bkimage="file='drawable/use_now_bg.png'"/>
+		</HorizontalLayout>
+		<!--音色名-->
+		<TLabel name="nameLabel" font="20" textcolor="#FF3D3F52" darktextcolor="#FFFFFF" align="center" endellipsis="true"/>
+
+		<!--倒计时时间-->
+		<Label name="voiceTimer" visible="false" width="140" height="32" float="true" text="10天12时59秒" pos="15,0,155,32" textpadding="36,0,0,0" font="16" textcolor="#FF4D58FE" bkimage="file='drawable/icon_clone_voice_timer_bg.png' corner='50,16,50,16'" />
+
+	</BackpackRoot>
+</Window>

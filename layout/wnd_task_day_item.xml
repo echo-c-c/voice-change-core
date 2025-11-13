@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<TVerticalLayout name="weekdayItemLayout" height="148" childalign="center" bkimage="file='drawable/bg_4D58FE_a10_12.png' corner='12,12,12,12'">
+		<Label name="coinLabel" height="30" font="24" text="+15" textcolor="#FF94919E" autocalcwidth="true" align="center" padding="0,10,0,0"/>
+		<Control name="miniBoxHolder" width="102" height="84" visible="false" padding="0,-10,0,0" bkimage="drawable/task/mini_box_icon_disable.png"/>
+		<BkImgAnimUI name="miniBoxBtn" width="102" height="84" cursor="hand" padding="0,-10,0,0" visible="false" richevent="true" autoplay="false" totalFrame="20" realFrame="20" duration="2000" imgPrefix="drawable/box_mini_small/box"/>
+		<Control/>
+		<Control name="statusIcon" width="54" height="54" padding="0,0,0,5" bkimage="drawable/task/task_coin.png"/>
+		<Control/>
+		<TButton name="weekdayBtn" height="34" font="16" text="" cursor="hand" textcolor="#4D58FE" hottextcolor="#FFFFFF" disabledtextcolor="#94919E" pushedtextcolor="#4D58FE" align="center"
+				normalimage="file='drawable/border_theme_white_r12_a10.png' corner='12,12,12,12'" hotimage="file='drawable/bg_theme_r12.png' corner='12,12,12,12'"
+				darknormalimage="file='drawable/border_theme_white_r12_a80.png' corner='12,12,12,12'"
+				disabledimage="file='drawable/bg_4D58FE_a10_12_bottom.png' corner='12,0,12,0'"/>
+	</TVerticalLayout>
+</Window>

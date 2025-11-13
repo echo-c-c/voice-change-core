@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="1440, 1064" bktrans="true" textrenderinghint="4">
+	<ClaimRewardsAnim name="animLayoutRoot" childvalign="vcenter">
+
+		<Button name="CloseBtn" width="1440" height="1064" float="true" cursor="hand" bkcolor="#338A98FE"/>
+
+		<HorizontalScrollBar bkimage="drawable/icon_free_activity_success_bg.png" name="contentLayout" height="414" hscrollbar="true" hbarstyle="halo333" childalign="center">
+
+		</HorizontalScrollBar>
+		
+		<VerticalLayout name="animLayout" width="596" height="535" float="true" floatalign="center,vcenter" mouse="false" mousechild="false">
+			<AnimImageEx name="winAnim" bkimage="file='drawable/win/icon_free_activity_success01.png'" width="596" height="171" />
+			<Control/>
+			<Label name="closeTipLabel" text="closeBlankText" resourcetext="true" textcolor="#FFFFFF" align="center" font="2002"/>
+		</VerticalLayout>
+</ClaimRewardsAnim>
+</Window>

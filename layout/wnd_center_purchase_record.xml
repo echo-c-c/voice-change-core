@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<VerticalLayout>
+		<TLabel text="purchaseRecordText" resourcetext="true" padding="32,34,0,0" height="20" font="20" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+		<TabLayout name="purchaseRecordTabLayout" selectedid="1" >
+			<VerticalLayout>
+				<HorizontalLayout padding="0,174,0,0" height="344" childalign="center">
+					<Control width="366" height="344" bkimage="drawable/icon_favorite_empty.png" />
+				</HorizontalLayout>
+				<HorizontalLayout padding="0,38,0,0" height="30" childalign="center">
+					<Label text="beEmptyOfText" resourcetext="true" autocalcwidth="true" font="22" textcolor="#FF94919E" />
+					<Button name="goAllVoiceBtn" cursor="hand" text="menuSquareText" resourcetext="true" autocalcwidth="true" font="22" textcolor="#FF4D58FE"/>
+					<Label text="chooseLikeSoundText" resourcetext="true" autocalcwidth="true" font="22" textcolor="#FF94919E" />
+				</HorizontalLayout>
+			</VerticalLayout>
+			<VerticalScrollBar name="purchaseRecordLayout" padding="32,35,21,35" childpadding="43" childalign="center" vscrollbar="true" vbarstyle="halo">
+			</VerticalScrollBar>
+		</TabLayout>
+	</VerticalLayout>
+</Window>

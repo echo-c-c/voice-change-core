@@ -1,0 +1,22 @@
+# Voice Changer 授权系统依赖
+
+# Web框架
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+flask==3.0.0
+flask-cors==4.0.0
+
+# 数据库
+pymysql==1.1.0
+
+# 加密和安全
+cryptography==41.0.7
+pyjwt==2.8.0
+
+# HTTP请求
+requests==2.31.0
+
+# 系统信息（Windows）
+wmi==1.5.1; sys_platform == 'win32'
+pywin32==306; sys_platform == 'win32'
+

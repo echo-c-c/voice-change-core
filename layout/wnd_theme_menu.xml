@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="372,140" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout name="menuLayout" bkimage="file='drawable/bg_white_r8.png' corner='8,8,8,8'" darkbkimage="file='drawable/bg_262937_r8.png' corner='8,8,8,8'" inset="10,10,10,10">
+		<TButton name="tvLight" height="40" cursor="hand" textpadding="8,0,0,0" font="16" textcolor="#FF3D3F52" darktextcolor="#FFFFFF" hottextcolor="#4d58fe" text="themeLightText" resourcetext="true" align="left" hotimage="file='drawable/bg_4D58FE_a10_8.png' corner='8,8,8,8'"/>
+		<TButton name="tvDark" height="40" cursor="hand" textpadding="8,0,0,0" font="16" textcolor="#FF3D3F52" darktextcolor="#FFFFFF" hottextcolor="#4d58fe" text="themeDarkText" resourcetext="true" align="left" hotimage="res='drawable/bg_4D58FE_a10_8.png' corner='8,8,8,8'"/>
+		<TButton name="tvSystem" height="40" cursor="hand" textpadding="8,0,0,0" font="16" textcolor="#FF3D3F52" darktextcolor="#FFFFFF" hottextcolor="#4d58fe" text="themeSystemText" resourcetext="true" align="left" hotimage="res='drawable/bg_4D58FE_a10_8.png' corner='8,8,8,8'"/>
+	</TVerticalLayout>
+</Window>

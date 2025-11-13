@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="694, 546" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout themeroot="true" name="rootLayout" height="100" inset="30,30,30,30" childalign="center" bkimage="file='drawable/bg_white_15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_15.png' corner='15,15,15,15'">
+		<!--back / close btn-->
+		<HorizontalLayout height="45">
+			<TLabel width="200" height="40" font="2801" text="historyText" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+			<Control/>
+			<TButton name="closebtn" width="45" height="45" cursor="hand" tooltip="closeText" resourcetext="true" bkimage="file='drawable/icon_close.png'" darkbkimage="file='drawable/icon_close_white.png'"/>
+		</HorizontalLayout>
+
+		<TabLayout name="historyTabLayout" padding="0,10,0,10" bkimage="file='drawable/task/bg_task_exchange.png' corner='12,12,12,12'" selectedid="1">
+			<VerticalScrollBar name="historyLayout" vscrollbar="true" vbarstyle="halo" childpadding="15" childalign="center" inset="15,15,15,15">
+			</VerticalScrollBar>
+			<Label height="400" font="20" text="historyEmptyText" resourcetext="true" align="center" valign="vcenter" textcolor="#FF3D3F52"/>
+		</TabLayout>
+		
+	</TVerticalLayout>
+</Window>

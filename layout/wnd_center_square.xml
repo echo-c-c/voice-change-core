@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<VerticalLayout name="squareRootLayout" vscrollbar="false">
+		<HorizontalLayout height="50" padding="20,10,20,10" childalign="center" childvalign="vcenter">
+			<!--搜索-->
+			<ClearEdit name="squareSearchView" height="44" tipvalue="searchText" bkimage="res='i_b_1a4d58fe_ffffff_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'"/>
+
+			<!--过滤-->
+			<TButton name="btnSquareFilter" width="80" height="34" cursor="hand" padding="20,0,0,0" text="filterText" textpadding="36,0,0,0" resourcetext="true" font="20" textcolor="#94919E" hottextcolor="#3D3F52" darkhottextcolor="#FFFFFF" foreimage="file='drawable/icon_filter_gray.png' dest='0,0,34,34'" hotforeimage="file='drawable/icon_filter_black.png' dest='0,0,34,34'" darkhotforeimage="file='drawable/icon_filter_white.png' dest='0,0,34,34'"/>
+			<Button name="btnSquareHolder" width="80" height="34" cursor="hand" padding="20,0,0,0" text="filterText" textpadding="36,0,0,0" resourcetext="true" font="20" textcolor="#4D58FE" visible="false" foreimage="file='drawable/icon_filter_theme.png' dest='0,0,34,34'"/>
+			<Control name="squareRedFlag" cursor="hand" width="12" height="42" visible="false" padding="-3,20,0,0" bkimage="file='drawable/task/task_red.png' dest='0,0,12,12'"/>
+			
+			<!--刷新-->
+			<RotateImage name="squareRefreshBtn" cursor="hand" height="34" width="34" bkimage="drawable/icon_refresh_voice.png" padding="26,0,0,0"/>
+		</HorizontalLayout>
+		
+		<!--标签分类列表-->
+		<TagLayout name="squareTagLayout" height="60" tagGroupName="squareTagGroup" padding="30,0,20,0"/>
+
+		<!--音色列表-->
+		<VerticalScrollBar name="squareVoiceLayout" vscrollbar="true" vbarstyle="halo" scrollstepsize="40">
+			<TileLayoutEx name="squareVoiceList" vscrollbar="false" itemsize="200,266" padding="20,0,30,10" maxheight="1000000">
+			</TileLayoutEx>
+		</VerticalScrollBar>
+
+		<!--未找到音色的空视图-->
+		<VerticalLayout name="squareEmptyLayout" childalign="center" childvalign="vcenter" visible="false">
+			<Control width="366" height="344" bkimage="drawable/icon_empty.png"/>
+			<Label text="squareEmptyText" resourcetext="true" align="center" font="20" textcolor="#ff888888"/>
+		</VerticalLayout>
+
+		<!--回到顶部-->
+		<VerticalLayout name="gotoTopSquareLayout" width="73" height="180" float="true" floatalign="right,bottom" visible="false" mouse="false">
+			<Button name="gotoTopSquareBtn" cursor="hand" width="44" height="44" normalimage="drawable/icon_goto_top.png" hotimage="drawable/icon_goto_top_hover.png"/>
+		</VerticalLayout>
+
+		<!--试用券-->
+		<VerticalLayout name="ticketRoot" width="141" height="130" float="true" floatalign="right,bottom" visible="false" mouse="false">
+			<TicketLayout name="ticketLayout" width="141" height="130">
+				<Button name="ticketBg" width="106" height="66" cursor="hand" bkimage="drawable/ticket/ticket_bg_close.png" float="true" floatalign="right,vcenter"/>
+				<HorizontalLayout name="ticketIconNumLayout" width="141" height="80" childvalign="bottom" mouse="false" padding="45,16,0,0">
+					<Control name="ticketIcon" width="83" height="64" bkimage="drawable/ticket/ticket_logo_83.png" mouse="false"/>
+					<StrokeLabel name="ticketNum" width="50" height="30" font="24" bkimage="file='drawable/x0.png' dest='0,5,32,25'" mouse="false" strokecolor="#ff4d58fe" textcolor="#ffffffff" fontsize="20" padding="-25,0,0,3"/>
+				</HorizontalLayout>
+				<Button name="ticketRule" height="30" width="80" font="14" text="ticketRuleText" resourcetext="true" textcolor="#ff888888" hottextcolor="#ff4d58fe" visible="false" cursor="hand" padding="45,-6,0,0" textpadding="12,0,0,0" foreimage="file='drawable/ticket/ticket_problem_gray.png' dest='0,8,14,22'" hotforeimage="file='drawable/ticket/ticket_problem_blue.png' dest='0,8,14,22'" />
+			</TicketLayout>
+		</VerticalLayout>
+
+		<!--音色动画-->
+		<VerticalLayout name="voiceAnimRoot" width="240" height="310" float="true" pos="18, 123, 258, 433" childalign="center" childvalign="vcenter" visible="false">
+			<VerticalLayout childalign="center" childvalign="vcenter">
+				<ScaleLayoutAnim name="voiceAnimLayout" width="212" height="278" childalign="center" childvalign="vcenter">
+					<Control name="voiceShot" width="200" height="266" iscircle="false" bkcolor="#fff1f1f1"/>
+					<Control float="0,0,1,1" bkimage="drawable/border_square_anim.png"/>
+				</ScaleLayoutAnim>
+			</VerticalLayout>
+		</VerticalLayout>
+
+		<Label name="tvHotInfoTip" height="36" width="130" font="14" text="此音色已被使用0次" textpadding="10,0,10,5" textcolor="#ffffff" bkimage="file='drawable/bg_tip_left_common.png' corner='30,10,10,10'" float="true" visible="false"/>
+</VerticalLayout>
+</Window>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<Style name="tab_style" value="font=&quot;20&quot; selectedfont=&quot;2002&quot; cursor=&quot;hand&quot; textcolor=&quot;#FF94919E&quot; hottextcolor=&quot;#FF5A5666&quot; selectedtextcolor=&quot;#FF4D58FE&quot; darktextcolor=&quot;#FFBBBBBB&quot; darkhottextcolor=&quot;#FFE3E0ED&quot; darkselectedtextcolor=&quot;#FFFFFFFF&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; selectedimage=&quot;file='drawable/line_bottom_theme.png' corner='2,2,2,3'&quot;"/>
+
+	<VerticalLayout childalign="center" vscrollbar="false">
+		<!--Tab-->
+		<THorizontalLayout name="packTabbarLayout" height="36" padding="24,20,24,0" childvalign="vcenter">
+			<TOption name="opTabSquare" selected="true" group="audioTabBtn" text="textVoice" style="tab_style"/>
+			<TOption name="opTabSoundBoard" group="audioTabBtn" padding="88,0,6,0" text="menuSoundBoardText" style="tab_style"/>
+			<Control name="ivSoundBoardNew" width="48" height="20" bkimage="drawable/new.png" visible="false"/>
+			<TOption name="opTabPack" group="audioTabBtn" padding="88,0,6,0" text="textPack" style="tab_style"/>
+			<Control name="ivPackNew" width="48" height="20" bkimage="drawable/new.png" visible="false"/>
+		</THorizontalLayout>
+		
+		<TControl name="packTabbarLine" height="1" bkcolor="#FFE9E9EB" darkbkcolor="#ff393c49" padding="24,0,24,20"/>
+		
+		<TabLayout name="mallTabLayout">
+			<VerticalLayout>
+				<Include source="x_center_square" />
+			</VerticalLayout>
+			<VerticalLayout>
+				<Include source="x_mall_sound_board" />
+			</VerticalLayout>
+			<VerticalLayout>
+				<Include source="x_center_pack" />
+			</VerticalLayout>
+		</TabLayout>
+	</VerticalLayout>
+</Window>

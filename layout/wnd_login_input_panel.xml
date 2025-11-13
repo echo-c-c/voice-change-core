@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<VerticalLayout name="vlInputPanel" xy="0,0" width="562" height="828">
+		<Control padding="191,48,0,0" width="180" height="172" bkimage="drawable/login_logo.png" />
+		<!--tab部分-->
+		<HorizontalLayout name="loginTabBtnLayout" childpadding="40" childalign="center" childvalign="vcenter" padding="33,53,0,0" width="828" height="32">
+			<VerticalLayout width="120">
+				<TOption name="phoneLoginBtn" cursor="hand" group="loginTabBtn" autocalcwidth="true" text="phoneLoginText" resourcetext="true" height="28" textcolor="#FF3D3F52" selectedtextcolor="#FF4D58FE" darktextcolor="#FFFFFFFF" font="20"/>
+				<Control name="phoneLoginLine" bkcolor="#FF4D58FE" width="120" height="4" padding="0,0,0,0"/>
+			</VerticalLayout>
+			<VerticalLayout width="100" >
+				<TOption name="keycodeLoginBtn" cursor="hand" selected="true" group="loginTabBtn" autocalcwidth="true" text="keycodeLoginText" resourcetext="true" height="28" textcolor="#FF3D3F52" selectedtextcolor="#FF4D58FE" darktextcolor="#FFFFFFFF" font="20"/>
+				<Control name="keycodeLoginLine" bkcolor="#FF4D58FE" width="100" height="4" padding="0,0,0,0"/>
+			</VerticalLayout>
+			<VerticalLayout width="100">
+				<TOption name="idLoginBtn" cursor="hand" group="loginTabBtn" autocalcwidth="true" text="idLoginText" resourcetext="true" height="28" textcolor="#FF3D3F52" font="20" selectedtextcolor="#FF4D58FE" darktextcolor="#FFFFFFFF" bottombordersize="1" />
+				<Control name="idLoginLine" bkcolor="#FF4D58FE" width="100" height="4" padding="0,0,0,0"/>
+			</VerticalLayout>
+			<Control />
+		</HorizontalLayout>
+		<Control height="18" />
+		<!--账号输入-->
+		<THorizontalLayout name="userIdLayout" padding="35,12,0,0" width="496" height="68" bkimage="res='i_b_e9e9eb_f2f4f7_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'">
+			<TabLayout name="phoneTabLayout" width="108" inset="1,1,1,1">
+				<THorizontalLayout width="108" height="66" bkimage="res='i_b_1a4d58fe_ffffff_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_dark_r10.png' corner='10,10,10,10'">
+					<Label name="areaCodeLabel" textcolor="#94919E" font="20" padding="0,0,35,0" align="center"/>
+					<Button name="areaCodeBtn" cursor="hand" width="108" height="68" float="true" bkimage="file='drawable/icon_drop_down.png' dest='56,14,96,54'" />
+				</THorizontalLayout>
+				<HorizontalLayout padding="30,20,0,0" width="28" height="28" bkimage="drawable/icon_phone.png">
+				</HorizontalLayout>
+			</TabLayout>
+			<TEdit name="userIdEdit" tipvalue="userIdTip" padding="12,0,0,0" font="20" bkcolor="#00000000" nativebkcolor="#00000000" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+		</THorizontalLayout>
+		<!--密码输入-->
+		<VerticalLayout name="passwordLayout" padding="35,42,0,0" width="496" height="98">
+			<HorizontalLayout width="496" height="68">
+				<THorizontalLayout name="passwordEditLayout" childpadding="12" bkimage="res='i_b_e9e9eb_f2f4f7_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'">
+					<Control padding="30,20,0,0" width="28" height="28" bkimage="drawable/icon_pwd.png"/>
+					<TEdit name="passWordEdit" tipvalue="passWordTip" passwordchar="●" resourcetext="true" font="20" bkcolor="#00000000" nativebkcolor="#00000000" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+				</THorizontalLayout>
+			</HorizontalLayout>
+			<HorizontalLayout name="hlRegister" padding="0,4,0,0" width="496" height="25" childalign="right">
+				<Label autocalcwidth="true" text="noAccount" resourcetext="true" font="18" height="25" textcolor="#94919E" />
+				<Button name="btnRegisterNow" cursor="hand" autocalcwidth="true" text="registerNow" resourcetext="true" font="18" height="25" textcolor="#4D58FE"/>
+			</HorizontalLayout>
+			<Control />
+		</VerticalLayout>
+		<!--验证码输入-->
+		<VerticalLayout name="keycodeLayout" padding="35,42,0,0" width="496" height="98">
+			<HorizontalLayout width="496" height="68">
+				<THorizontalLayout name="keycodeEditLayout" childpadding="12" bkimage="res='i_b_e9e9eb_f2f4f7_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_262937_r10.png' corner='10,10,10,10'">
+					<Control padding="30,20,0,0" width="28" height="28" bkimage="drawable/icon_sms_code.png"/>
+					<TEdit name="keycodeEdit" tipvalue="verCodeTip" resourcetext="true" font="20" bkcolor="#00000000" nativebkcolor="#00000000" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+				</THorizontalLayout>
+				<Button cursor="hand" name="sendKeyCodeBtn" text="sendKeyText" resourcetext="true" padding="32,0,0,0" textcolor="#4D58FE" width="160" height="68" bkimage="res='i_b_4d58fe_r10' corner='10,10,10,10'" hotimage="file='drawable/icon_fill_4d58fe_r10.png' corner='10,10,10,10'" align="center" font="20"/>
+			</HorizontalLayout>
+			<Label name="autoRegisterTip" text="autoRegisterTipText" resourcetext="true" padding="0,10,0,0" font="18" height="20" textcolor="#94919E" />
+		</VerticalLayout>
+		<!--登录按钮-->
+		<Button cursor="hand" name="loginBtn" padding="35,80,0,0" font="24" textcolor="#ffffffff" width="496" height="68" text="loginText" resourcetext="true" bkimage="res='i_5058f5_r14' corner='14,14,14,14'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'"/>
+		<HorizontalLayout padding="35,22,0,0" width="496" height="20">
+			<Option name="agreeBtn" selected="false" width="20" height="20" normalimage="drawable/checkbox_unselect.png" selectedimage="drawable/checkbox_select.png" />
+			<TButton name="agreeTextBtn" cursor="hand" text="agreeText" resourcetext="true" padding="12,0,0,0" autocalcwidth="true" textcolor="#000000" darktextcolor="#FFFFFFFF" font="18" />
+			<Button cursor="hand" name="userAgreementBtn" resourcetext="true" text="userAgreementText" autocalcwidth="true" textcolor="#4D58FE" font="18" />
+			<Button cursor="hand" name="privacyPolicyBtn" text="privacyPolicyText" resourcetext="true" autocalcwidth="true" textcolor="#4D58FE" font="18" />
+			<Control />
+			<Button cursor="hand" name="forgotPasswordBtn" text="forgotPasswordText" resourcetext="true" autocalcwidth="true" textcolor="#4D58FE" font="18" />
+			<Button cursor="hand" name="returnLoginBtn" visible="false" text="returnLoginText" resourcetext="true" autocalcwidth="true" textcolor="#4D58FE" font="18" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'"/>
+		</HorizontalLayout>
+		<VerticalLayout>
+			<Control name="agreeTip" width="156" height="35" padding="40,10,0,0" bkimage="drawable/icon_read_tip.png" visible="false"/>
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

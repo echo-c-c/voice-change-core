@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="828, 694" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout themeroot="true" bkimage="file='drawable/bg_ffffff_r15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_r15.png' corner='15,15,15,15'">
+		<HorizontalLayout padding="55,30,30,0" height="52">
+			<TLabel text="buyVoiceTitleText" resourcetext="true" name="buyVoiceTitleLabel" height="30" font="22" padding="0,21,0,0" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+			<Control />
+			<TButton name="closebtn" tooltip="closeText" cursor="hand" width="45" height="45" resourcetext="true" bkimage="file='drawable/icon_close.png'" darkbkimage="file='drawable/icon_close_white.png'"/>
+		</HorizontalLayout>
+		<!--温馨提示-->
+		<THorizontalLayout width="700" height="54" padding="55,14,0,0" bkimage="file='drawable/bg_fffae8_10.png' corner='10,10,10,10'" darkbkimage="file='drawable/bg_181922_10.png' corner='10,10,10,10'">
+			<Label name="promptIconLabel" padding="16,16,0,0" width="22" height="22" bkimage="drawable/icon_pro_tip.png" />
+			<Label name="promptLabel" text="buyPromptText" resourcetext="true" padding="15,18,0,0" font="16" autocalcwidth="true" height="18" textcolor="#94919E" />
+		</THorizontalLayout>
+		
+		<TabLayout name="mainTabLayout" selectedid="0">
+			<!--猫饼支付-->
+			<VerticalLayout>
+				<VerticalLayout padding="55,34,55,0" height="314">
+					<HorizontalLayout height="188">
+						<Control float="true" pos="67,31,0,0" width="584" height="128" bkimage="drawable/icon_purchase_voice_bg.png" />
+						<RoundImage name="coverImage" float="true" pos="265,0,0,0" width="188" height="188" />
+					</HorizontalLayout>
+					<TLabel name="voiceNameLabel" height="30" text="上上签" padding="0,12,0,0" font="24" align="center" textcolor="#FF000000" darktextcolor="#FFFFFFFF"/>
+					<HorizontalLayout height="52" padding="0,32,0,0">
+						<Control />
+						<HorizontalLayout width="168" height="52">
+							<Button name="buyVoiceBtn" cursor="hand" width="168" height="52" font="22" textcolor="#FFFFFFFF" normalimage="res='i_4d58fe_r10' corner='10,10,10,10'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'" disabledimage="file='drawable/icon_bfbec6_r10.png' corner='10,10,10,10'" />
+							<HorizontalLayout name="moneyLayout" float="true" pos="0,0,168,52" mouse="false" childalign="center" childvalign="vcenter" >
+								<Label width="32" height="32" mouse="false" bkimage="drawable/icon_cat_cake.png" />
+								<Control width="10"/>
+								<Label name="realMoneyLabel" text="3900" mouse="false" textcolor="#FFFFFFFF" autocalcwidth="true" font="22" height="32" />
+								<Control width="4"/>
+								<LineLabel name="originalMoneyLabel" text="3900" mouse="false" textcolor="#99FFFFFF" autocalcwidth="true" font="16" height="32" textpadding="0,4,0,0" />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						<Control />
+						<!--优惠券-->
+						<THorizontalLayout name="couponLayout" float="true" pos="70,4,0,0" width="180" height="44" bkimage="file='drawable/bg_coupon_r10.png'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'" >
+							<TButton name="selectCouponBtn" text="selectCouponText" resourcetext="true" textpadding="20,0,40,0" align="left" font="16" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+							<Button name="menuArrowBtn" pos="142,9,168,35" float="true" mouse="false" normalimage="drawable/down_26.png" disabledimage="drawable/up_26.png" />
+						</THorizontalLayout>
+					</HorizontalLayout>
+				</VerticalLayout>
+				<TabLayout name="buyMethodTabLayout">
+					<VerticalLayout>
+						<HorizontalLayout height="18" padding="0,16,0,0">
+							<Control />
+							<Label text="buyBalanceText" resourcetext="true" textcolor="#FF94919E" font="16" height="18" autocalcwidth="true"  />
+							<Label name="remainCakeMoneyLabel" text="9999999" textcolor="#FF4D58FE" font="16" height="18" autocalcwidth="true" />
+							<Label text="catCakeText" resourcetext="true" textcolor="#FF94919E" font="16" height="18" autocalcwidth="true" />
+							<Control />
+						</HorizontalLayout>
+						<Control />
+					</VerticalLayout>
+					<VerticalLayout>
+						<HorizontalLayout height="20" padding="0,14,0,0">
+							<Control />
+							<Control width="20" height="20" bkimage="drawable/icon_notice_cat_cake.png" />
+							<Label text="catCakesInsufficientText" resourcetext="true" textcolor="#FFE94F4F" padding="8,0,0,0" font="18" height="20" autocalcwidth="true" />
+							<Control />
+						</HorizontalLayout>
+						<HorizontalLayout height="20" padding="0,44,0,0">
+							<Control />
+							<Button name="fastPayBtn" text="quickScanPayText" resourcetext="true" cursor="hand" font="2001" textcolor="#FF4D58FE" width="120" height="20" />
+							<Control />
+						</HorizontalLayout>
+						<Control />
+					</VerticalLayout>
+				</TabLayout>
+			</VerticalLayout>
+			<!--现金支付-->
+			<VerticalLayout>
+				<VerticalLayout width="700" height="148" padding="55,12,0,0">
+					<TVerticalLayout name="userBuyLayout" bkimage="file='drawable/border_e7e5fa_10.png' corner='8,8,8,8'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'">
+						<HorizontalLayout height="52" padding="16,16,0,0" >
+							<RoundImage name="userIconLabel" width="52" height="52" bkimage="drawable/icon_pro_tip.png" />
+							<VerticalLayout height="52" padding="13,0,0,0">
+								<HorizontalLayout height="18" >
+									<TLabel name="userNameLabel" text="啊丢丢" height="18" autocalcwidth="true" font="18" textcolor="#000000" darktextcolor="#ffffffff"/>
+									<Label name="userIdLabel" text="ID: shsuxhsuicsu" padding="6,0,0,0" font="16" autocalcwidth="true" height="18" textcolor="#94919E" />
+								</HorizontalLayout>
+								<Label name="buyTipLabel" text="foreverUseText" resourcetext="true" padding="0,8,0,20" font="16" autocalcwidth="true" height="18" textcolor="#94919E" />
+							</VerticalLayout>
+						</HorizontalLayout>
+						<HorizontalLayout height="56" >
+							<Label name="useCouponLabel" padding="81,10,0,0" font="12" width="112" height="28" textcolor="#ffffffff" align="center" bkimage="drawable/bg_coupon_r10_2.png" />
+							<Control />
+							<Label text="payAmountText" resourcetext="true" padding="0,42,0,0" font="16" autocalcwidth="true" height="18" textcolor="#94919E" />
+							<Label name="money1RealLabel" text="￥1000" resourcetext="true" padding="6,34,0,0" font="24" autocalcwidth="true" textcolor="#FFE94F4F" height="32" />
+							<LineLabel name="money1Label" text="￥1000" resourcetext="true" padding="4,34,0,0" font="16" autocalcwidth="true" textcolor="#FF94919E" height="32" />
+							<Control width="26" />
+						</HorizontalLayout>
+					</TVerticalLayout>
+				</VerticalLayout>
+				<TabLayout name="buyTabLayout" padding="55,12,55,0" >
+					<VerticalLayout>
+						<!--支付方式-->
+						<Label text="payMethodText" resourcetext="true" font="16" autocalcwidth="true" height="18" textcolor="#94919E" />
+						<HorizontalLayout width="700" height="60" padding="0,20,0,0" childpadding="26">
+							<TOption group="pay" name="alipayBtn" cursor="hand" width="156" height="60" selected="true" bkimage="file='drawable/icon_alipay.png' dest='26,14,58,46'" font="16" text="alipayText" resourcetext="true" textpadding="66,17,0,0" align="left" valign="top" normalimage="file='drawable/border_e7e5fa_10.png' corner='8,8,8,8'" darknormalimage="file='drawable/border_262937_r10.png' corner='8,8,8,8'" selectedimage="drawable/icon_select_pay_method.png" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+							<TOption group="pay" name="wechatpayBtn" cursor="hand" width="156" height="60" bkimage="file='drawable/icon_wechat_pay.png' dest='26,14,58,46'" font="16" text="weChatPayText" resourcetext="true" textpadding="66,17,0,0" align="left" valign="top" normalimage="file='drawable/border_e7e5fa_10.png' corner='8,8,8,8'" darknormalimage="file='drawable/border_262937_r10.png' corner='8,8,8,8'" selectedimage="drawable/icon_select_pay_method.png" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+							<Control />
+						</HorizontalLayout>
+						<HorizontalLayout width="700" height="150" padding="0,20,0,0">
+							<Control />
+							<TabLayout name="payTabLayout" selectedid="1" width="150">
+								<VerticalLayout height="150" width="150" bkcolor="#FF3D3F52" >
+									<Control width="34" height="34" float="true" pos="59,32,93,66" foreimage="drawable/icon_restart.png" />
+									<Label text="refreshFastText" resourcetext="true" width="90" height="50" float="true" pos="28,78,118,128" font="18" wordbreak="true" textcolor="#FFFFFFFF" />
+									<Button cursor="hand" float="true" pos="0,0,150,150" name="refreshPayBtn" />
+								</VerticalLayout>
+								<Control name="alipayControl" height="150" width="150" foreimage="file='drawable/icon_alipay.png' dest='61,61,89,89'" />
+								<Control name="wechatpayControl" height="150" width="150" foreimage="file='drawable/icon_wechat_pay.png' dest='61,61,89,89'" />
+							</TabLayout>
+							<Control />
+						</HorizontalLayout>
+						<HorizontalLayout width="700" height="32" padding="0,10,0,0">
+							<HorizontalLayout height="32" name="payAmountLayout">
+								<Control />
+								<Label text="payAmountText" resourcetext="true" textpadding="0,8,0,0" font="16" textcolor="#94919E" autocalcwidth="true" height="32" valign="center"/>
+								<Label name="money2RealLabel" text="￥1000" resourcetext="true" padding="8,0,0,0" font="24" autocalcwidth="true" textcolor="#FFE94F4F" height="32" />
+								<LineLabel name="money2Label" text="￥1000" resourcetext="true" padding="4,0,0,0" font="16" autocalcwidth="true" textcolor="#FF94919E" height="32" />
+								<Control />
+							</HorizontalLayout>
+						</HorizontalLayout>
+						<!--协议-->
+						<HorizontalLayout width="700" height="32" padding="0,5,0,0">
+							<Control />
+							<Label name="tvProtocolPrefix" text="readPayProtocolText" resourcetext="true" font="16" textcolor="#94919E" autocalcwidth="true" height="32" valign="center"/>
+							<Button name="tvUserProtocol" cursor="hand" padding="6,0,0,0" text="userRegulationsText" resourcetext="true" font="16" textcolor="#4D58FE" autocalcwidth="true" height="32" valign="center"/>
+							<Label name="tvProtocolSuffix" visible="false" text="packProtocolAfter" resourcetext="true" font="16" textcolor="#94919E" autocalcwidth="true" height="32" valign="center"/>
+							<Control />
+						</HorizontalLayout>
+					</VerticalLayout>
+					<!--购买成功-->
+					<VerticalLayout>
+						<HorizontalLayout padding="0,12,0,0" height="240">
+							<Control />
+							<Control width="264" height="240" bkimage="drawable/icon_purchase_success_bg.png" />
+							<Control />
+						</HorizontalLayout>
+						<TLabel text="buySuccessText" resourcetext="true" height="30" align="center" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" font="22" />
+					</VerticalLayout>
+				</TabLayout>
+			</VerticalLayout>
+		</TabLayout>
+	</TVerticalLayout>
+</Window>

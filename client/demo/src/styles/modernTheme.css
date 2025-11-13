@@ -1,0 +1,396 @@
+/**
+ * Modern Theme - Global CSS
+ * 现代化专业深色主题样式
+ */
+
+/* ===== CSS Variables - 深色主题 ===== */
+:root {
+    /* Colors - Primary (纯蓝色强调) */
+    --color-primary: #3B82F6;
+    --color-primary-dark: #2563EB;
+    --color-primary-light: #60A5FA;
+    --color-primary-alpha: rgba(59, 130, 246, 0.1);
+
+    /* Background (深灰黑色系) */
+    --color-bg-primary: #1E1E1E;
+    --color-bg-secondary: #252525;
+    --color-bg-tertiary: #2D2D2D;
+    --color-bg-elevated: #323232;
+    --color-bg-overlay: rgba(0, 0, 0, 0.7);
+
+    /* Sidebar */
+    --color-sidebar-bg: #181818;
+    --color-sidebar-hover: #2A2A2A;
+    --color-sidebar-active: #3B82F6;
+
+    /* Card */
+    --color-card-bg: #2D2D2D;
+    --color-card-hover: #323232;
+    --color-card-border: #3A3A3A;
+
+    /* Text (高对比度) */
+    --color-text-primary: #E5E5E5;
+    --color-text-secondary: #A0A0A0;
+    --color-text-tertiary: #707070;
+    --color-text-disabled: #606060;
+    --color-text-white: #FFFFFF;
+
+    /* Border */
+    --color-border: #3A3A3A;
+    --color-border-light: #4A4A4A;
+    --color-border-focus: #3B82F6;
+
+    /* Status */
+    --color-success: #10B981;
+    --color-error: #EF4444;
+    --color-warning: #F59E0B;
+    --color-info: #3B82F6;
+
+    /* Shadows (深色阴影) */
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.5);
+    --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.6);
+
+    /* Spacing */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-xxl: 48px;
+
+    /* Border Radius (统一6px) */
+    --radius-sm: 4px;
+    --radius-md: 6px;
+    --radius-lg: 8px;
+    --radius-xl: 12px;
+    --radius-full: 9999px;
+
+    /* Font Size */
+    --font-xs: 12px;
+    --font-sm: 14px;
+    --font-md: 16px;
+    --font-lg: 18px;
+    --font-xl: 20px;
+    --font-xxl: 24px;
+    --font-huge: 32px;
+
+    /* Font Weight */
+    --weight-light: 300;
+    --weight-normal: 400;
+    --weight-medium: 500;
+    --weight-semibold: 600;
+    --weight-bold: 700;
+
+    /* Transitions (快速微妙) */
+    --transition-fast: 150ms ease-out;
+    --transition-normal: 200ms ease-out;
+    --transition-slow: 300ms ease-out;
+}
+
+/* ===== Keyframe Animations (极简) ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+/* ===== Utility Classes ===== */
+.modern-card {
+    background: var(--color-card-bg);
+    border: 1px solid var(--color-card-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    padding: var(--spacing-lg);
+    transition: all var(--transition-normal);
+}
+
+.modern-card:hover {
+    background: var(--color-card-hover);
+    border-color: var(--color-border-light);
+    box-shadow: var(--shadow-md);
+}
+
+.modern-animation-fadeIn {
+    animation: fadeIn 200ms ease-out forwards;
+}
+
+.modern-animation-slideIn {
+    animation: slideIn 200ms ease-out forwards;
+}
+
+/* ===== Button Styles (纯色无渐变) ===== */
+.modern-button {
+    background: var(--color-primary);
+    color: var(--color-text-white);
+    border: none;
+    border-radius: var(--radius-md);
+    padding: var(--spacing-sm) var(--spacing-lg);
+    font-size: var(--font-md);
+    font-weight: var(--weight-medium);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    box-shadow: var(--shadow-sm);
+}
+
+.modern-button:hover {
+    background: var(--color-primary-dark);
+    box-shadow: var(--shadow-md);
+}
+
+.modern-button:active {
+    transform: translateY(1px);
+    box-shadow: var(--shadow-sm);
+}
+
+.modern-button:disabled {
+    background: var(--color-bg-tertiary);
+    color: var(--color-text-disabled);
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.modern-button-secondary {
+    background: var(--color-bg-tertiary);
+    color: var(--color-text-primary);
+}
+
+.modern-button-secondary:hover {
+    background: var(--color-bg-elevated);
+}
+
+.modern-button-outline {
+    background: transparent;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-primary);
+}
+
+.modern-button-outline:hover {
+    background: var(--color-bg-tertiary);
+    border-color: var(--color-border-light);
+}
+
+.modern-button-danger {
+    background: var(--color-error);
+}
+
+.modern-button-danger:hover {
+    background: #DC2626;
+}
+
+.modern-button-success {
+    background: var(--color-success);
+}
+
+.modern-button-success:hover {
+    background: #059669;
+}
+
+/* ===== Input Styles ===== */
+.modern-input {
+    width: 100%;
+    padding: var(--spacing-md);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-tertiary);
+    color: var(--color-text-primary);
+    font-size: var(--font-md);
+    transition: all var(--transition-fast);
+    outline: none;
+}
+
+.modern-input:focus {
+    border-color: var(--color-border-focus);
+    background: var(--color-bg-elevated);
+    box-shadow: 0 0 0 3px var(--color-primary-alpha);
+}
+
+.modern-input::placeholder {
+    color: var(--color-text-tertiary);
+}
+
+.modern-input:disabled {
+    background: var(--color-bg-secondary);
+    color: var(--color-text-disabled);
+    cursor: not-allowed;
+}
+
+/* ===== Select Styles ===== */
+.modern-select {
+    width: 100%;
+    padding: var(--spacing-md);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-tertiary);
+    color: var(--color-text-primary);
+    font-size: var(--font-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    outline: none;
+}
+
+.modern-select:focus {
+    border-color: var(--color-border-focus);
+    box-shadow: 0 0 0 3px var(--color-primary-alpha);
+}
+
+/* ===== Badge Styles ===== */
+.modern-badge {
+    display: inline-block;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-xs);
+    font-weight: var(--weight-medium);
+    background: var(--color-bg-tertiary);
+    color: var(--color-text-secondary);
+}
+
+.modern-badge-primary {
+    background: var(--color-primary);
+    color: var(--color-text-white);
+}
+
+.modern-badge-success {
+    background: var(--color-success);
+    color: var(--color-text-white);
+}
+
+.modern-badge-error {
+    background: var(--color-error);
+    color: var(--color-text-white);
+}
+
+.modern-badge-warning {
+    background: var(--color-warning);
+    color: var(--color-text-white);
+}
+
+/* ===== Loading Spinner ===== */
+.modern-loading {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border: 3px solid var(--color-bg-tertiary);
+    border-top-color: var(--color-primary);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+.modern-loading-sm {
+    width: 20px;
+    height: 20px;
+    border-width: 2px;
+}
+
+.modern-loading-lg {
+    width: 60px;
+    height: 60px;
+    border-width: 4px;
+}
+
+/* ===== Scrollbar Styles (深灰色) ===== */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-sm);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-bg-elevated);
+    border-radius: var(--radius-sm);
+    border: 2px solid var(--color-bg-secondary);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-border);
+}
+
+/* ===== Selection Styles ===== */
+::selection {
+    background: var(--color-primary);
+    color: var(--color-text-white);
+}
+
+::-moz-selection {
+    background: var(--color-primary);
+    color: var(--color-text-white);
+}
+
+/* ===== Divider ===== */
+.modern-divider {
+    height: 1px;
+    background: var(--color-border);
+    margin: var(--spacing-md) 0;
+}
+
+.modern-divider-vertical {
+    width: 1px;
+    background: var(--color-border);
+    margin: 0 var(--spacing-md);
+}
+
+/* ===== Tooltip ===== */
+.modern-tooltip {
+    position: relative;
+    cursor: pointer;
+}
+
+.modern-tooltip-text {
+    visibility: hidden;
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    background: var(--color-bg-elevated);
+    color: var(--color-text-primary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    font-size: var(--font-sm);
+    white-space: nowrap;
+    z-index: 1000;
+    opacity: 0;
+    transition: opacity var(--transition-fast);
+}
+
+.modern-tooltip:hover .modern-tooltip-text {
+    visibility: visible;
+    opacity: 1;
+}

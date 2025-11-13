@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<Include source="x_common_styles" />
+	
+	<TVerticalLayout width="952" childalign="center">
+		<Control width="952" height="1" bkcolor="#1A94919E"/>
+		
+		<THorizontalLayout height="40" childvalign="vcenter" padding="0,24,0,20">
+			<TLabel text="configSpeaker" style="tv_5a5666_w_20"/>
+			<Control/>
+			<TButton name="btnConfigFast" width="132" height="40" font="20" text="configFast" textcolor="#5A5666" hottextcolor="#ffffffff" textpadding="24,0,0,0" cursor="hand" resourcetext="true" pushedtextcolor="5A5666"
+					foreimage="file='drawable/box/setting_5a5666.png' dest='12,9,34,31'" hotforeimage="file='drawable/box/setting_white.png' dest='12,9,34,31'"
+					darkforeimage="file='drawable/box/setting_white.png' dest='12,9,34,31'" darktextcolor="#ffffffff"
+					normalimage="file='drawable/bg_4d58fe_r20_fill_white.png' corner='20,20,20,20'" hotimage="file='drawable/bg_4d58fe_r20_round.png' corner='20,20,20,20'"
+					darknormalimage="file='drawable/border_4d58fe_r20_round.png' corner='20,20,20,20'" darkhotimage="file='drawable/bg_4d58fe_r20_round.png' corner='20,20,20,20'"/>
+		</THorizontalLayout>
+
+		<!--原声+3个音色-->
+		<THorizontalLayout height="254" childvalign="vcenter" inset="56,0,56,0" bkimage="file='drawable/bg_white_r20.png' corner='20,20,20,20'" darkbkimage="file='drawable/bg_1d1f2a_r20.png' corner='20,20,20,20'">
+			<Speaker name="speakerOrigin" title="原声" cursor="hand"/>
+			<Control/>
+			<Speaker name="speakerOne" title="音色一" cursor="hand"/>
+			<Control/>
+			<Speaker name="speakerTwo" title="音色二" cursor="hand"/>
+			<Control/>
+			<Speaker name="speakerThree" title="音色三" cursor="hand"/>
+		</THorizontalLayout>
+
+		<THorizontalLayout height="54" childvalign="vcenter" padding="0,30,0,30">
+			<TLabel text="canConfigVoice" style="tv_5a5666_w_20" padding="0,0,10,0"/>
+			<BkImgAnimUI name="boxDownloadAnim" width="48" height="54" cursor="hand" autoplay="false" visible="false" totalFrame="30" realFrame="30" duration="1000" imgPrefix="drawable/box/downloading/downloading" hotimage="file='drawable/bg_4d58fe_b60_a6_r12.png' corner='12,12,12,12'"/>
+			<Button name="btnSpeakerConfigTest" width="30" height="30"/>
+		</THorizontalLayout>
+
+		<VerticalScrollBar name="boxVoiceLayout" childalign="center" vscrollbar="true" vbarstyle="halo">
+			<TileLayoutEx name="voiceList" vscrollbar="false" columns="6" maxheight="1000000">
+			</TileLayoutEx>
+			<Control name="vBoxSpeakerEmpty" width="366" height="344" visible="false" bkimage="drawable/icon_empty.png"/>
+		</VerticalScrollBar>
+
+		<BoxMoveAnim name="boxDownloadShot" width="600" height="336" float="true" pos="200,200,800,536" mouse="false" borderround="20,20" visible="false"/>
+	</TVerticalLayout>
+</Window>

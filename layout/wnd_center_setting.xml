@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+
+	<Style name="tab_style" value="font=&quot;20&quot; selectedfont=&quot;2002&quot; cursor=&quot;hand&quot; textcolor=&quot;#FF94919E&quot; hottextcolor=&quot;#FF5A5666&quot; selectedtextcolor=&quot;#FF4D58FE&quot; darktextcolor=&quot;#FFBBBBBB&quot; darkhottextcolor=&quot;#FFE3E0ED&quot; darkselectedtextcolor=&quot;#FFFFFFFF&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; selectedimage=&quot;file='drawable/line_bottom_theme.png' corner='2,2,2,3'&quot;"/>
+	<Style name="border_btn_style" value="cursor=&quot;hand&quot; resourcetext=&quot;true&quot; font=&quot;18&quot; textcolor=&quot;#4D58FE&quot; bkimage=&quot;res='i_b_4d58fe_r10' corner='10,10,10,10'&quot; hotimage=&quot;file='drawable/icon_fill_4d58fe_r10.png' corner='10,10,10,10'&quot;"/>
+
+	<VerticalLayout>
+		<!--Tab-->
+		<THorizontalLayout name="settingTabBtnLayout" width="828" height="36" padding="33,33,0,0" childvalign="vcenter">
+			<TOption name="audioTab" selected="true" group="settingTabGroup" text="audioTabText" style="tab_style"/>
+			<TOption name="commonTab" group="settingTabGroup" padding="60,0,60,0" text="commonTabText" style="tab_style"/>
+			<TOption name="shortcutKeyTab" group="settingTabGroup" text="shortcutKeyTabText" style="tab_style"/>
+		</THorizontalLayout>
+
+		<TControl height="1" bkcolor="#FFE9E9EB" darkbkcolor="#ff393c49" padding="24,0,24,20"/>
+
+		<VerticalLayout name="audioLayout" padding="35,18,0,0" childpadding="20" vscrollbar="true" vscrollbarstyle="thumbnormalimage=&quot;drawable/transparent.png&quot; button1normalimage=&quot;drawable/transparent.png&quot; button2normalimage=&quot;drawable/transparent.png&quot;" >
+			<VerticalLayout height="54">
+				<TMLabel text="inputSettingText" resourcetext="true" font="1802" textcolor="textmain"/>
+			</VerticalLayout>
+			<!--输入设备-->
+			<VerticalLayout height="54">
+				<HorizontalLayout>
+					<Label text="deviceText" resourcetext="true" width="50" font="18"  textcolor="#FF94919E"/>
+					<HorizontalLayout width="550">
+						<Combo name="inputCombo" height="54" font="20" cursor="hand" scrollselect="false" endellipsis="true" textpadding="10,0,45,0" itemtextpadding="10,0,10,0" foreimage="file='drawable/down.png' dest='503,9,539,45'" itemfont="18" itemendellipsis="true" itemvalign="vcenter">
+						</Combo>
+					</HorizontalLayout>
+					<!--刷新-->
+					<RotateImage name="inputRefreshImage" cursor="hand" height="36" width="36" bkimage="drawable/icon_refresh.png" padding="25,10,0,0"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+			<!--输入音量-->
+			<VerticalLayout height="50">
+				<HorizontalLayout>
+					<Label text="volumeText" resourcetext="true" width="50" font="18"  textcolor="#FF94919E" />
+					<TSlider name="inputVolumeSlider" width="540" sendmove="true" bkimage="file='drawable/slider_bg.png' mask='#ffff00ff'" foreimage="drawable/slider_progress.png"  value="50" min="0" max="100" padding="5,18,0,0"  height="16" thumbimage="drawable/slider_thumb.png" thumbsize="16, 16" darkbkimage="file='drawable/slider_bg_dark.png' mask='#ffff00ff'"/>
+					<TEdit name="inputVolumeEdit" padding="12,10,0,0" align="center" bkcolor="#00000000" nativebkcolor="#00000000" textcolor="#ff000000" bkimage="res='i_b_e9e9eb_white_5' corner='5,5,5,5'" borderround="5,5" text="50" width="52" height="28" font="16" numberonly="true" darktextcolor="#ffbbbbbb" darkbkimage="file='drawable/border_dark_5.png' corner='5,5,5,5'"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+
+			<VerticalLayout height="50">
+				<HorizontalLayout padding="52,0,0,0" >
+					<Slider name="sliderAudio" width="544" step="1" bkimage="res='drawable/point_1.png'  xtiled='true' ytiled='true'" isstretchfore="false" foreimage="res='drawable/point.png'  xtiled='true' ytiled='true'"  value="0" min="0" max="100" height="20" mouse="false"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+
+			<VerticalLayout height="50">
+				<TMLabel text="outSettingText" resourcetext="true" font="1802" textcolor="textmain"/>
+			</VerticalLayout>
+			<!--输出设备-->
+			<VerticalLayout height="54">
+				<HorizontalLayout>
+					<Label text="deviceText" width="50" font="18" resourcetext="true"  textcolor="#FF94919E" />
+					<THorizontalLayout width="550">
+						<Combo name="outputCombo" height="54" font="20" cursor="hand" scrollselect="false" endellipsis="true" textpadding="10,0,45,0" itemtextpadding="10,0,10,0" foreimage="file='drawable/down.png' dest='503,9,539,45'" itemfont="18" itemendellipsis="true" itemvalign="vcenter">
+						</Combo>
+					</THorizontalLayout>
+					<!--刷新-->
+					<RotateImage name="outputRefreshImage" cursor="hand" height="36" width="36" bkimage="drawable/icon_refresh.png" padding="25,10,0,0"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+
+			<!--输出音量-->
+			<VerticalLayout height="50">
+				<HorizontalLayout>
+					<Label text="volumeText" resourcetext="true" width="50" font="18"  textcolor="#FF94919E" />
+					<TSlider name="outputVolumeSlider" width="540" sendmove="true" bkimage="file='drawable/slider_bg.png' mask='#ffff00ff'" foreimage="drawable/slider_progress.png"  value="50" min="0" max="100" padding="5,18,0,0"  height="16" thumbimage="drawable/slider_thumb.png" thumbsize="16, 16" darkbkimage="file='drawable/slider_bg_dark.png' mask='#ffff00ff'"/>
+					<TEdit name="outputVolumeEdit" padding="12,10,0,0" align="center" bkcolor="#00000000" nativebkcolor="#00000000" textcolor="#ff000000" bkimage="res='i_b_e9e9eb_white_5' corner='5,5,5,5'" borderround="5,5" text="50" width="52" height="28" font="16" numberonly="true" darktextcolor="#ffbbbbbb" darkbkimage="file='drawable/border_dark_5.png' corner='5,5,5,5'"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+
+			<!--打开音频助手-->
+			<VerticalLayout height="52" padding="0,52,0,52">
+				<Button name="openAudioBtn" text="openAudioText" cursor="hand" resourcetext="true" font="18" width="242" height="52" textcolor="#ffffffff" padding="430,0,0,0" bkimage="res='i_4d58fe_r10' corner='10,10,10,10'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'"/>
+			</VerticalLayout>
+
+			<!--高级音频设置-->
+			<VerticalLayout height="50" >
+				<TMLabel text="advancedText" resourcetext="true" font="1802" textcolor="textmain"/>
+			</VerticalLayout>
+
+			<!--Pro模式自动校准-->
+			<VerticalLayout height="80" width="670" >
+				<HorizontalLayout>
+					<VerticalLayout>
+						<TMLabel text="proAutoText" resourcetext="true" font="1802" textcolor="textmain"/>
+						<TLabel text="recordText" resourcetext="true" textcolor="#FF94919E" font="18"/>
+					</VerticalLayout>
+					<Button name="reRecordBtn" width="82" height="40" text="reRecordText" style="border_btn_style" font="16"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+
+			<!--回声消除-->
+			<VerticalLayout height="80">
+				<HorizontalLayout>
+					<TOption name="aecOption" cursor="hand" width="54" height="28" normalimage="drawable/switch_off.png" selectedimage="drawable/switch_on.png" darknormalimage="drawable/switch_off_dark_setting.png"/>
+					<TMLabel text="aecText" resourcetext="true" width="150" height="28" font="1802" textcolor="textmain" padding="10,0,0,0"/>
+				</HorizontalLayout>
+				<Label text="aecMarkText" resourcetext="true" textcolor="#FF94919E" font="18" />
+			</VerticalLayout>
+
+			<!--降噪-->
+			<VerticalLayout height="80">
+				<HorizontalLayout>
+					<TOption name="ansOption" cursor="hand" width="54" height="28" normalimage="drawable/switch_off.png" selectedimage="drawable/switch_on.png" darknormalimage="drawable/switch_off_dark_setting.png"/>
+					<TMLabel text="ansText" resourcetext="true" width="150" height="28" font="1802" textcolor="textmain" padding="10,0,0,0"/>
+				</HorizontalLayout>
+				<Label text="ansMarkText" resourcetext="true" textcolor="#FF94919E" font="18" />
+			</VerticalLayout>
+
+			<Control/>
+		</VerticalLayout>
+
+		<!--Tab:常规-->
+		<VerticalLayout name="commonLayout" padding="35,18,0,0" childpadding="20" vscrollbar="true"   >
+			<VerticalLayout  height="50" childvalign="middle">
+				<HorizontalLayout childvalign="vcenter">
+					<Label text="minimizeText" resourcetext="true" width="428" height="28" font="18" textcolor="#FF94919E" padding="0,0,50,0"/>
+					<TOption name="minimizeTrayBtn" cursor="hand" width="54" height="28" normalimage="drawable/switch_off.png" selectedimage="drawable/switch_on.png" darknormalimage="drawable/switch_off_dark_setting.png"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+
+			<VerticalLayout  height="50">
+				<HorizontalLayout childvalign="vcenter">
+					<Label text="keepFloatingText" resourcetext="true" width="428" font="18"  textcolor="#FF94919E" padding="0,0,50,0"/>
+					<TOption name="keepFloatingBtn" cursor="hand"  width="54" height="28" normalimage="drawable/switch_off.png" selectedimage="drawable/switch_on.png" darknormalimage="drawable/switch_off_dark_setting.png"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+			
+			<VerticalLayout height="50">
+				<HorizontalLayout childvalign="vcenter">
+					<Label text="soundEffectsText" resourcetext="true" width="428" font="18"  textcolor="#FF94919E" padding="0,0,50,0"/>
+					<TOption name="soundEffectsBtn" cursor="hand"  width="54" height="28" normalimage="drawable/switch_off.png" selectedimage="drawable/switch_on.png" darknormalimage="drawable/switch_off_dark_setting.png"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+
+			<VerticalLayout height="50">
+				<HorizontalLayout childvalign="vcenter">
+					<Label text="autoStartText" resourcetext="true" width="428" font="18"  textcolor="#FF94919E" padding="0,0,50,0"/>
+					<TOption name="autoStartBtn" cursor="hand"  width="54" height="28" normalimage="drawable/switch_off.png" selectedimage="drawable/switch_on.png" darknormalimage="drawable/switch_off_dark_setting.png"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+
+			<!--主题-->
+			<VerticalLayout height="50">
+				<HorizontalLayout childvalign="vcenter">
+					<Label text="settingThemeText" resourcetext="true" width="182" font="18"  textcolor="#FF94919E" padding="0,0,150,0"/>
+					<TMRoundBtn name="btnTheme" font="16" width="372" height="42" cursor="hand" textpadding="15,0,0,0" resourcetext="true"
+						rarc="16" rbkcolor="bgmain" rbrcolor="brinput" textcolor="textmain" align="left"
+						disabledimage="file='drawable/icon_gender_drop_up.png' dest='345,18,355,24'"
+						darkdisabledimage="file='drawable/icon_gender_drop_up_dark.png' dest='345,18,355,24'"
+						normalimage="file='drawable/icon_gender_drop_down.png' dest='345,18,355,24'"
+						darknormalimage="file='drawable/icon_gender_drop_down_dark.png' dest='345,18,355,24'"
+						hotforeimage="file='drawable/icon_border_4d58fe_r10.png' corner='10,10,10,10'"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+		</VerticalLayout>
+		
+		<!--Tab:快捷键-->
+		<VerticalLayout name="shortcutKeyLayout" padding="35,18,34,0" vscrollbar="true"   >
+			<HorizontalLayout height="40">
+				<TMLabel text="universalShortcutKeyText" resourcetext="true" padding="0,7,0,0" autocalcwidth="true" height="25" font="1802" textcolor="textmain"/>
+				<TipButton tip="shortcutTipText" tipwidth="290" resourcetext="true" padding="5,7,0,0" height="22" width="22" normalimage="drawable/icon_pro_tip_switch.png"  hotimage="drawable/icon_pro_tip_switch_light.png" pushedimage="drawable/icon_pro_tip_switch_light.png" />
+				<Control />
+				<Button name="restoreDefaultSetBtn" text="restoreDefaultSetText" resourcetext="true" cursor="hand" width="158" height="40" font="16" textcolor="#FFFFFFFF" bkimage="res='i_4d58fe_r10' corner='10,10,10,10'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'"/>
+				<Control width="48" />
+			</HorizontalLayout>
+			<TVerticalLayout padding="0,32,0,0" height="284" bkimage="file='drawable/bg_ffffff_r10.png' corner='10,10,10,10'" darkbkimage="file='drawable/bg_dark_r10.png' corner='10,10,10,10'">
+				<!--变声开关-->
+				<HorizontalLayout height="89" padding="48,0,48,0" childvalign="vcenter">
+					<Label text="transformVoiceSwitchText" resourcetext="true" textcolor="#FF94919E" padding="0,7,0,0" height="25" font="18"  />
+					<Control />
+					<TTabLayout name="shortcutTabLayout1" selectedid="0" width="180" height="34" bkimage="res='i_b_e9e9eb_white_8' corner='8,8,8,8'" darkbkimage="file='drawable/border_dark_10.png' corner='10,10,10,10'">
+						<TButton text="clickToSetShortcutKeyText" name="setShortcutBtn1" cursor="hand" resourcetext="true" font="14" padding="5,5,5,0" height="24" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+						<HorizontalLayout height="30" padding="10,2,5,0">
+							<ShortcutKey name="shortcutKey1" font="16" width="135" height="30" textcolor="#FF3D3F52" bkcolor="#00000000" nativebkcolor="#FFFFFFFF" darknativebkcolor="#FF262937" align="center" />
+							<TButton name="clearShortcutBtn1" cursor="hand" padding="5,3,0,0" width="24" height="24" bkimage="drawable/icon_close.png" darkbkimage="drawable/icon_close_white.png"/>
+						</HorizontalLayout>
+					</TTabLayout>
+				</HorizontalLayout>
+				<Label height="1" bkcolor="#2FD8D8D8" />
+				<!--耳返开关-->
+				<HorizontalLayout height="89" padding="48,0,48,0" childvalign="vcenter" >
+					<Label text="earReturnSwitchText" textcolor="#FF94919E" resourcetext="true" padding="0,7,0,0" height="25" font="18"  />
+					<Control />
+					<TTabLayout name="shortcutTabLayout2" selectedid="0" width="180" height="34" bkimage="res='i_b_e9e9eb_white_8' corner='8,8,8,8'" darkbkimage="file='drawable/border_dark_10.png' corner='10,10,10,10'">
+						<TButton text="clickToSetShortcutKeyText" name="setShortcutBtn2" cursor="hand" resourcetext="true" font="14" padding="5,5,5,0" height="24" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+						<HorizontalLayout height="30" padding="10,2,5,0">
+							<ShortcutKey name="shortcutKey2" font="16" width="135" height="30" textcolor="#FF3D3F52" bkcolor="#00000000" nativebkcolor="#FFFFFFFF" darknativebkcolor="#FF262937" align="center" />
+							<TButton cursor="hand" name="clearShortcutBtn2" padding="5,3,0,0" width="24" height="24" bkimage="drawable/icon_close.png" darkbkimage="drawable/icon_close_white.png" />
+						</HorizontalLayout>
+					</TTabLayout>
+				</HorizontalLayout>
+				<Label height="1" bkcolor="#2FD8D8D8" />
+				<!--Stop sounds-->
+				<HorizontalLayout height="90" padding="48,0,48,0" childvalign="vcenter" >
+					<Label text="soundStopText" textcolor="#FF94919E" resourcetext="true" padding="0,7,0,0" width="200" height="25" font="18"  />
+					<Control />
+					<TTabLayout name="shortcutTabLayout3" selectedid="0" width="180" height="34" bkimage="res='i_b_e9e9eb_white_8' corner='8,8,8,8'" darkbkimage="file='drawable/border_dark_10.png' corner='10,10,10,10'">
+						<TButton name="setShortcutBtn3" text="clickToSetShortcutKeyText" cursor="hand" resourcetext="true" font="14" padding="5,5,5,0" height="24" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+						<HorizontalLayout height="30" padding="10,2,5,0">
+							<ShortcutKey name="shortcutKey3" font="16" width="135" height="30" textcolor="#FF3D3F52" bkcolor="#00000000" nativebkcolor="#FFFFFFFF" darknativebkcolor="#FF262937" align="center"/>
+							<TButton name="clearShortcutBtn3" cursor="hand" padding="5,3,0,0" width="24" height="24" bkimage="drawable/icon_close.png" darkbkimage="drawable/icon_close_white.png" />
+						</HorizontalLayout>
+					</TTabLayout>
+				</HorizontalLayout>
+			</TVerticalLayout>
+			<TMLabel text="myKeybinds" resourcetext="true" textcolor="textmain" autocalcwidth="true" height="25" font="18" padding="0,45,0,0"/>
+			<HorizontalLayout width="1082" minheight="258" childpadding="30" vscrollbar="false">
+				<TVerticalLayout name="vlShortCutVoiceRoot" padding="0,30,0,20" width="526" height="258" bkimage="file='drawable/bg_ffffff_r10.png' corner='10,10,10,10'" darkbkimage="file='drawable/bg_dark_r10.png' corner='10,10,10,10'">
+					<TMLabel text="voicesText" padding="24,24,0,20" resourcetext="true" textcolor="textmain" autocalcwidth="true" height="26" font="18"/>
+					<VerticalLayout width="620" name="vlShortCutVoice" vscrollbar="false">
+						<!--音色1-->
+						<HorizontalLayout width="620" height="42" padding="24,0,24,0" childvalign="vcenter" >
+							<THorizontalLayout width="220" height="42" bkimage="res='i_b_white_gray_r10' corner='10,10,10,10'" childvalign="vcenter" darkbkimage="file='drawable/border_dark_10.png' corner='10,10,10,10'">
+								<ComBoxEx name="comboxShotcutVoice1" height="40" childvalign="vcenter" >
+									<Label name="voiceNameLabel" padding="52,0,0,0" cursor="hand" text="selectedVoiceText" resourcetext="true" width="130" height="30" font="14" textcolor="#FF94919E" />
+									<Control cursor="hand" width="36" height="36" bkimage="drawable/down.png" />
+									<RoundImage name="voiceAvatar" cursor="hand" float="true" pos="12,5,42,35" width="30" height="30" bkimage="drawable/icon_shortcut_voice_default.png" />
+								</ComBoxEx>
+							</THorizontalLayout>
+							<Control/>
+							<TTabLayout name="shortcutTabLayoutVoice1" selectedid="0" width="180" height="34" bkimage="res='i_b_e9e9eb_white_8' corner='8,8,8,8'" darkbkimage="file='drawable/border_dark_10.png' corner='10,10,10,10'">
+								<TButton text="clickToSetShortcutKeyText" name="setShortcutBtnVoice1" resourcetext="true" cursor="hand" font="14" padding="5,5,5,0" height="24" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+								<HorizontalLayout height="30" padding="10,2,5,0">
+									<SoundKeyEdit name="shortcutKeyVoice1" font="16" width="135" height="30" textcolor="textmain" bkcolor="#00FFFFFF" darkbkcolor="#00FFFFFF" nativebkcolor="#FFFFFFFF" darknativebkcolor="#FF262937" align="center" />
+									<TButton name="clearShortcutBtnVoice1" cursor="hand" padding="5,3,0,0" width="24" height="24" bkimage="drawable/icon_close.png" darkbkimage="drawable/icon_close_white.png" />
+								</HorizontalLayout>
+							</TTabLayout>
+						</HorizontalLayout>
+						<!--音色2-->
+						<HorizontalLayout width="620" height="42" padding="24,14,24,0" childvalign="vcenter">
+							<THorizontalLayout width="220" height="42" bkimage="res='i_b_white_gray_r10' corner='10,10,10,10'" childvalign="vcenter" darkbkimage="file='drawable/border_dark_10.png' corner='10,10,10,10'">
+								<ComBoxEx name="comboxShotcutVoice2" height="40" childvalign="vcenter" >
+									<Label name="voiceNameLabel" padding="52,0,0,0" cursor="hand" text="selectedVoiceText" resourcetext="true" width="130" height="30" font="14" textcolor="#FF94919E" />
+									<Control cursor="hand" width="36" height="36" bkimage="drawable/down.png" />
+									<RoundImage name="voiceAvatar" cursor="hand" float="true" pos="12,5,42,35" width="30" height="30" bkimage="drawable/icon_shortcut_voice_default.png" />
+								</ComBoxEx>
+							</THorizontalLayout>
+							<Control/>
+							<TTabLayout name="shortcutTabLayoutVoice2" selectedid="0" width="180" height="34" bkimage="res='i_b_e9e9eb_white_8' corner='8,8,8,8'" darkbkimage="file='drawable/border_dark_10.png' corner='10,10,10,10'">
+								<TButton text="clickToSetShortcutKeyText" name="setShortcutBtnVoice2" cursor="hand" resourcetext="true" font="14" padding="5,5,5,0" height="24" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+								<HorizontalLayout height="30" padding="10,2,5,0">
+									<SoundKeyEdit name="shortcutKeyVoice2" font="16" width="135" height="30" textcolor="textmain" bkcolor="#00FFFFFF" darkbkcolor="#00FFFFFF" nativebkcolor="#FFFFFFFF" darknativebkcolor="#FF262937" align="center" />
+									<TButton cursor="hand" name="clearShortcutBtnVoice2" padding="5,3,0,0" width="24" height="24" bkimage="drawable/icon_close.png" darkbkimage="drawable/icon_close_white.png" />
+								</HorizontalLayout>
+							</TTabLayout>
+						</HorizontalLayout>
+						<!--音色3-->
+						<HorizontalLayout width="620" height="42" padding="24,14,24,0" childvalign="vcenter" >
+							<THorizontalLayout width="220" height="42" bkimage="res='i_b_white_gray_r10' corner='10,10,10,10'" childvalign="vcenter" darkbkimage="file='drawable/border_dark_10.png' corner='10,10,10,10'">
+								<ComBoxEx name="comboxShotcutVoice3" height="40" childvalign="vcenter" >
+									<Label name="voiceNameLabel" padding="52,0,0,0" cursor="hand" text="selectedVoiceText" resourcetext="true" width="130" height="30" font="14" textcolor="#FF94919E" />
+									<Control cursor="hand" width="36" height="36" bkimage="drawable/down.png" />
+									<RoundImage name="voiceAvatar" cursor="hand" float="true" pos="12,5,42,35" width="30" height="30" bkimage="drawable/icon_shortcut_voice_default.png" />
+								</ComBoxEx>
+							</THorizontalLayout>
+							<Control/>
+							<TTabLayout name="shortcutTabLayoutVoice3" selectedid="0" width="180" height="34" bkimage="res='i_b_e9e9eb_white_8' corner='8,8,8,8'" darkbkimage="file='drawable/border_dark_10.png' corner='10,10,10,10'">
+								<TButton text="clickToSetShortcutKeyText" name="setShortcutBtnVoice3" cursor="hand" resourcetext="true" font="14" padding="5,5,5,0" height="24" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+								<HorizontalLayout height="30" padding="10,2,5,0">
+									<SoundKeyEdit name="shortcutKeyVoice3" font="16" width="135" height="30" textcolor="textmain" bkcolor="#00FFFFFF" darkbkcolor="#00FFFFFF" nativebkcolor="#FFFFFFFF" darknativebkcolor="#FF262937" align="center" />
+									<TButton cursor="hand" name="clearShortcutBtnVoice3" padding="5,3,0,0" width="24" height="24" bkimage="drawable/icon_close.png" darkbkimage="drawable/icon_close_white.png" />
+								</HorizontalLayout>
+							</TTabLayout>
+						</HorizontalLayout>
+					</VerticalLayout>
+				</TVerticalLayout>
+				<TVerticalLayout name="vlShortCutSoundRoot" padding="0,30,0,20" width="526" bkimage="file='drawable/bg_ffffff_r10.png' corner='10,10,10,10'" darkbkimage="file='drawable/bg_dark_r10.png' corner='10,10,10,10'">
+					<TMLabel text="soundsText" padding="24,24,0,0" resourcetext="true" textcolor="textmain" autocalcwidth="true" height="26" font="18"/>
+					<VerticalLayout width="620" name="vlShortCutSound" vscrollbar="false" childpadding="16" padding="0,20,0,0">
+					</VerticalLayout>
+				</TVerticalLayout>
+			</HorizontalLayout>
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

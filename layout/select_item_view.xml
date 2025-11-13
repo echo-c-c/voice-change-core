@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<SelectItemView cursor="hand" resourcetext="true" font="18" showhtml="true" 
+		align="left" textpadding="8,0,0,0" padding="0,8,0,7"
+		hottextcolor="#FF4D58FE" textcolor="textmain"
+		hotimage="file='drawable/bg_4D58FE_a10_8.png' corner='11,11,11,11'"/>
+</Window>

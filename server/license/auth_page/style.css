@@ -1,0 +1,501 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #1a1d29; /* 改为深蓝灰色，与登录界面一致 */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+    overflow-x: hidden; /* 只隐藏横向滚动，允许纵向滚动 */
+    overflow-y: auto; /* 允许纵向滚动 */
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    animation: fadeIn 0.5s ease-in;
+    position: relative;
+    z-index: 10;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 头部 */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.header h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    background: linear-gradient(135deg, #4299e1, #3182ce);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.subtitle {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+/* 卡片 */
+.card {
+    background: rgba(45, 55, 72, 0.9);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    position: relative;
+    z-index: 11; /* 确保卡片在旋转方块之上 */
+}
+
+/* 区块 */
+.section {
+    margin-bottom: 30px;
+}
+
+.section:last-child {
+    margin-bottom: 0;
+}
+
+.section h2 {
+    color: #e2e8f0;
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #4299e1;
+}
+
+/* 机器信息 */
+.machine-info {
+    background: rgba(26, 32, 44, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #4299e1;
+}
+
+.machine-info label {
+    display: block;
+    font-weight: bold;
+    color: #e2e8f0;
+    margin-bottom: 10px;
+}
+
+.machine-id-container {
+    display: flex;
+    gap: 10px;
+}
+
+.machine-id-container input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid rgba(66, 153, 225, 0.3);
+    border-radius: 8px;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    background: #1a202c;
+    color: white;
+}
+
+.btn-copy {
+    padding: 12px 20px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-copy:hover {
+    background: #218838;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(40, 167, 69, 0.3);
+}
+
+/* 激活表单 */
+.activate-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.activate-form input {
+    padding: 15px;
+    border: 2px solid rgba(66, 153, 225, 0.3);
+    border-radius: 10px;
+    font-size: 16px;
+    background: #1a202c;
+    color: white;
+    transition: border-color 0.3s ease;
+}
+
+.activate-form input:focus {
+    outline: none;
+    border-color: #4299e1;
+    box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.1);
+}
+
+.activate-form input::placeholder {
+    color: #718096;
+}
+
+.btn-primary {
+    padding: 15px 30px;
+    background: linear-gradient(135deg, #4299e1 0%, #3182ce 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(66, 153, 225, 0.4);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+.btn-primary:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* 状态消息 */
+.status-message {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    display: none;
+    animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.status-message.show {
+    display: block;
+}
+
+.status-message.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.status-message.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.status-message.info {
+    background: #d1ecf1;
+    color: #0c5460;
+    border: 1px solid #bee5eb;
+}
+
+/* 授权列表 */
+.licenses-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.license-item {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #28a745;
+    animation: fadeIn 0.3s ease;
+}
+
+.license-item.expiring-soon {
+    border-left-color: #ffc107;
+    background: #fff3cd;
+}
+
+.license-item.expired {
+    border-left-color: #dc3545;
+    background: #f8d7da;
+}
+
+.license-key {
+    font-family: 'Courier New', monospace;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.license-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 14px;
+    color: #666;
+}
+
+.license-info span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.countdown {
+    font-weight: bold;
+    color: #667eea;
+}
+
+.countdown.warning {
+    color: #ffc107;
+}
+
+.countdown.danger {
+    color: #dc3545;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.6;
+    }
+}
+
+/* 页脚 */
+.footer {
+    margin-top: 30px;
+    background: rgba(45, 55, 72, 0.7);
+    padding: 25px;
+    border-radius: 15px;
+    color: #cbd5e0;
+}
+
+.footer p {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #e2e8f0;
+}
+
+.footer ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.footer li {
+    padding: 8px 0;
+    padding-left: 25px;
+    position: relative;
+}
+
+.footer li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 6px;
+    background: #4299e1;
+    border-radius: 50%;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    .card {
+        padding: 25px;
+    }
+
+    .header h1 {
+        font-size: 2em;
+    }
+
+    .machine-id-container {
+        flex-direction: column;
+    }
+
+    .btn-copy {
+        width: 100%;
+    }
+}
+
+/* 加载动画 */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: white;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* 粒子下落动画 */
+@keyframes particleFall {
+    0% {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+}
+
+/* 旋转方块动画 */
+@keyframes continuousRotate {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    100% {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+/* 粒子效果样式 */
+.particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: rgba(102, 126, 234, 0.6);
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(102, 126, 234, 0.8);
+    pointer-events: none;
+    z-index: 0;
+    top: -20px;
+    animation: particleFall linear infinite;
+}
+
+/* 旋转方块样式 */
+.rotating-square {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 500px;
+    height: 500px;
+    background: linear-gradient(135deg, rgba(66, 153, 225, 0.1), rgba(49, 130, 206, 0.1));
+    border-radius: 40px;
+    animation: continuousRotate 30s linear infinite;
+    border: 1px solid rgba(66, 153, 225, 0.2);
+    backdrop-filter: blur(3px);
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* 围绕输入框旋转的矩形方块 */
+.rotating-input-square {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 700px;
+    height: 400px;
+    background: linear-gradient(135deg, rgba(66, 153, 225, 0.08), rgba(49, 130, 206, 0.08));
+    border-radius: 30px;
+    animation: rotateAroundCenter 25s linear infinite;
+    border: 1px solid rgba(66, 153, 225, 0.2);
+    backdrop-filter: blur(2px);
+    z-index: 1;
+    pointer-events: none;
+    transform-origin: center center;
+}
+
+@keyframes rotateAroundCenter {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    100% {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+/* 微光粒子样式 */
+.glow-particle {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: radial-gradient(circle, rgba(66, 153, 225, 0.8) 0%, rgba(66, 153, 225, 0.4) 50%, transparent 100%);
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(66, 153, 225, 0.9), 0 0 40px rgba(66, 153, 225, 0.5);
+    pointer-events: none;
+    z-index: 5;
+    top: -20px;
+    animation: glowParticleFall linear infinite;
+}
+
+@keyframes glowParticleFall {
+    0% {
+        transform: translateY(-20px) translateX(0);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.8;
+    }
+    50% {
+        transform: translateY(50vh) translateX(15px);
+        opacity: 0.6;
+    }
+    90% {
+        opacity: 0.3;
+    }
+    100% {
+        transform: translateY(100vh) translateX(-15px);
+        opacity: 0;
+    }
+}
+

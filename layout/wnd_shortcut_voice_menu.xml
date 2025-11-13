@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="224,200" bktrans="false" roundcorner="20,20" textrenderinghint="4">
+	<TVerticalLayout name="shortcutMenuRoot" bkcolor="#FFFFFFFF" darkbkcolor="#FF262937">
+		<THorizontalLayout height="42" bkimage="res='i_b_white_gray_r10' corner='10,10,10,10'" bkcolor="#FFFFFFFF" childvalign="vcenter" darkbkimage="file='drawable/bg_dark_10_shadow.png' corner='10,10,10,10'" darkbkcolor="#FF262937">
+			<Edit name="voiceNameEdit" padding="52,0,0,0" width="130" height="30" font="14" textcolor="#FF94919E" bkcolor="#00000000"/>
+			<Control cursor="hand" width="36" height="36" bkimage="drawable/up.png" />
+			<RoundImage name="voiceAvatarBtn" cursor="hand" float="true" pos="12,5,42,35" width="30" height="30" bkimage="drawable/icon_shortcut_voice_default.png" />
+		</THorizontalLayout>
+		<Control height="6" />
+		<TVerticalLayout name="voiceList" vscrollbar="true" inset="5,5,5,5" bkimage="file='drawable/bg_white_10_shadow.png' corner='10,10,10,10'" darkbkimage="file='drawable/bg_dark_10_shadow.png' corner='10,10,10,10'">
+
+		</TVerticalLayout>
+	</TVerticalLayout>
+</Window>

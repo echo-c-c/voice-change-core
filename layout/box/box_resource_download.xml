@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="600, 336" bktrans="true" textrenderinghint="4">
+	<Include source="x_common_styles" />
+
+	<TVerticalLayout name="downloadRoot" themeroot="true" inset="57,30,57,30" bkcolor="#FFFFFFFF" darkbkcolor="#FF262937">
+		
+		<TLabel name="tvDownloadTitle" text="downResource" style="tv_main_20" font="22" width="480"/>
+
+		<HorizontalLayout childvalign="vcenter" height="40" padding="0,16,0,8">
+			<TLabel name="tvDownloadTypeName" text="downloadingText" style="tv_main_16"/>
+			<Control/>
+			<TLabel name="tvBoxDownloadProgress" style="tv_main_16"/>
+		</HorizontalLayout>
+		
+		<Progress name="progressBoxResource" height="18" isstretchfore="false" bkimage="file='drawable/box/progress_bg.png' corner='9,9,9,9'" foreimage="file='drawable/box/progress_foreimage.png' corner='9,9,9,9'" min="0" max="100" value="0" hor="true" />
+		
+		<TLabel name="tvDownloadContent" text="downloadTip" style="tv_gray_16" height="60" wordbreak="true"/>
+
+		<Control/>
+
+		<HorizontalLayout childalign="right" childvalign="vcenter" height="52">
+			<!--暂时收起-->
+			<Button name="btnCollapse" width="152" height="52" text="collapseText" style="btn_fill_style"/>
+		</HorizontalLayout>
+	</TVerticalLayout>
+</Window>

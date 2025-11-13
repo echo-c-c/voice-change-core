@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<SoundItemView width="170" height="228" padding="0,0,0,0">
+		<RoundImage iscircle="false" name="ivAvatar" richevent="true" width="120" height="120" xy="25,16" bkimage="drawable/icon_sound_board_default.png"/>
+		<SoundItemAnim name="animPlay" width="120" height="120" xy="25,16"/>
+		<Button name="eventAvatar" richevent="true" width="120" height="120" xy="25,16"/>
+		<TMRoundBtn name="disablePro" cursor="hand" xy="25,16" width="120" height="120" visible="false" rarc="16" rbkcolor="#99FFFFFF"/>
+		<Button name="btnDownload" xy="107,98" width="34" height="34" cursor="hand"
+				normalimage="drawable/icon_download_effect.png"
+				hotimage="drawable/icon_download_effect_hover.png" />
+		<RotateBtn name="btnLoading" xy="114,105" width="20" height="20"
+				   imgPrefix="drawable/icon_effect_downloading.png" visible="false"/>
+		<TMLabel name="tvName" endellipsis="true" xy="0,148" width="170" height="28" font="20" textcolor="textmain" text="abcdef" align="center"/>
+		<TMButton name="tvKey" richevent="true" xy="0,176" width="170" height="36" font="16" valign="vcenter" align="center"/>
+	</SoundItemView>
+</Window>

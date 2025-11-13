@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<SoundTagView width="64" height="64">
+		<RoundImage name="ivSoundTag" richevent="true" iscircle="false" cursor="hand" width="40" height="40"/>
+	</SoundTagView>
+</Window>

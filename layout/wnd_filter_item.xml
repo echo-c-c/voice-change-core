@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<FilterItemRoot width="100" height="142" childalign="center" childvalign="top">
+		<!--悬停-->
+		<Control name="ivHotDspStatus" visible="false" width="96" height="96" float="true" floatalign="center,top" bkimage="file='drawable/filter_border_hot.png'" mouse="false"/>
+		<!--选中-->
+		<Control name="ivCurrentDspStatus" visible="false" width="96" height="96" float="true" floatalign="center,top" bkimage="file='drawable/filter_border.png'" mouse="false"/>
+		<!--图标-->
+		<UrlImage name="picFilterImage" cursor="hand" width="88" height="88" padding="0,4,0,6" bkimage="drawable/icon_default_clone_voice.png"/>
+		<!--音色名-->
+		<TLabel name="nameLabel" height="24" font="18" textcolor="#FF3D3F52" darktextcolor="#FFFFFF" align="center" endellipsis="true"/>
+	</FilterItemRoot>
+</Window>

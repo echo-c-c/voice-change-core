@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="668,569" caption="0,0,0,100" bktrans="true" textrenderinghint="4">
+	<VerticalLayout bkimage="file='drawable/icon_version_bg.png' corner='100,300,100,200'">
+		<VerticalLayout padding="40,40,40,40">
+			<HorizontalLayout height="45">
+				<Control />
+				<Button cursor="hand" name="closebtn" pos="0,0,12,14" tooltip="closeText" resourcetext="true" width="17" height="17"  bkcolor="#01000001"
+					normalimage="file='drawable/icon_white_close.png'" hotimage="file='drawable/icon_white_close.png'" pushedimage="file='drawable/icon_white_close.png'" />
+			</HorizontalLayout>
+			<Label name="titleLabel" text="updateVersionText" resourcetext="true" padding="52,51,0,0" font="321" height="47" textcolor="#FFFFFFFF" />
+			<Label name="contentTitleLabel" text="V1.3.0更新内容" padding="52,65,0,0" font="22" height="30" textcolor="#FF3D3F52" />
+			<VerticalLayout padding="52,6,52,32" >
+				<Label name="contentLabel" wordbreak="true" text="1.吧吧吧啦{n}2.吧吧吧啦吧吧吧啦吧吧吧啦{n}3.对对对" font="18" width="484" autocalcheight="true" textcolor="#FF010101"/>
+				<Control />
+				<HorizontalLayout height="52">
+					<Control/>
+					<Button name="cancelBtn" cursor="hand" text="取消" resourcetext="true" textcolor="#FF4D58FE" font="20" width="120" height="52"  bkimage="res='i_b_4d58fe_r10' corner='10,10,10,10'" />
+					<Control width="28"/>
+					<Button name="updateBtn" cursor="hand" text="更新" resourcetext="true" textcolor="#FFFFFFFF" font="20" width="120" height="52" bkimage="res='i_4d58fe_r10' corner='10,10,10,10'" />
+				</HorizontalLayout>
+			</VerticalLayout>
+		</VerticalLayout>
+	</VerticalLayout>
+
+</Window>

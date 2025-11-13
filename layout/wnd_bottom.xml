@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<Style name="bottom_btn_style" value="cursor=&quot;hand&quot; hotimage=&quot;file='drawable/bg_4d58fe_r6_a8.png' corner='6,6,6,6'&quot; darkhotimage=&quot;file='drawable/bg_4d58fe_r6_a12.png' corner='6,6,6,6'&quot;"/>
+
+	<VerticalLayout>
+		<THorizontalLayout height="84" padding="0,0,0,0" childalign="left" childvalign="vcenter" topbordersize="1" bordercolor="#ffeeeeee" darkbordercolor="#ff393c49">
+			<!--最近使用音色按钮-->
+			<Switch name="recentVoicesBtn" cursor="hand" padding="18,0,0,0" width="48" height="48" offimage="file='drawable/recent_voice_normal.png' dest='8,8,40,40'" onimage="file='drawable/recent_voice_select.png' dest='8,8,40,40'" darkoffimage="file='drawable/recent_voice_white.png' dest='8,8,40,40'" darkonimage="file='drawable/recent_voice_select.png' dest='8,8,40,40'" style="bottom_btn_style"/>
+			<RoundImage name="currentVoiceAvatar" padding="16,10,16,10"  width="60" height="60" />
+			<TLabel name="currentVoiceName" height="28" autocalcwidth="true" endellipsis="true" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" font="18"/>
+
+			<TControl width="1" padding="30,20,20,20" bkcolor="#FFE9E9EB" darkbkcolor="#ff393c49"/>
+			
+			<!--耳返开关-->
+			<Switch name="earsBackOption" cursor="hand" padding="20,0,10,0" width="54" height="28" offimage="drawable/switch_off.png" onimage="drawable/switch_on.png" darkoffimage="drawable/switch_off_dark.png" darkonimage="drawable/switch_on.png"/>
+			<TLabel text="earsBackText" height="28" width="80" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#ffffffff" font="18"  />
+			<!--变声开关-->
+			<Switch name="voiceChangeBtn" cursor="hand" padding="30,0,10,0" width="54" height="28" offimage="drawable/switch_off.png" onimage="drawable/switch_on.png" darkoffimage="drawable/switch_off_dark.png" darkonimage="drawable/switch_on.png"/>
+			<TLabel  text="voiceChangeText" height="28" width="40" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#ffffffff" font="18"  />
+			<!--Pro模式开关-->
+			<Switch name="proModeBtn" cursor="hand" padding="40,0,10,0" width="54" height="28" offimage="drawable/switch_off.png" onimage="drawable/icon_switch_pro.png" darkoffimage="drawable/switch_off_dark.png" darkonimage="drawable/switch_on.png"/>
+			<TLabel text="proModeText" height="28"  width="72" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#ffffffff" font="18"  />
+			<TipButton tip="proTip" resourcetext="true" height="22"  width="22" remove="true" normalimage="drawable/icon_pro_tip_switch.png"  hotimage="drawable/icon_pro_tip_switch_light.png" pushedimage="drawable/icon_pro_tip_switch_light.png" />
+			<Control/>
+
+			<HorizontalLayout width="114" height="52" childalign="center" childvalign="vcenter" padding="0,0,14,0">
+				<TControl name="bgBottomFilter" width="114" height="52" bkimage="drawable/filter_bottom_bg.png" darkbkimage="drawable/filter_bottom_bg_dark.png" float="true" visible="false"/>
+				<!--声音滤镜图片-->
+				<RoundImage name="currentFilterAvatar" width="30" height="30" padding="10,0,10,0" bkimage="drawable/blank.png"/>
+				<!--声音滤镜选择入口-->
+				<Switch name="voiceFilterBtn" cursor="hand" width="48" height="48" offimage="file='drawable/filter_normal.png' dest='8,8,40,40'" onimage="file='drawable/filter_select.png' dest='8,8,40,40'" darkoffimage="file='drawable/filter_normal_white.png' dest='8,8,40,40'" darkonimage="file='drawable/filter_select.png' dest='8,8,40,40'"/>
+			</HorizontalLayout>
+			
+			<HorizontalLayout width="48" height="48">
+				<!--麦克风开关-->
+				<Progress name="volumeProgress" float="true" pos="18,11,30,31" width="12" height="20" isstretchfore="false" foreimage="drawable/v_volume_progress.png" min="0" max="100" value="0" hor="false" />
+				<Switch name="openMicBtn" cursor="hand" width="48" height="48" offimage="file='drawable/icon_mic_volume.png' dest='8,8,40,40'" onimage="file='drawable/mic_on.png' dest='8,8,40,40'" darkonimage="file='drawable/mic_on_dark.png' dest='8,8,40,40'" darkoffimage="file='drawable/icon_mic_volume.png' dest='8,8,40,40'" style="bottom_btn_style"/>
+			</HorizontalLayout>
+
+			<!--设置按钮-->
+			<TButton cursor="hand" name="voiceSetBtn" padding="24,0,50,0" width="48" height="48" foreimage="file='drawable/voice_setting.png' dest='8,8,40,40'" disabledimage="file='drawable/voice_setting_disable.png' dest='8,8,40,40'" darkforeimage="file='drawable/voice_setting_white.png' dest='8,8,40,40'" darkdisabledimage="file='drawable/voice_setting.png' dest='8,8,40,40'" style="bottom_btn_style"/>
+		</THorizontalLayout>
+	</VerticalLayout>
+</Window>

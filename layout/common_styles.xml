@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<Style name="tab_style" value="font=&quot;20&quot; selectedfont=&quot;2002&quot; cursor=&quot;hand&quot; textcolor=&quot;#FF94919E&quot; hottextcolor=&quot;#FF5A5666&quot; selectedtextcolor=&quot;#FF4D58FE&quot; darktextcolor=&quot;#FFBBBBBB&quot; darkhottextcolor=&quot;#FFE3E0ED&quot; darkselectedtextcolor=&quot;#FFFFFFFF&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; selectedimage=&quot;file='drawable/line_bottom_theme.png' corner='2,2,2,3'&quot;"/>
+	<Style name="btn_border_style" value="cursor=&quot;hand&quot; resourcetext=&quot;true&quot; font=&quot;20&quot; textcolor=&quot;#4D58FE&quot; bkimage=&quot;res='i_b_4d58fe_r10' corner='10,10,10,10'&quot; hotimage=&quot;file='drawable/icon_fill_4d58fe_r10.png' corner='10,10,10,10'&quot;"/>
+	<Style name="btn_fill_style" value="cursor=&quot;hand&quot; resourcetext=&quot;true&quot; font=&quot;20&quot; textcolor=&quot;#FFFFFF&quot; disabledtextcolor=&quot;#FFFFFF&quot; bkimage=&quot;res='i_4d58fe_r10' corner='10,10,10,10'&quot; hotimage=&quot;file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'&quot; disabledimage=&quot;file='drawable/bg_disable_r10.png' corner='10,10,10,10'&quot;"/>
+	
+	<Style name="tv_main_16" value="height=&quot;24&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;16&quot; textcolor=&quot;#3D3F52&quot; darktextcolor=&quot;#FFFFFFFF&quot;"/>
+	<Style name="tv_theme_16" value="height=&quot;24&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;16&quot; textcolor=&quot;#4D58FE&quot;"/>
+	<Style name="tv_gray_16" value="height=&quot;24&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;16&quot; textcolor=&quot;#94919E&quot;"/>
+	<Style name="tv_5a5666_16" value="height=&quot;24&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;16&quot; textcolor=&quot;#5A5666&quot; darktextcolor=&quot;#FF94919E&quot;"/>
+	<Style name="tv_5a5666_w_16" value="height=&quot;24&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;16&quot; textcolor=&quot;#5A5666&quot; darktextcolor=&quot;#FFFFFFFF&quot;"/>
+	
+	<Style name="tv_main_18" value="height=&quot;24&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;18&quot; textcolor=&quot;#3D3F52&quot; darktextcolor=&quot;#FFFFFFFF&quot;"/>
+	<Style name="tv_theme_18" value="height=&quot;24&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;18&quot; textcolor=&quot;#4D58FE&quot;"/>
+	<Style name="tv_gray_18" value="height=&quot;24&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;18&quot; textcolor=&quot;#94919E&quot;"/>
+	<Style name="tv_5a5666_18" value="height=&quot;24&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;18&quot; textcolor=&quot;#5A5666&quot; darktextcolor=&quot;#FF94919E&quot;"/>
+
+	<Style name="tv_main_18" value="height=&quot;26&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;18&quot; textcolor=&quot;#3D3F52&quot; darktextcolor=&quot;#FFFFFFFF&quot;"/>
+	<Style name="tv_theme_18" value="height=&quot;26&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;18&quot; textcolor=&quot;#4D58FE&quot;"/>
+	<Style name="tv_gray_18" value="height=&quot;26&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;18&quot; textcolor=&quot;#94919E&quot;"/>
+	<Style name="tv_5a5666_18" value="height=&quot;26&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;18&quot; textcolor=&quot;#5A5666&quot; darktextcolor=&quot;#FF94919E&quot;"/>
+	<Style name="tv_5a5666_w_18" value="height=&quot;26&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;18&quot; textcolor=&quot;#5A5666&quot; darktextcolor=&quot;#FFFFFFFF&quot;"/>
+	
+	<Style name="tv_main_20" value="height=&quot;30&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;20&quot; textcolor=&quot;#3D3F52&quot; darktextcolor=&quot;#FFFFFFFF&quot;"/>
+	<Style name="tv_theme_20" value="height=&quot;30&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;20&quot; textcolor=&quot;#4D58FE&quot;"/>
+	<Style name="tv_gray_20" value="height=&quot;30&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;20&quot; textcolor=&quot;#94919E&quot;"/>
+	<Style name="tv_5a5666_20" value="height=&quot;30&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;20&quot; textcolor=&quot;#5A5666&quot; darktextcolor=&quot;#FF94919E&quot;"/>
+	<Style name="tv_5a5666_w_20" value="height=&quot;30&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;20&quot; textcolor=&quot;#5A5666&quot; darktextcolor=&quot;#FFFFFFFF&quot;"/>
+	
+	<Style name="tv_main_22" value="height=&quot;32&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;22&quot; textcolor=&quot;#3D3F52&quot; darktextcolor=&quot;#FFFFFFFF&quot;"/>
+	<Style name="tv_theme_22" value="height=&quot;32&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;22&quot; textcolor=&quot;#4D58FE&quot;"/>
+	<Style name="tv_gray_22" value="height=&quot;32&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;22&quot; textcolor=&quot;#94919E&quot;"/>
+	<Style name="tv_5a5666_22" value="height=&quot;32&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;22&quot; textcolor=&quot;#5A5666&quot; darktextcolor=&quot;#FF94919E&quot;"/>
+	<Style name="tv_5a5666_w_22" value="height=&quot;32&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; font=&quot;22&quot; textcolor=&quot;#5A5666&quot; darktextcolor=&quot;#FFFFFFFF&quot;"/>
+	
+	<Style name="btn_5a5666_20" value="height=&quot;40&quot; resourcetext=&quot;true&quot; autocalcwidth=&quot;true&quot; cursor=&quot;hand&quot; font=&quot;20&quot; textcolor=&quot;#5A5666&quot; darktextcolor=&quot;#FF94919E&quot; hottextcolor=&quot;#4D58FE&quot; darkhottextcolor=&quot;#FFFFFFFF&quot;"/>
+	
+</Window>

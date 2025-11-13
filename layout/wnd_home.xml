@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window caption="0,0,0,40" showshadow="true" shadowsize="20" shadowdarkness="20" shadowsharpness="30" shadowposition="0,6" sizebox="4,4,6,6">
+	<Include source="x_default_res" />
+	<TVerticalLayout themeroot="true" bkcolor="#FFFFFFFF" darkbkcolor="#FF262937">
+		<!--TopBar部分-->
+		<HorizontalLayout height="30">
+			<Include source="x_top_bar"/>
+		</HorizontalLayout>
+
+		<TTabLayout name="mainTabLayout" selectedid="0">
+			<!--Home-->
+			<TVerticalLayout>
+				<!--Top部分-->
+				<HorizontalLayout height="84">
+					<Include source="x_top" />
+				</HorizontalLayout>
+
+				<!--中间部分-->
+				<HorizontalLayout>
+					<!--左侧部分-->
+					<VerticalLayout width="220" name="menuLeft">
+						<Include source="x_left" />
+					</VerticalLayout>
+
+					<!--中间部分-->
+					<VerticalLayout>
+						<TTabLayout name="centerTabLayout" bkcolor="#FFF4F5FF" darkbkcolor="#FF181922" selectedid="0" >
+							<VerticalLayout>
+								<Include source="x_center_voice" />
+							</VerticalLayout>
+							<VerticalLayout>
+								<Include source="x_center_carnival" />
+							</VerticalLayout>
+							<VerticalLayout>
+								<Include source="x_center_mall" />
+							</VerticalLayout>
+							<VerticalLayout>
+								<Include source="x_center_sound_board" />
+							</VerticalLayout>
+							<VerticalLayout>
+								<Include source="x_center_backpack" />
+							</VerticalLayout>
+							<VerticalLayout>
+								<Include source="x_center_favorites" />
+							</VerticalLayout>
+							<VerticalLayout>
+								<Include source="x_center_guide" />
+							</VerticalLayout>
+							<VerticalLayout>
+								<Include source="x_center_setting" />
+							</VerticalLayout>
+							<VerticalLayout>
+								<Include source="x_center_userinfo" />
+							</VerticalLayout>
+							<VerticalLayout>
+								<Include source="x_center_purchase_record" />
+							</VerticalLayout>
+						</TTabLayout>
+						<THorizontalLayout name="networkTipLayout" height="54" bkcolor="#FFFFE0E0" visible="false" childvalign="vcenter">
+							<Control width="75"/>
+							<Label text="disconnetTipText" resourcetext="true" align="center" font="16" textcolor="#E94F4F" />
+							<TButton name="disconnetCloseBtn" width="45" height="45" cursor="hand" padding="0,0,30,0" bkimage="drawable/icon_close.png" darkbkimage="drawable/icon_close_dark.png"/>
+						</THorizontalLayout>
+					</VerticalLayout>
+
+					<!--右侧部分-->
+					<TVerticalLayout name="proRight" width="254" bkcolor="#FFFFFFFF" darkbkcolor="#FF262937" visible="false">
+						<Include source="x_right" />
+					</TVerticalLayout>
+					<HorizontalLayout visible="false" name="hlConnectedApp" float="true" floatalign="bottom" mouse="false">
+						<TMButton float="true" mouse="false" name="tvConnectedApp" height="36" autocalcwidth="true" font="1601" textcolor="#7461B3"
+								  bkimage="file='drawable/icon_connected_bg.png' corner='18,18,18,18'"
+								  darkbkimage="file='drawable/icon_connected_bg_dark.png' corner='18,18,18,18'"
+								  foreimage="file='drawable/icon_connected_point.png' dest='12,14,20,22'"/>
+					</HorizontalLayout>
+				</HorizontalLayout>
+
+				<!--bottom部分-->
+				<HorizontalLayout height="84">
+					<Include source="x_bottom" />
+				</HorizontalLayout>
+
+				<!--声音滤镜提示-->
+				<HorizontalLayout name="voiceFilterTipLayout" width="566" height="144" float="true" floatalign="right,bottom" mouse="false" mousechild="false" visible="false">
+					<Label name="ivFilterTip" width="400" height="92" bkimage="drawable/filter_tip.png" text="filterTips" resourcetext="true" textcolor="#4D58FE" font="20" align="center"/>
+				</HorizontalLayout>
+				<!--left navi tip-->
+				<HorizontalLayout name="hlMenuTip" float="true" childvalign="vcenter" visible="false">
+					<Control bkimage="drawable/icon_arrow_left.png" width="10" height="15"/>
+					<Label name="tvMenuTip" autocalcwidth="true" height="30" textpadding="10,4,10,4" font="14" textcolor="#FFFFFFFF" padding="0,-1,0,0" resourcetext="true"
+						   bkimage="file='drawable/icon_393a4d_r4.png' corner='4,4,4,4'"/>
+				</HorizontalLayout>
+			</TVerticalLayout>
+
+			<!--Box-->
+			<TVerticalLayout>
+				<Include source="x_dubbing_box"/>
+			</TVerticalLayout>
+		</TTabLayout>
+	</TVerticalLayout>
+</Window>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<VoiceRoot width="156" height="192" childalign="center" childvalign="vcenter">
+	
+		<!--音色头像-->
+		<RoundImage name="voiceAvatarImage" cursor="hand" width="121" height="121" float="true" pos="21,19,142,140"/>
+		<!--音色头像遮罩-->
+		<TButton name="maskControl" cursor="hand" float="true" visible="false" width="122" height="122" pos="21,19,143,141" bkimage="drawable/bg_white_circle_a76.png" darkbkimage="drawable/bg_circle_181922_a30.png" />
+		<!--外边框-->
+		<Control name="outBorderImage" visible="false" width="136" height="136" float="true" pos="14,12,150,148" bkimage="file='drawable/voice_out_border.png'" mouse="false"/>
+		
+		<!--内边框-->
+		<Button name="inBorderImage" visible="false" width="128" height="128" float="true" pos="18,16,146,144" bkimage="file='drawable/voice_in_border.png'" mouse="false"/>
+
+		<!--解锁-->
+		<HorizontalLayout name="voiceLockLayout" visible="false" float="true" pos="0,122,162,150" width="162" height="30" childalign="center">
+			<Button name="voiceLockBtn" cursor="hand" font="12" autocalcwidth="true" height="30" textcolor="#ffffffff" textpadding="5,0,5,0" disabledtextcolor="#ffffffff" normalimage="file='drawable/voice_buy_normal.png' corner='20,15,20,15'" disabledimage="file='drawable/voice_buy_disable.png' corner='20,15,20,15'"/>
+		</HorizontalLayout>
+
+		<!--倒计时时间-->
+		<Label name="voiceTimer" visible="false" float="true" text="test" pos="20,0,142,32" width="122" height="32" textpadding="36,0,0,0" font="16" textcolor="#FF4D58FE" bkimage="file='drawable/icon_clone_voice_timer_bg.png' corner='50,16,50,16'" />
+
+		<!--音色名-->
+		<TLabel name="voiceNameLabel" float="true" pos="6,152,158,180" font="20" textcolor="#FF3D3F52" darktextcolor="#FFFFFF" align="center" endellipsis="true"/>
+		
+	</VoiceRoot>
+</Window>

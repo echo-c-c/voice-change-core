@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<VerticalScrollBar padding="32,0,0,0,0" vscrollbar="true" vbarstyle="halo">
+		<Control bkimage="drawable/voice_custom_banner.png" width="1124" height="156" padding="0,32,0,32"/>
+		<VerticalLayout height="54">
+			<Label text="customizeFreeText"   resourcetext="true"  textcolor="#FF94919E"  font="18" width="384"/>
+		</VerticalLayout>
+		<VerticalLayout name="linkLayout" height="54" padding="0,12,0,0" width="800" bkimage="res='i_b_white_gray_r10' corner='10,10,10,10'">
+			<HorizontalLayout padding="10,1,10,1">
+				<Label text="linkText" resourcetext="true" textpadding="20,0,0,0" font="18" width="78" bkColor="#FFFFFFFF" />
+				<Label text="*" width="5" textColor="#FFE94F4F"  bkColor="#FFFFFFFF" />
+				<Edit name="linkEdit"  resourcetext="true" font="20" padding="20,0,0,0"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+		<VerticalLayout name="phoneLayout" height="54" padding="0,12,0,0" width="800" bkimage="res='i_b_white_gray_r10' corner='10,10,10,10'">
+			<HorizontalLayout padding="10,1,10,1">
+				<Label  text="phoneText" resourcetext="true" textpadding="20,0,0,0" font="18" width="98" bkColor="#FFFFFFFF"/>
+				<Label text="*" width="5" textColor="#FFE94F4F"  bkColor="#FFFFFFFF" />
+				<Edit name="phoneEdit"  resourcetext="true" font="20"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+		<VerticalLayout name="companyLayout" height="54" padding="0,12,0,0" width="800" bkimage="res='i_b_white_gray_r10' corner='10,10,10,10'">
+			<HorizontalLayout padding="10,1,10,1">
+				<Label  text="companyText" resourcetext="true" textpadding="20,0,0,0" font="18" width="100" bkColor="#FFFFFFFF" />
+				<Label text="*" width="5" textColor="#FFE94F4F"  bkColor="#FFFFFFFF" />
+				<Edit name="companyEdit"   resourcetext="true" font="20"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+		<VerticalLayout height="54" padding="0,12,0,0" width="800" bkimage="res='i_b_white_gray_r10' corner='10,10,10,10'">
+			<HorizontalLayout  padding="10,1,10,1">
+				<Label  text="remarkText" resourcetext="true" textpadding="20,0,0,0" font="18" width="106" bkColor="#FFFFFFFF" />			 
+				<Edit   name="remarkEdit" tipValue="remarkTip"   resourcetext="true" font="18"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+		<!--立即提交-->
+		<VerticalLayout height="54" padding="0,20,20,0"  width="800" childalign="right">
+			<Button name="submitBtn" Text="submitBtnText" cursor="hand" resourcetext="true" height="52" width="242" font="18" textcolor="#ffffffff" bkimage="res='i_5058f5_r14' corner='14,14,14,14'" />
+		</VerticalLayout>
+
+		<VerticalLayout height="30" padding="0, 30, 0, 0">
+			<Label text="aboutCostomizeText" resourcetext="true"  textcolor="#FF94919E"  font="18" width="384"/>
+		</VerticalLayout>
+
+		<!--Q:关于声音定制问答-->
+		<VerticalLayout height="54" padding="0,12,0,0"  width="800">
+			<HorizontalLayout bkColor="#FFFFFFFF">
+				<Button name="qustion1Layout" text="qustion1Text" resourcetext="true" textpadding="20,0,0,0"  cursor="hand" align="left" textcolor="#ff999999" font="16"/>
+				<Button name="arrowQustion1" padding="30,10,20,0" width="36" height="36" bkimage="drawable/down.png" cursor="hand" />
+			</HorizontalLayout>
+		</VerticalLayout>
+		<VerticalLayout name="answer1Layout" height="54" width="800" visible="false">
+			<HorizontalLayout bkColor="#FFFFFFFF">
+				<Label  text="A:" autocalcwidth="true" padding="20,0,0,0" font="16" valign="top"/>
+				<Label  text="answer1Text"  resourcetext="true" font="16" wordbreak="true" padding="0,0,25,0"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+
+		<VerticalLayout height="54" padding="0,12,0,0"  width="800">
+			<HorizontalLayout bkColor="#FFFFFFFF">
+				<Button name="qustion2Layout" text="qustion2Text" resourcetext="true"  textpadding="20,0,0,0" cursor="hand" align="left" textcolor="#ff999999" font="16"/>
+				<Button name="arrowQustion2" padding="30,10,20,0" width="36" height="36"  bkimage="drawable/down.png" cursor="hand"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+		<VerticalLayout name="answer2Layout" height="54" width="800" visible="false">
+			<HorizontalLayout bkColor="#FFFFFFFF">
+				<Label  text="A:" autocalcwidth="true" padding="20,0,0,0" font="16" valign="top"/>
+				<Label  text="answer2Text"  resourcetext="true" font="16" wordbreak="true" padding="0,0,25,0"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+
+		<VerticalLayout height="54" padding="0,12,0,0"  width="800">
+			<HorizontalLayout bkColor="#FFFFFFFF">
+				<Button name="qustion3Layout" text="qustion3Text" resourcetext="true"  textpadding="20,0,0,0" cursor="hand" align="left" textcolor="#ff999999" font="16"/>
+				<Button name="arrowQustion3" padding="30,10,20,0" width="36" height="36"    bkimage="drawable/down.png" cursor="hand"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+		<VerticalLayout name="answer3Layout" height="54"   width="800" visible="false">
+			<HorizontalLayout bkColor="#FFFFFFFF">
+				<Label  text="A:" autocalcwidth="true" padding="20,0,0,0" font="16" valign="top"/>
+				<Label  text="answer3Text"  resourcetext="true" font="16" wordbreak="true" padding="0,0,25,0"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+
+		<VerticalLayout height="54" padding="0,12,0,0"  width="800">
+			<HorizontalLayout  bkColor="#FFFFFFFF">
+				<Button name="qustion4Layout" text="qustion4Text" resourcetext="true"  textpadding="20,0,0,0" cursor="hand" align="left" textcolor="#ff999999" font="16"/>
+				<Button name="arrowQustion4" padding="30,10,20,0" width="36" height="36"    bkimage="drawable/down.png" cursor="hand"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+		<VerticalLayout name="answer4Layout" height="54" width="800" visible="false">
+			<HorizontalLayout bkColor="#FFFFFFFF">
+				<Label  text="A:" autocalcwidth="true" padding="20,0,0,0" font="16" valign="top"/>
+				<Label  text="answer4Text"  resourcetext="true" font="16" wordbreak="true" padding="0,0,25,0"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+
+		<VerticalLayout height="54" padding="0,12,0,0"  width="800">
+			<HorizontalLayout bkColor="#FFFFFFFF">
+				<Button name="qustion5Layout" text="qustion5Text" resourcetext="true"  textpadding="20,0,0,0" cursor="hand" align="left" textcolor="#ff999999" font="16"/>
+				<Button name="arrowQustion5" padding="30,10,20,0" width="36" height="36"    bkimage="drawable/down.png" cursor="hand"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+		<VerticalLayout name="answer5Layout" height="54" width="800" visible="false">
+			<HorizontalLayout bkColor="#FFFFFFFF">
+				<Label  text="A:" autocalcwidth="true" padding="20,0,0,0" font="16" valign="top"/>
+				<Label  text="answer5Text"  resourcetext="true" font="16" wordbreak="true" padding="0,0,25,0"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+
+		<VerticalLayout height="54" padding="0,12,0,0"  width="800">
+			<HorizontalLayout bkColor="#FFFFFFFF">
+				<Button name="qustion6Layout" text="qustion6Text" resourcetext="true"  textpadding="20,0,0,0" cursor="hand" align="left" textcolor="#ff999999" font="16"/>
+				<Button name="arrowQustion6" padding="30,10,20,0" width="36" height="36"  bkimage="drawable/down.png" cursor="hand"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+		<VerticalLayout name="answer6Layout" height="54"   width="800" visible="false">
+			<HorizontalLayout bkColor="#FFFFFFFF">
+				<Label  text="A:" autocalcwidth="true" padding="20,0,0,0" font="16" valign="top"/>
+				<Label  text="answer6Text"  resourcetext="true" font="16" wordbreak="true" padding="0,0,25,0"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+		<Control height="10"/>
+	</VerticalScrollBar>
+</Window>

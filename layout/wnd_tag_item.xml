@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<Radio height="36" autocalcwidth="true" font="18" textpadding="10,0,10,0" cursor="hand"
+		   textcolor="#ff666666" hottextcolor="#ff666666" selecttextcolor="#88ffffff" disabledtextcolor="#ffffffff"
+		   darktextcolor="#88ffffff" darkhottextcolor="#FF4D58FE" darkselecttextcolor="#88ffffff"
+		   normalimage="res='i_b_white_r_c' corner='18,18,18,18'" hotimage="res='i_b_eeefff_r_c' corner='18,18,18,18'" selectimage="res='i_b_4d58fe_r_c' corner='18,18,18,18'"
+		   darknormalimage="file='drawable/bg_black_round.png' corner='18,18,18,18'" darkhotimage="file='drawable/bg_round_4D58FE_r10.png' corner='18,18,18,18'" darkselectimage="res='i_b_4d58fe_r_c' corner='18,18,18,18'"/>
+</Window>

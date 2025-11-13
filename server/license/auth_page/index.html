@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Changer - 授权激活</title>
+    <link rel="stylesheet" href="/auth/style.css">
+</head>
+<body>
+    <!-- 粒子背景效果 -->
+    <div class="particle" style="left: 5%; animation-delay: 0s; animation-duration: 8s;"></div>
+    <div class="particle" style="left: 15%; animation-delay: 1s; animation-duration: 10s;"></div>
+    <div class="particle" style="left: 25%; animation-delay: 2s; animation-duration: 9s;"></div>
+    <div class="particle" style="left: 35%; animation-delay: 0.5s; animation-duration: 11s;"></div>
+    <div class="particle" style="left: 45%; animation-delay: 1.5s; animation-duration: 8.5s;"></div>
+    <div class="particle" style="left: 55%; animation-delay: 2.5s; animation-duration: 10.5s;"></div>
+    <div class="particle" style="left: 65%; animation-delay: 0.8s; animation-duration: 9.5s;"></div>
+    <div class="particle" style="left: 75%; animation-delay: 1.8s; animation-duration: 11.5s;"></div>
+    <div class="particle" style="left: 85%; animation-delay: 2.2s; animation-duration: 8.8s;"></div>
+    <div class="particle" style="left: 10%; animation-delay: 3s; animation-duration: 12s;"></div>
+    <div class="particle" style="left: 20%; animation-delay: 3.5s; animation-duration: 9.2s;"></div>
+    <div class="particle" style="left: 30%; animation-delay: 4s; animation-duration: 10.8s;"></div>
+    <div class="particle" style="left: 50%; animation-delay: 4.5s; animation-duration: 11.2s;"></div>
+    <div class="particle" style="left: 70%; animation-delay: 3.8s; animation-duration: 9.8s;"></div>
+    <div class="particle" style="left: 90%; animation-delay: 4.2s; animation-duration: 10.2s;"></div>
+
+    <!-- 旋转大方块背景装饰 -->
+    <div class="rotating-square"></div>
+    
+    <!-- 围绕输入框旋转的矩形方块 -->
+    <div class="rotating-input-square"></div>
+    
+    <!-- 蓝色微光粒子 -->
+    <div class="glow-particle" style="left: 12%; animation-duration: 10s; animation-delay: 0s;"></div>
+    <div class="glow-particle" style="left: 28%; animation-duration: 12s; animation-delay: 1.5s;"></div>
+    <div class="glow-particle" style="left: 42%; animation-duration: 11s; animation-delay: 3s;"></div>
+    <div class="glow-particle" style="left: 58%; animation-duration: 13s; animation-delay: 2s;"></div>
+    <div class="glow-particle" style="left: 72%; animation-duration: 10.5s; animation-delay: 4s;"></div>
+    <div class="glow-particle" style="left: 88%; animation-duration: 11.5s; animation-delay: 2.5s;"></div>
+    <div class="glow-particle" style="left: 18%; animation-duration: 12.5s; animation-delay: 1s;"></div>
+    <div class="glow-particle" style="left: 65%; animation-duration: 11.2s; animation-delay: 3.5s;"></div>
+
+    <div class="container">
+        <div class="header">
+            <h1>🎤 Voice Changer</h1>
+            <p class="subtitle">实时AI变声器 - 授权激活</p>
+        </div>
+
+        <div class="card">
+            <div class="section">
+                <h2>机器信息</h2>
+                <div class="machine-info">
+                    <label>机器码：</label>
+                    <div class="machine-id-container">
+                        <input type="text" id="machineId" readonly>
+                        <button class="btn-copy" onclick="copyMachineId()">📋 复制</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>激活授权</h2>
+                <div class="activate-form">
+                    <input type="text" id="licenseKey" placeholder="请输入授权码（例如：XXXX-XXXX-XXXX-XXXX-XXXX）" maxlength="29">
+                    <button class="btn-primary" onclick="activateLicense()">🚀 激活授权</button>
+                </div>
+                <div id="statusMessage" class="status-message"></div>
+            </div>
+
+            <div class="section" id="licensesSection" style="display: none;">
+                <h2>已激活的授权</h2>
+                <div id="licensesList" class="licenses-list">
+                    <!-- 动态填充授权列表 -->
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>授权规则：</p>
+            <ul>
+                <li>✓ 一个授权码只能绑定一台机器（永久绑定）</li>
+                <li>✓ 一台机器可以使用多个授权码</li>
+                <li>✓ 授权码一旦使用，无法解绑</li>
+                <li>⚠ 请妥善保管您的授权码</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="/auth/script.js"></script>
+</body>
+</html>
+

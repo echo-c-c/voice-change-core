@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<TVerticalLayout height="192" bkimage="file='drawable/bg_white_10.png' corner='10,10,10,10'" darkbkimage="file='drawable/bg_dark_r10.png' corner='10,10,10,10'">
+		<HorizontalLayout padding="20,20,20,0" height="44" >
+			<HorizontalLayout height="44">
+				<TButton name="oraderNoBtn" cursor="hand" autocalcwidth="true" font="20" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" bkimage="file='drawable/icon_ffffff_b_1a4d58fe_r10.png' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'" textpadding="80,0,10,0"/>
+				<Button name="oraderNoTitleBtn" text="orderNoText" resourcetext="true" cursor="hand" width="80" height="44" font="20" textcolor="#FF94919E" float="true" floatalign="left,vcenter" textpadding="10,0,0,0"/>
+			</HorizontalLayout>
+			<TLabel name="createdAtLabel" text="2024-01-23 18:28:45" font="18" align="right" valign="vcenter" textcolor="#3D3F52" darktextcolor="#88FFFFFF"/>
+		</HorizontalLayout>
+		<HorizontalLayout childalign="center" padding="50,30,50,0" height="40" inset="10,0,0,0">
+			<TLabel name="voiceNameLabel" text="voicePurchaseText" resourcetext="true" width="160" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" font="221" align="center" endellipsis="true"/>
+			<Control/>
+			<TLabel name="payTypeLabel" text="useCakeText" resourcetext="true" width="160" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" font="221" align="center" />
+			<Control/>
+			<TLabel name="bizTypeLabel" text="foreverText" resourcetext="true" width="160" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" font="221" align="center"/>
+			<Control/>
+			<HorizontalLayout width="160" childalign="center">
+				<Label name="moneyTypeLabel" width="32" height="32" padding="0,4,0,0" bkimage="drawable/icon_cat_cake.png" />
+				<Label name="priceLabel" text="5000" padding="8,0,8,0" font="28" autocalcwidth="true" height="40" align="center" textcolor="#E94F4F" />
+			</HorizontalLayout>
+		</HorizontalLayout>
+		<HorizontalLayout childalign="center" padding="50,10,50,30" height="30" inset="10,0,0,0">
+			<Label text="buyContentText" resourcetext="true" width="160" textcolor="#FF94919E" font="18" align="center" valign="top" />
+			<Control/>
+			<Label text="payMethodText" resourcetext="true" width="160" textcolor="#FF94919E" font="18" align="center" valign="top" />
+			<Control/>
+			<Label text="availableTimeText" resourcetext="true" width="160" textcolor="#FF94919E" font="18" align="center" valign="top"/>
+			<Control/>
+			<Label text="useMoneyText" resourcetext="true" width="160" textcolor="#FF94919E" font="18" align="center" valign="top" />
+		</HorizontalLayout>
+	</TVerticalLayout>
+</Window>

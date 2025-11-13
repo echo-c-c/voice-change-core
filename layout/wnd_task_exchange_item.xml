@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<TVerticalLayout name="exchangeItemLayout" width="150" height="270" childalign="center" childvalign="top">
+		<UrlImage name="exchangeImage" width="134" height="134"/>
+		<TLabel name="exchangeLabel" height="30" font="16" text="" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" autocalcwidth="true" align="center" padding="0,10,0,8" endellipsis="true"/>
+		<Button width="119" height="44" name="exchangeBtn" cursor="hand" bkimage="file='drawable/icon_4d58fe_r10.png' corner='10,10,10,10'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'" disabledimage="file='drawable/bg_disable_r10.png' corner='10,10,10,10'"/>
+		<HorizontalLayout width="119" height="44" childalign="center" childvalign="vcenter" float="true" pos="15,182,134,226" mouse="false" mousechild="false">
+			<Control name="exchangeCoinIcon" width="24" height="24" bkimage="drawable/task/icon_d_coin_24.png" mouse="false" padding="0,0,8,0"/>
+			<Label name="exchangeCoinLabel" height="24" font="20" autocalcwidth="true" text="0" textcolor="#FFFFFFFF" mouse="false"/>
+		</HorizontalLayout>
+		<TLabel name="tvUseCount" height="28" align="center" font="16" visible="false" showhtml="true" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+	</TVerticalLayout>
+</Window>

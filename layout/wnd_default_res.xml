@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window caption="0,0,0,40" showshadow="true" shadowsize="20" shadowdarkness="20" shadowsharpness="30" shadowposition="0,6">
+	<import fontfile="font/AlibabaPuHuiTi-3-45-Light.ttf"></import>
+	<import fontfile="font/SourceSans3-Regular.ttf"></import>
+	<import fontfile="font/douyu.ttf"></import>
+	<Font id="0" name="Alibaba PuHuiTi 3.0 45 Light" default="true" shared="true"/>
+	<Font id="12" name="Alibaba PuHuiTi 3.0 45 Light" size="12" shared="true"/>
+	<Font id="1201" name="Alibaba PuHuiTi 3.0 45 Light" size="12" bold="true" shared="true"/>
+	<Font id="13" name="Alibaba PuHuiTi 3.0 45 Light" size="13" shared="true"/>
+	<Font id="1301" name="Alibaba PuHuiTi 3.0 45 Light" size="13" bold="true" shared="true"/>
+	<Font id="14" name="Alibaba PuHuiTi 3.0 45 Light" size="14" shared="true"/>
+	<Font id="1401" name="Alibaba PuHuiTi 3.0 45 Light" size="14" bold="true" shared="true"/>
+	<Font id="16" name="Alibaba PuHuiTi 3.0 45 Light" size="16" shared="true"/>
+	<Font id="1601" name="Alibaba PuHuiTi 3.0 45 Light" size="16" bold="true" shared="true"/>
+	<Font id="18" name="Alibaba PuHuiTi 3.0 45 Light" size="18" shared="true"/>
+	<Font id="1801" name="Alibaba PuHuiTi 3.0 45 Light" size="18" underline="true" shared="true"/>
+	<Font id="1802" name="Alibaba PuHuiTi 3.0 45 Light" size="18" bold="true" shared="true"/>
+	<Font id="20" name="Alibaba PuHuiTi 3.0 45 Light" size="20" shared="true"/>
+	<Font id="2001" name="Alibaba PuHuiTi 3.0 45 Light" size="20" underline="true" shared="true"/>
+	<Font id="2002" name="Alibaba PuHuiTi 3.0 45 Light" size="20" bold="true" shared="true"/>
+	<Font id="22" name="Alibaba PuHuiTi 3.0 45 Light" size="22" shared="true"/>
+	<Font id="221" name="Alibaba PuHuiTi 3.0 45 Light" size="22" bold="true" shared="true"/>
+	<Font id="2201" name="Alibaba PuHuiTi 3.0 45 Light" size="22" underline="true" shared="true"/>
+	<Font id="24" name="Alibaba PuHuiTi 3.0 45 Light" size="24" shared="true"/>
+	<Font id="241" name="Alibaba PuHuiTi 3.0 45 Light" size="24" bold="true" shared="true"/>
+	<Font id="26" name="Alibaba PuHuiTi 3.0 45 Light" size="26" shared="true"/>
+	<Font id="2601" name="Source Sans 3" size="26" shared="true"/>
+	<Font id="28" name="Alibaba PuHuiTi 3.0 45 Light" size="28" shared="true"/>
+	<Font id="2801" name="Alibaba PuHuiTi 3.0 45 Light" size="28" bold="true" shared="true"/>
+	<Font id="30" name="Alibaba PuHuiTi 3.0 45 Light" size="30" shared="true"/>
+	<Font id="32" name="Alibaba PuHuiTi 3.0 45 Light" size="32" shared="true"/>
+	<Font id="321" name="Alibaba PuHuiTi 3.0 45 Light" size="32" bold="true" shared="true"/>
+	<Font id="36" name="Alibaba PuHuiTi 3.0 45 Light" size="36" shared="true"/>
+	<Font id="3601" name="Source Sans 3" size="36" shared="true"/>
+	<Font id="3602" name="Alibaba PuHuiTi 3.0 45 Light" size="36" bold="true" shared="true"/>
+	<Font id="42" name="Alibaba PuHuiTi 3.0 45 Light" size="42" shared="true"/>
+	<Font id="4201" name="Source Sans 3" size="42" shared="true"/>
+	<Font id="44" name="Alibaba PuHuiTi 3.0 45 Light" size="44" shared="true"/>
+	<Font id="2400" name="DOUYUFont" size="24" shared="true"/>
+	<Default shared="true" name="VScrollBar" value="bordersize=&quot;1&quot; width=&quot;0&quot; bkcolor=&quot;#00FF00FF&quot; thumbnormalimage=&quot;drawable/transparent.png&quot; button1normalimage=&quot;drawable/transparent.png&quot; button2normalimage=&quot;drawable/transparent.png&quot;" />
+</Window>

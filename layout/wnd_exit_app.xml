@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="638, 360" bktrans="true" textrenderinghint="4">
+	<Include source="x_common_styles" />
+	<TVerticalLayout themeroot="true" bkimage="file='drawable/image_message_bg.png' corner='100,100,100,100'" darkbkimage="file='drawable/image_message_bg_dark.png' corner='100,100,100,100'">
+		<VerticalLayout padding="71,50,51,71">
+			<HorizontalLayout height="53" >
+				<TLabel text="exitNowText" resourcetext="true" font="221" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" padding="0,21,0,0" />
+				<Control width="12" />
+				<TButton cursor="hand" name="closebtn" tooltip="closeText" resourcetext="true" width="45" height="45" bkimage="file='drawable/icon_close.png'" darkbkimage="file='drawable/icon_close_white.png'"/>
+			</HorizontalLayout>
+			<HorizontalLayout padding="0,50,0,0">
+				<Option name="minimizeTrayOption" cursor="hand" width="20" height="20" normalimage="drawable/checkbox_unselect.png" selectedimage="drawable/checkbox_select.png" />
+				<TButton name="minimizeBtn" text="donotAskAgain" cursor="hand" resourcetext="true" width="150" align="left" height="20" font="18" textcolor="#FF555555" darktextcolor="#FFAAAAAA" padding="5,0,0,0"/>
+			</HorizontalLayout>
+			<HorizontalLayout height="52" padding="0,20,0,0" >
+				<Control />
+				<Button name="exitImmediateBtn" width="120" height="52" text="exitImmediate" style="btn_border_style"/>
+				<Button name="collapseToTrayBtn" width="180" height="52" text="CollapseToTray" padding="15,0,0,0" style="btn_fill_style"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+	</TVerticalLayout>
+</Window>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="493,410" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout bkimage="file='drawable/icon_ffffff_b_1a4d58fe_r10.png' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'">
+		<List name="countryCodeList" vscrollbar="true" header="hidden" scrollselect="false" padding="10,10,10,10" bkcolor="#FFF2F4F7" itemtextpadding="24,0,0,0" itemtextcolor="#FF3D3F52" itemalign="left" itemfont="20" itembkcolor="#FFFFFFFF" itemhotbkcolor="#FFF2F4F7" />
+	</TVerticalLayout>
+</Window>

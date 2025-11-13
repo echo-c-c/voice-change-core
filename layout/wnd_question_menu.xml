@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window width="200" height="200" textrenderinghint="4">
+<!-- Menu样式 -->
+  <Menu itemfont="16" bkcolor="#ffffffff" itemtextcolor="#FF000000" itemalign="center" itemselectedbkcolor="#33b8bcff">
+    <MenuElement name="audioSetGuideMenu" text="audioSetGuideText" resourcetext="true" height="40" width="160"/>
+    <MenuElement name="customerServiceMenu" text="customerServiceText" resourcetext="true" height="40" width="160"/>
+  </Menu>
+</Window>

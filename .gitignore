@@ -1,0 +1,48 @@
+# Python缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# 日志文件
+*.log
+logs/
+*.out
+
+# 临时文件
+tmp_dir/
+upload_dir/
+*.tmp
+*.temp
+
+# 模型文件（太大，不提交）
+pretrain/*.pt
+pretrain/*.onnx
+model_dir/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 配置文件（包含敏感信息）
+.env
+config.json
+
+# 构建产物
+dist/
+dist_web/
+build/
+
+# 前端依赖与构建缓存
+node_modules/

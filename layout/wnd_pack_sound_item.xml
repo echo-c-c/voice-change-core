@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<AutoVerticalLayout inset="0,0,15,0">
+		<THorizontalLayout height="48" childvalign="vcenter" padding="16,10,0,20">
+			<RoundImage name="ivSoundPackCover" width="48" height="48" iscircle="false" radius="10"/>
+			<TLabel name="tvSoundPackName" height="26" autocalcwidth="true" padding="10,0,10,0" font="2002" text="一眼丁真语音包" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+			<Label name="tvSoundPackPrice" height="26" autocalcwidth="true" textpadding="16,0,13,0" font="1601" textcolor="#94919E" align="center" bkimage="file='drawable/pack/bg_price.png' corner='20,12,10,12'"/>
+			<Label name="tvSoundPackOwn" height="26" width="72" visible="false" font="14" text="alreadyOwnedText" textcolor="#FFFFFF" align="center" resourcetext="true" bkimage="drawable/round_94919E_a60.png"/>
+		</THorizontalLayout>
+		<TileLayoutEx name="packSoundList" vscrollbar="false" itemsize="142,164" padding="0,0,30,10"/>
+	</AutoVerticalLayout>
+</Window>

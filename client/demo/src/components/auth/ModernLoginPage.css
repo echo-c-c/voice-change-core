@@ -1,0 +1,916 @@
+/**
+ * 现代化深色主题登录界面样式
+ * 基于图片描述的深色主题设计
+ */
+
+.modern-login-container {
+    display: flex;
+    min-height: 100vh;
+    background: #1a1d29;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "微软雅黑", sans-serif;
+    overflow: hidden;
+    position: relative; /* 确保粒子相对于容器定位 */
+}
+
+/* ===== 左侧插画区域 ===== */
+.illustration-section {
+    flex: 1;
+    position: relative;
+    background: linear-gradient(135deg, #2d3748 0%, #4a5568 50%, #2d3748 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: visible;
+}
+
+.background-decoration {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: 0.1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+}
+
+.decoration-text {
+    font-size: 6rem;
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.1);
+    line-height: 0.8;
+    transform: rotate(-15deg);
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
+
+.main-illustration {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 蓝色猫形生物 */
+.cat-character {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin-right: 100px;
+}
+
+.cat-body {
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, #4299e1 0%, #3182ce 100%);
+    border-radius: 50%;
+    position: relative;
+    animation: float 3s ease-in-out infinite;
+    box-shadow: 0 10px 30px rgba(66, 153, 225, 0.3);
+}
+
+/* 猫耳朵 */
+.cat-ears {
+    position: absolute;
+    top: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    z-index: 1;
+}
+
+.ear {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 22px solid transparent;
+    border-right: 22px solid transparent;
+    border-bottom: 32px solid #3182ce;
+    filter: drop-shadow(0 -2px 8px rgba(66, 153, 225, 0.4));
+}
+
+.ear.left {
+    left: 8px;
+    transform: rotate(-20deg);
+}
+
+.ear.right {
+    right: 8px;
+    transform: rotate(20deg);
+}
+
+.ear::after {
+    content: '';
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 12px solid transparent;
+    border-right: 12px solid transparent;
+    border-bottom: 16px solid rgba(44, 82, 130, 0.7);
+}
+
+.cat-eyes {
+    position: absolute;
+    top: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 25px;
+    z-index: 3;
+}
+
+.eye {
+    width: 22px;
+    height: 22px;
+    background: white;
+    border-radius: 50%;
+    position: relative;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.eye::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 14px;
+    height: 14px;
+    background: #1a202c;
+    border-radius: 50%;
+}
+
+.eye::before {
+    content: '';
+    position: absolute;
+    top: 4px;
+    left: 5px;
+    width: 6px;
+    height: 6px;
+    background: white;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.cat-glow {
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    right: -20px;
+    bottom: -20px;
+    background: radial-gradient(circle, rgba(66, 153, 225, 0.3) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+/* 猫鼻子 */
+.cat-nose {
+    position: absolute;
+    top: 65px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-top: 7px solid #2c5282;
+    border-radius: 2px;
+    z-index: 3;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.2));
+}
+
+/* 猫嘴巴 */
+.cat-mouth {
+    position: absolute;
+    top: 72px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 36px;
+    height: 18px;
+    z-index: 3;
+}
+
+.cat-mouth::before,
+.cat-mouth::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 18px;
+    height: 10px;
+    border: 2px solid rgba(44, 82, 130, 0.8);
+    border-top: none;
+}
+
+.cat-mouth::before {
+    left: 0;
+    border-right: none;
+    border-radius: 0 0 0 100%;
+}
+
+.cat-mouth::after {
+    right: 0;
+    border-left: none;
+    border-radius: 0 0 100% 0;
+}
+
+/* 猫胡须 */
+.cat-whiskers {
+    position: absolute;
+    top: 58px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 40px;
+    z-index: 2;
+}
+
+.whisker {
+    position: absolute;
+    height: 1.5px;
+    background: linear-gradient(90deg, transparent 0%, rgba(44, 82, 130, 0.6) 20%, rgba(44, 82, 130, 0.8) 100%);
+    border-radius: 2px;
+}
+
+.whisker.left-top {
+    width: 35px;
+    top: 8px;
+    left: -8px;
+    transform-origin: right center;
+    transform: rotate(-10deg);
+}
+
+.whisker.left-bottom {
+    width: 35px;
+    top: 18px;
+    left: -8px;
+    transform-origin: right center;
+    transform: rotate(5deg);
+}
+
+.whisker.right-top {
+    width: 35px;
+    top: 8px;
+    right: -8px;
+    transform-origin: left center;
+    transform: rotate(10deg);
+    background: linear-gradient(90deg, rgba(44, 82, 130, 0.8) 0%, rgba(44, 82, 130, 0.6) 80%, transparent 100%);
+}
+
+.whisker.right-bottom {
+    width: 35px;
+    top: 18px;
+    right: -8px;
+    transform-origin: left center;
+    transform: rotate(-5deg);
+    background: linear-gradient(90deg, rgba(44, 82, 130, 0.8) 0%, rgba(44, 82, 130, 0.6) 80%, transparent 100%);
+}
+
+/* 游戏手柄 */
+.game-controller {
+    position: absolute;
+    right: -80px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 80px;
+    height: 60px;
+}
+
+.controller-body {
+    width: 80px;
+    height: 60px;
+    background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);
+    border-radius: 30px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.controller-buttons {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    gap: 5px;
+}
+
+.button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.button.red {
+    background: #e53e3e;
+    box-shadow: 0 2px 5px rgba(229, 62, 62, 0.5);
+}
+
+.button.blue {
+    background: #3182ce;
+    box-shadow: 0 2px 5px rgba(49, 130, 206, 0.5);
+}
+
+/* 电脑设置 */
+.computer-setup {
+    position: absolute;
+    right: 20px;
+    bottom: 50px;
+    display: flex;
+    align-items: end;
+    gap: 10px;
+}
+
+.monitor {
+    width: 80px;
+    height: 60px;
+    background: linear-gradient(135deg, #e53e3e 0%, #c53030 100%);
+    border-radius: 5px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(229, 62, 62, 0.3);
+}
+
+.screen {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    background: #1a202c;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.screen-content {
+    text-align: center;
+    color: white;
+}
+
+.live-indicator {
+    font-size: 8px;
+    font-weight: bold;
+    color: #68d391;
+    margin-bottom: 2px;
+}
+
+.game-icon {
+    font-size: 16px;
+    margin-bottom: 2px;
+}
+
+.game-title {
+    font-size: 6px;
+    color: #a0aec0;
+}
+
+.computer-tower {
+    width: 40px;
+    height: 60px;
+    background: linear-gradient(135deg, #e53e3e 0%, #c53030 100%);
+    border-radius: 3px;
+    box-shadow: 0 5px 15px rgba(229, 62, 62, 0.3);
+}
+
+/* ===== 右侧登录表单区域 ===== */
+.login-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+    position: relative;
+}
+
+.login-panel {
+    width: 100%;
+    max-width: 400px;
+    background: rgba(26, 32, 44, 0.95);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+    z-index: 2;
+}
+
+/* Logo和标题 */
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    margin-bottom: 15px;
+}
+
+.logo-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #4299e1 0%, #9f7aea 100%);
+    border-radius: 15px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 30px rgba(66, 153, 225, 0.3);
+}
+
+.voice-waves {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+
+.wave {
+    width: 4px;
+    background: white;
+    border-radius: 2px;
+    animation: wave 1.5s ease-in-out infinite;
+}
+
+.wave:nth-child(1) { height: 20px; animation-delay: 0s; }
+.wave:nth-child(2) { height: 30px; animation-delay: 0.2s; }
+.wave:nth-child(3) { height: 25px; animation-delay: 0.4s; }
+
+.app-title {
+    color: white;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+    text-shadow: 0 2px 10px rgba(255, 255, 255, 0.1);
+}
+
+/* 登录方式选择 */
+.login-tabs {
+    display: flex;
+    margin-bottom: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 4px;
+}
+
+.tab {
+    flex: 1;
+    padding: 12px 8px;
+    background: transparent;
+    border: none;
+    color: #a0aec0;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.tab.active {
+    background: linear-gradient(135deg, #4299e1 0%, #9f7aea 100%);
+    color: white;
+    box-shadow: 0 5px 15px rgba(66, 153, 225, 0.3);
+}
+
+/* 登录表单 */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.phone-input-wrapper {
+    display: flex;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.country-code {
+    padding: 15px;
+    background: transparent;
+    border: none;
+    color: #a0aec0;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+}
+
+.password-input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.input-icon {
+    padding: 0 15px;
+    color: #a0aec0;
+    font-size: 16px;
+}
+
+.verification-input-wrapper {
+    display: flex;
+    gap: 10px;
+}
+
+.verification-code {
+    flex: 1;
+}
+
+.send-code-btn {
+    padding: 15px 20px;
+    background: linear-gradient(135deg, #4299e1 0%, #9f7aea 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+.send-code-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(66, 153, 225, 0.3);
+}
+
+.modern-input {
+    flex: 1;
+    padding: 15px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 14px;
+    outline: none;
+}
+
+.modern-input::placeholder {
+    color: #a0aec0;
+}
+
+.modern-input:focus {
+    color: white;
+}
+
+/* 错误提示 */
+.error-message {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 15px;
+    background: rgba(245, 101, 101, 0.1);
+    border: 1px solid rgba(245, 101, 101, 0.3);
+    border-radius: 12px;
+    color: #fc8181;
+    font-size: 14px;
+    animation: shake 0.5s ease-in-out;
+}
+
+.error-icon {
+    font-size: 16px;
+}
+
+/* 注册链接 */
+.register-link {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.register-text {
+    color: #a0aec0;
+    font-size: 14px;
+}
+
+.register-btn {
+    background: transparent;
+    border: none;
+    color: #4299e1;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.register-btn:hover {
+    color: #63b3ed;
+}
+
+/* 登录按钮 */
+.login-button {
+    width: 100%;
+    padding: 18px;
+    background: linear-gradient(135deg, #4299e1 0%, #9f7aea 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: 0 10px 30px rgba(66, 153, 225, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.login-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.login-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 40px rgba(66, 153, 225, 0.4);
+}
+
+.login-button:hover::before {
+    left: 100%;
+}
+
+.login-button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.button-icon {
+    font-size: 18px;
+}
+
+.loading-spinner {
+    width: 20px;
+    height: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+/* 底部选项 */
+.login-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.agreement-section {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.checkbox-wrapper {
+    position: relative;
+    cursor: pointer;
+}
+
+.checkbox-wrapper input[type="checkbox"] {
+    opacity: 0;
+    position: absolute;
+}
+
+.checkmark {
+    width: 18px;
+    height: 18px;
+    background: linear-gradient(135deg, #4299e1 0%, #9f7aea 100%);
+    border-radius: 4px;
+    position: relative;
+    display: block;
+}
+
+.checkbox-wrapper input[type="checkbox"]:checked + .checkmark::after {
+    content: '✓';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.agreement-text {
+    color: #a0aec0;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.agreement-link {
+    color: #4299e1;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.agreement-link:hover {
+    color: #63b3ed;
+}
+
+.forgot-password {
+    background: transparent;
+    border: none;
+    color: #a0aec0;
+    font-size: 12px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.forgot-password:hover {
+    color: white;
+}
+
+/* ===== 动画效果 ===== */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 0.5;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.8;
+        transform: scale(1.05);
+    }
+}
+
+@keyframes wave {
+    0%, 100% {
+        transform: scaleY(1);
+    }
+    50% {
+        transform: scaleY(0.5);
+    }
+}
+
+@keyframes shake {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(-5px);
+    }
+    75% {
+        transform: translateX(5px);
+    }
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ===== 响应式设计 ===== */
+@media (max-width: 1024px) {
+    .modern-login-container {
+        flex-direction: column;
+    }
+    
+    .illustration-section {
+        min-height: 40vh;
+    }
+    
+    .main-illustration {
+        transform: scale(0.8);
+    }
+    
+    .cat-character {
+        margin-right: 30px;
+    }
+    
+    .computer-setup {
+        right: 10px;
+        transform: scale(0.8);
+    }
+}
+
+@media (max-width: 768px) {
+    .illustration-section {
+        min-height: 30vh;
+    }
+    
+    .main-illustration {
+        transform: scale(0.6);
+    }
+    
+    .cat-character {
+        margin-right: 10px;
+        transform: scale(0.8);
+    }
+    
+    .computer-setup {
+        right: 5px;
+        transform: scale(0.6);
+    }
+    
+    .login-panel {
+        padding: 30px 20px;
+    }
+    
+    .login-tabs {
+        flex-direction: column;
+        gap: 4px;
+    }
+    
+    .tab {
+        padding: 10px;
+    }
+    
+    .verification-input-wrapper {
+        flex-direction: column;
+    }
+    
+    .login-footer {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+}
+
+/* ===== 粒子下落动画 ===== */
+@keyframes particleFall {
+    0% {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+}
+
+/* ===== 旋转方块动画 ===== */
+@keyframes continuousRotate {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    100% {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+/* 微光粒子下落动画 */
+@keyframes glowParticleFall {
+    0% {
+        transform: translateY(-20px) translateX(0);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.7;
+    }
+    50% {
+        transform: translateY(50vh) translateX(10px);
+        opacity: 0.5;
+    }
+    90% {
+        opacity: 0.3;
+    }
+    100% {
+        transform: translateY(100vh) translateX(-10px);
+        opacity: 0;
+    }
+}

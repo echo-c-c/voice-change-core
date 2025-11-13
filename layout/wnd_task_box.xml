@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="647, 657" bktrans="true" textrenderinghint="4">
+	<Include source="x_common_styles" />
+	<TVerticalLayout themeroot="true" inset="20,60,20,30" childalign="center" bkimage="drawable/task/icon_sign_in_tip_bg.png" darkbkimage="drawable/task/icon_sign_in_tip_bg_dark.png">
+
+		<TLabel name="titleLabel" font="32" text="congratulations" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" autocalcwidth="true" padding="0,10,0,0" showHtml="true"/>
+
+		<BkImgAnimUI name="boxAnimIcon" width="367" height="301" autoplay="true" totalFrame="20" realFrame="20" duration="2000" imgPrefix="drawable/box_mega/mega_box"/>
+
+		<HorizontalLayout width="216" height="40" childvalign="vcenter">
+			<Control name="boxName" width="216" height="40" bkimage="drawable/task/mini_box_text.png"/>
+			<Button name="boxTipBtn" width="26" height="26" cursor="hand" richevent="true" padding="-40,0,0,0" normalimage="drawable/task/why_26_normal.png" hotimage="drawable/task/why_26_theme.png"/>
+		</HorizontalLayout>
+
+		<!--盒子Tip-->
+		<VerticalLayout name="boxTipLayout" width="647" height="420" childalign="right" childvalign="bottom" float="true" visible="false" mouse="false" mousechild="false">
+			<VerticalLayout name="containLayout" inset="10,10,10,10" padding="0,0,160,0">
+				<Control bkimage="file='drawable/bg_tip_top.png' corner='12,12,20,20'" float="0,0,1,1"/>
+				<Label name="tvTipSubject" height="20" font="13" text="boxTipTitle" textcolor="#FFFFFF" autocalcwidth="true" resourcetext="true" padding="0,0,0,3"/>
+			</VerticalLayout>
+			<Control name="cTipArrow" width="11" height="6" bkimage="drawable/tip_arrow_down.png" padding="0,-6,240,0"/>
+		</VerticalLayout>
+
+		<VerticalLayout childalign="center" childvalign="vcenter" padding="0,30,0,0">
+			<Button name="openBtn" width="266" height="52" text="openGift" style="btn_fill_style"/>
+		</VerticalLayout>
+	</TVerticalLayout>
+</Window>

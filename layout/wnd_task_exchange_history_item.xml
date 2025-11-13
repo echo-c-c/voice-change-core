@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<THorizontalLayout name="historyItemLayout" width="630" height="60" childalign="center" childvalign="vcenter">
+		<VerticalLayout width="400" childvalign="vcenter">
+			<TLabel name="nameLabel" height="30" font="20" autocalcwidth="true" text="0" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+			<Label name="datetimeLabel" height="24" font="18" autocalcwidth="true" text="0" textcolor="#FF94919E"/>
+		</VerticalLayout>
+
+		<HorizontalLayout childalign="right" childvalign="vcenter" padding="0,0,20,0">
+			<Control width="36" height="36" bkimage="drawable/task/icon_d_coin_36.png" mouse="false" padding="0,0,8,0"/>
+			<TLabel name="coinLabel" height="24" font="28" autocalcwidth="true" text="0" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+		</HorizontalLayout>
+	</THorizontalLayout>
+</Window>

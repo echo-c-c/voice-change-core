@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window size="632,322" bktrans="false" >
+	<TMAbsLayout bkcolor="bgmain">
+		<HorizontalLayout xy="52,52" width="500" height="33" childvalign="vcenter">
+			<Control padding="0,0,8,0" width="20" height="20" bkimage="drawable/icon_notice_cat_cake.png"/>
+			<TMLabel name="tvDeleteTitle" text="restartTitle" resourcetext="true" font="24" darktextcolor="#FFFFFFFF" textcolor="#FF3D3F52"
+				   height="33" autocalcwidth="true" showhtml="true"/>
+		</HorizontalLayout>
+		<TMLabel name="tvDeleteMsg" text="restartcardTip" resourcetext="true" font="18" darktextcolor="#FFFFFFFF" textcolor="#FF3D3F52" xy="52,115" width="528" height="80" valign="vtop" wordbreak="true" showhtml="true"/>
+		<Button cursor="hand" xy="305,239" name="btnCancel" width="108" height="52" text="cancelText" resourcetext="true"
+				bkimage="res='i_b_4d58fe_r10' corner='10,10,10,10'" font="20" textcolor="#4d58fe" />
+		<Button cursor="hand" xy="425,239" name="btnOK" width="152" height="52" text="restartText" resourcetext="true"
+				bkimage="res='i_4d58fe_r10' corner='10,10,10,10'" font="20" textcolor="#FFFFFFFF" />
+	</TMAbsLayout>
+</Window>

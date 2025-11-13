@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<VoiceChooseRoot width="146" height="180" childalign="center" childvalign="vcenter">
+	
+		<!--音色头像-->
+		<RoundImage name="voiceAvatarImage" cursor="hand" width="134" height="134" float="true" pos="6,6,140,140"/>
+
+		<!--外边框-->
+		<Control name="outBorderImage" visible="false" width="146" height="146" float="true" pos="0,0,146,146" bkimage="file='drawable/task/voice_choose_border.png'" mouse="false"/>
+		
+		<!--选择按钮-->
+		<Button name="voiceChooseBtn" cursor="hand" visible="false" width="92" height="32" float="true" pos="27,122,119,154" font="18"  bkimage="drawable/task/choose.png"/>
+		
+		<!--音色名-->
+		<TLabel name="voiceNameLabel" float="true" pos="0,160,146,180" width="146" height="20" font="18" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" align="center" endellipsis="true"/>
+		
+	</VoiceChooseRoot>
+</Window>

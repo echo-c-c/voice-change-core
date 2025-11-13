@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window size="194,174" bktrans="true" textrenderinghint="4">
+	<VerticalLayout>
+		<TMVerticalLayout name="alRoot" padding="3,3,3,3" radius="30"
+			shadowWidth="3" childalign="center" vscrollbar="true"
+			bkimage="file='drawable/bg_white_r8.png' corner='8,8,8,8'"
+			darkbkimage="file='drawable/bg_262937_r8.png' corner='8,8,8,8'">
+
+		</TMVerticalLayout>
+	</VerticalLayout>
+
+</Window>

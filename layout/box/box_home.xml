@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<Style name="btn_box_item" value="width=&quot;436&quot; height=&quot;150&quot; align=&quot;left&quot; textpadding=&quot;120,0,10,0&quot; cursor=&quot;hand&quot; resourcetext=&quot;true&quot; font=&quot;20&quot; textcolor=&quot;#3D3F52&quot; darktextcolor=&quot;#FFFFFFFF&quot; bkimage=&quot;file='drawable/bg_white_r20.png' corner='20,20,20,20'&quot; hotimage=&quot;file='drawable/bg_4d58fe_r20_b_a20_fill_white.png' corner='20,20,20,20'&quot; foreimage=&quot;file='drawable/box/arrow_right.png' dest='392,63,416,87'&quot; hotforeimage=&quot;file='drawable/box/arrow_right_theme.png' dest='392,63,416,87'&quot; darkbkimage=&quot;file='drawable/bg_1d1f2a_r20.png' corner='20,20,20,20'&quot; darkhotimage=&quot;file='drawable/bg_4d58fe_r20_b_a20_fill_1d1f2a.png' corner='20,20,20,20'&quot; darkforeimage=&quot;file='drawable/box/arrow_right_94919e.png' dest='392,63,416,87'&quot; darkhotforeimage=&quot;file='drawable/box/arrow_right_white.png' dest='392,63,416,87'&quot;"/>
+	
+	<TVerticalLayout childalign="center">
+		<THorizontalLayout width="952" height="150" childalign="center">
+			<!--盒子音色配置-->
+			<TVerticalLayout width="436" height="150" childvalign="vcenter">
+				<TButton name="btnSpeakerConfig" text="boxSpeakerConfig" style="btn_box_item"/>
+				<Control float="true" pos="20,30,110,120" mouse="false" foreimage="file='drawable/box/voice_config.png'"/>
+			</TVerticalLayout>
+			
+			<Control/>
+
+			<!--连接蓝牙耳机-->
+			<TVerticalLayout width="436" childvalign="vcenter">
+				<TButton name="btnBluetoothConnect" width="436" height="150" style="btn_box_item" float="true"/>
+				<Control float="true" pos="20,30,110,120" mouse="false" foreimage="file='drawable/box/bluetooth_config.png'"/>
+				<TLabel text="boxBluetoothConfig" style="tv_main_20" textpadding="120,0,0,0" mouse="false" padding="0,0,0,6"/>
+				<TLabel name="tvBluetoothStatus" text="bluetoothDisconnect" style="tv_gray_16" autocalcwidth="false" textpadding="140,0,50,0" font="18" textcolor="#94919E" mouse="false" endellipsis="true" foreimage="file='drawable/box/dot_d8d8d8.png' dest='120,8,130,18'"/>
+			</TVerticalLayout>
+		</THorizontalLayout>
+
+		
+		<THorizontalLayout width="952" height="150" childalign="center" padding="0,42,0,0">
+			<!--Pro模式-->
+			<TVerticalLayout width="436" childvalign="vcenter">
+				<TButton name="btnBoxProMode" width="436" height="150" style="btn_box_item" float="true"/>
+				<Control float="true" pos="20,30,110,120" mouse="false" foreimage="file='drawable/box/pro_config.png'"/>
+				<TLabel text="proModeText" autocalcwidth="true" style="tv_main_20" textpadding="120,0,0,0" mouse="false" padding="0,0,0,6"/>
+				<TLabel name="tvProStatus" text="closeText2" autocalcwidth="true" style="tv_gray_16" textpadding="140,0,0,0" font="18" textcolor="#94919E" mouse="false" foreimage="file='drawable/box/dot_d8d8d8.png' dest='120,8,130,18'"/>
+			</TVerticalLayout>
+
+			<Control/>
+
+			<!--固件升级-->
+			<TVerticalLayout width="436" height="150" childvalign="vcenter">
+				<TButton name="btnFrameworkUpgrade" text="frameworkUpgrade" style="btn_box_item"/>
+				<Control float="true" pos="20,30,110,120" mouse="false" foreimage="file='drawable/box/framework_upgrade.png'"/>
+				<Control name="vHomeFrameworkRedFlag" cursor="hand" width="12" height="12" float="true" pos="205,60,217,72" visible="false" bkimage="drawable/task/task_red.png"/>
+			</TVerticalLayout>
+		</THorizontalLayout>
+
+		
+		<THorizontalLayout width="952" height="150" childalign="center" padding="0,42,0,0">
+			<!--恢复出厂设置-->
+			<TVerticalLayout width="436" height="150" childvalign="vcenter">
+				<TButton name="btnBoxReset" text="resetBox" style="btn_box_item"/>
+				<Control float="true" pos="20,30,110,120" mouse="false" foreimage="file='drawable/box/box_reset.png'"/>
+			</TVerticalLayout>
+			
+			<Control/>
+
+			<!--使用教程-->
+			<TVerticalLayout width="436" height="150" childvalign="vcenter">
+				<TButton name="btnBoxTutorials" text="usingTutorialsText" style="btn_box_item"/>
+				<Control float="true" pos="20,30,110,120" mouse="false" foreimage="file='drawable/box/use_help.png'"/>
+			</TVerticalLayout>
+		</THorizontalLayout>
+
+		<THorizontalLayout width="952" height="50" childpadding="10">
+			<TButton name="btnBoxTest" width="50" height="50"/>
+		</THorizontalLayout>
+	</TVerticalLayout>
+</Window>

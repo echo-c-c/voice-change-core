@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="1028, 898" bktrans="true" textrenderinghint="4">
+	<Include source="x_common_styles" />
+
+	<TVerticalLayout themeroot="true" childalign="center" inset="44,30,44,30" bkcolor="#FFFFFFFF" darkbkcolor="#FF262937">
+		<HorizontalLayout height="40" childvalign="vcenter">
+			<TLabel text="configFast" style="tv_main_20" font="22"/>
+			<Control />
+			<TButton name="closebtn" tooltip="closeText" cursor="hand" resourcetext="true" width="45" height="45" bkimage="file='drawable/icon_close.png'" darkbkimage="file='drawable/icon_close_white.png'" />
+		</HorizontalLayout>
+		
+		<!--温馨提示-->
+		<THorizontalLayout height="60" padding="0,20,0,20" childvalign="vcenter" bkimage="file='drawable/bg_fffae8_10.png' corner='10,10,10,10'">
+			<Label padding="15,0,0,0" width="22" height="22" bkimage="drawable/icon_pro_tip.png" />
+			<Label text="configTip" resourcetext="true" padding="10,10,10,0" font="18" autocalcwidth="true" height="40" textcolor="#5A5666" wordbreak="true"/>
+		</THorizontalLayout>
+
+		<VerticalScrollBar name="boxVoiceLayout" vscrollbar="true" vbarstyle="halo">
+			<TileLayoutEx name="voiceList" vscrollbar="false" columns="6" maxheight="1000000">
+			</TileLayoutEx>
+		</VerticalScrollBar>
+		
+		<Button name="btnSaveConfig" width="200" height="52" text="configSave" style="btn_fill_style" padding="0,20,0,0"/>
+	</TVerticalLayout>
+</Window>

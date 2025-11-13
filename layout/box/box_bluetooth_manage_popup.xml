@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="828, 610" bktrans="true" textrenderinghint="4">
+	<Include source="x_common_styles" />
+	<TVerticalLayout themeroot="true" childalign="center" inset="40,40,30,30" bkcolor="#FFFFFFFF" darkbkcolor="#FF262937">
+		<HorizontalLayout height="40" childvalign="vcenter">
+			<TLabel text="bluetoothManageText" style="tv_main_20" font="22"/>
+			<Control />
+			<TButton name="closebtn" tooltip="closeText" cursor="hand" resourcetext="true" width="45" height="45" bkimage="file='drawable/icon_close.png'" darkbkimage="file='drawable/icon_close_white.png'" />
+		</HorizontalLayout>
+		
+		<THorizontalLayout height="40" padding="0,30,0,0" inset="0,0,50,0" childvalign="vcenter">
+			<TLabel text="设备名称" style="tv_main_16" font="16"/>
+			<Control/>
+			<TLabel name="tvDeviceName" text="Bose Open Earbuds Ultra" style="tv_main_20"/>
+		</THorizontalLayout>
+
+		<Control/>
+		
+		<THorizontalLayout height="52" childalign="right" childpadding="20">
+			<Button name="btnDisconnect" text="disconnectText" width="120" height="52" style="btn_border_style"/>
+			<Button name="btnCancelPair" text="cancelPairText" width="120" height="52" style="btn_fill_style"/>
+		</THorizontalLayout>
+
+	</TVerticalLayout>
+</Window>

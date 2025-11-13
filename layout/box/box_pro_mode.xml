@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<Include source="x_common_styles" />
+	<TVerticalLayout width="952" childalign="center">
+		<!--Record-->
+		<THorizontalLayout height="160" childvalign="vcenter" inset="64,0,60,0" bkimage="file='drawable/bg_white_r20.png' corner='20,20,20,20'" darkbkimage="file='drawable/bg_1d1f2a_r20.png' corner='20,20,20,20'">
+			<TVerticalLayout childvalign="vcenter">
+				<TLabel text="recordCheck" style="tv_main_16" font="22"/>
+				<TLabel text="recordContent" style="tv_main_16" font="18" padding="0,28,0,0"/>
+			</TVerticalLayout>
+			<Button name="btnBoxProRecord" text="recordText2" style="btn_fill_style" width="100" height="52"/>
+		</THorizontalLayout>
+
+		<!--Pro-->
+		<THorizontalLayout height="160" childvalign="vcenter" padding="0,38,0,0" inset="64,0,60,0" bkimage="file='drawable/bg_white_r20.png' corner='20,20,20,20'" darkbkimage="file='drawable/bg_1d1f2a_r20.png' corner='20,20,20,20'">
+			<TVerticalLayout childvalign="vcenter">
+				<HorizontalLayout childalign="left" height="30" childvalign="vcenter" >
+					<TLabel text="openProMode" style="tv_main_16" font="22"/>
+					<Control name="separatorLine" padding="10,0,10,0" width="2" height="12" bkcolor="#4494919E" visible="false" />
+					<Button name="btnViewPsParam" cursor="hand" width="108" text="viewPsParam" style="tv_theme_18" height="30" visible="false" hotimage="file='drawable/line_bottom_theme.png' corner='2,2,2,3'"/>
+				</HorizontalLayout>
+				<TLabel text="proContent" style="tv_main_16" font="18" padding="0,28,0,0"/>
+			</TVerticalLayout>
+			<Switch name="switchBoxProMode" width="68" height="36" cursor="hand" offimage="drawable/box/switch_off.png" onimage="drawable/box/switch_on.png" darkoffimage="drawable/box/switch_off_dark.png" darkonimage="drawable/box/switch_on.png"/>
+		</THorizontalLayout>
+	</TVerticalLayout>
+</Window>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<Style name="top_btn_style" value="cursor=&quot;hand&quot; hotimage=&quot;file='drawable/bg_4d58fe_r6_a8.png' corner='6,6,6,6'&quot; darkhotimage=&quot;file='drawable/bg_4d58fe_r6_a12.png' corner='6,6,6,6'&quot;"/>
+
+	<THorizontalLayout height="84" childvalign="vcenter" padding="0,0,52,0" bkcolor="#FFFFFFFF" darkbkcolor="#FF262937">
+		<TButton padding="23,0,0,0" width="173" height="42" bkimage="drawable/icon_home_logo.png" darkbkimage="drawable/icon_home_logo_dark.png"/>
+		<TControl width="1" padding="23,24,20,24" bkcolor="#FFE9E9EB" darkbkcolor="#ff393c49"/>
+		<Control/>
+		<Button name="testBtn" padding="28,0,0,0" width="42" height="42" bkcolor="#01999999"/>
+		<TButton name="taskBtn" cursor="hand" padding="28,0,0,0" width="142" height="42" foreimage="drawable/task/icon_task_home.png"/>
+		<Control name="taskRed" width="12" height="42" visible="false" padding="-12,0,0,0" bkimage="file='drawable/task/task_red.png' dest='0,0,12,12'"/>
+		<THorizontalLayout name="catCakeLayout" padding="28,0,0,0" width="164" height="40" bkimage="file='drawable/bg_f4f5ff_r20.png' corner='20,20,20,20'" darkbkimage="file='drawable/round_01042C.png' corner='20,20,20,20'">
+			<Label padding="7,4,0,0" width="32" height="32" bkimage="drawable/icon_cat_cake.png" />
+			<TLabel name="catCakeNumLabel" padding="12,10,12,0" autocalcwidth="true" height="20" font="18" align="center" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+			<Button name="addCatCakeBtn" cursor="hand" padding="0,4,0,0" width="32" height="32" normalimage="drawable/icon_add.png" hotimage="drawable/icon_add_hover.png" pushedimage="drawable/icon_add_hover.png"/>
+		</THorizontalLayout>
+		<TButton name="myEmail" padding="10,0,0,0" width="48" height="48" foreimage="file='drawable/icon_email.png' dest='8,8,40,40'" style="top_btn_style"/>
+		<Control name="emailRed" cursor="hand" width="12" height="42" visible="false" padding="-12,0,0,0" bkimage="file='drawable/task/task_red.png' dest='0,0,12,12'"/>
+		<TButton name="qqCommunityBtn" padding="10,0,0,0" width="48" height="48" foreimage="file='drawable/icon_qq.png' dest='8,8,40,40'" style="top_btn_style"/>
+		<TButton name="questionBtn" padding="10,0,0,0" width="48" height="48" foreimage="file='drawable/question.png' dest='8,8,40,40'" darkforeimage="file='drawable/question_white.png' dest='8,8,40,40'" style="top_btn_style"/>
+		<THorizontalLayout width="34" height="34" padding="13,0,1,0" childalign="center" childvalign="vcenter">
+			<RoundImage name="userInfoBtn" cursor="hand" width="32" height="32" bkimage="drawable/avatar_default.png" />
+			<TControl width="34" height="34" float="true" floatalign="center,vcenter" mouse="false" bkimage="drawable/ring_32_white.png" darkbkimage="drawable/ring_32_dark.png" />
+		</THorizontalLayout>
+	</THorizontalLayout>
+</Window>

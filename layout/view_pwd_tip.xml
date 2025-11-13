@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<Control name="iconLength" xy="0,0" width="16" height="16" bkimage="drawable/icon_pwd_error.png"/>
+</Window>

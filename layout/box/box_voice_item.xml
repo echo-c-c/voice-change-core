@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<Include source="x_common_styles" />
+	<TVerticalLayout width="120" height="190" childalign="center" childvalign="top">
+		<RoundImage name="ivBoxVoiceAvatar" width="120" height="120" cursor="hand" bkimage="drawable/icon_halo_mango.png"/>
+		<TLabel name="tvBoxVoiceName" height="25" font="20" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" align="center" padding="0,12,0,0"/>
+		<Control name="vChooseBorder" width="120" height="120" visible="false" float="true" mouse="false" bkimage="drawable/box/circle_4d58fe_120_w4.png"/>
+		<Label name="tvConfigIndex" width="38" height="38" visible="false" font="241" text="1" textcolor="#ffffff" align="center" float="true" floatalign="right" mouse="false" bkimage="drawable/box/bg_number.png"/>
+	</TVerticalLayout>
+</Window>

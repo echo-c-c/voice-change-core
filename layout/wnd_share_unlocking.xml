@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="840, 860" bktrans="true" textrenderinghint="4">
+	<VerticalLayout>
+		<UrlImage name="bgUrlImage" float="true" pos="80,0,760,860" bkimage="file='drawable/icon_free_activity_dialog_bg.png'" />
+		<VerticalLayout float="true" pos="80,0,760,860" >
+			<Label name="titleLabel" text="shareUnlockText" resourcetext="true" padding="27,56,0,0" font="44" height="44" textcolor="#FFFFFFFF" />
+			<Label name="activityTimeLabel" text="2023-07-07 至 2023-08-07" padding="32,17,0,0" font="22" height="30" textcolor="#FFFFFFFF" />
+			<!--加入Q群更容易...-->
+			<HorizontalLayout padding="46,63,0,0" height="28">
+				<Label text="joinQGroupText" resourcetext="true" autocalcwidth="true" font="20" textpadding="32,0,0,0" textcolor="#FF94919E" foreimage="file='drawable/icon_gray_exclamation.png' dest='0,3,22,25' " />
+				<Button cursor="hand" name="getInvitationCodeBtn" text="getInvitationCodeText" padding="10,0,0,0" resourcetext="true" autocalcwidth="true" font="20" textcolor="#FF4D58FE"  />
+				<Control />
+				<Button cursor="hand" name="activityRulesBtn" text="activityRulesText" resourcetext="true" padding="0,0,32,0" autocalcwidth="true" font="20" textcolor="#FF4D58FE"  />
+			</HorizontalLayout>
+			<Control float="true" pos="73,338,75,482" width="2" height="144" bkimage="drawable/icon_dotted_line.png" />
+			<!--第一步-->
+			<HorizontalLayout padding="46,43,0,0" height="56">
+				<Control name="activityStep1" width="56" height="56" bkimage="drawable/icon_free_activity_step1.png" />
+				<Label name="step1Title" text="fillInvitationCodeText" resourcetext="true" padding="12,12,0,0" autocalcwidth="true" font="24" height="33" textcolor="#FF3D3F52" />
+			</HorizontalLayout>
+			<!--输入邀请码-->
+			<HorizontalLayout name="codeInputLayout" padding="114,5,0,0" height="52">
+				<Edit name="invitationCodeEdit" width="200" height="52" font="22" align="center" textcolor="#FF4D58FE" disabledtextcolor="#FF4D58FE" normalimage="file='drawable/icon_border_4d58fe_r10.png' corner='10,10,10,10'"  disabledimage="file='drawable/icon_border_4d58fe_a50_r10.png' corner='10,10,10,10'" />
+				<Button cursor="hand" name="okBtn" text="sureText" resourcetext="true" width="115" height="52" padding="12,0,0,0" font="24" textcolor="#FFFFFFFF" normalimage="file='drawable/icon_4d58fe_r10.png' corner='10,10,10,10'" disabledimage="file='drawable/bg_disable_r15.png' corner='15,15,15,15'" disabledtextcolor="#FFFFFFFFF"/>
+				<Control />
+			</HorizontalLayout>
+			<!--错误信息和自己的邀请码信息-->
+			<HorizontalLayout padding="114,17,0,0" height="33">
+				<Label name="invitationResult" textpadding="28,0,10,0" visible="false" textcolor="#FFE94F4F" font="20" height="28" foreimage="file='drawable/icon_red_exclamation.png' dest='0,3,22,25'" />
+				<HorizontalLayout name="invitationCodeLayout" visible="false">
+					<Label name="congratulationsCodeLabel" text="congratulationsInvitationCodeText" resourcetext="true" visible="false" autocalcwidth="true" font="24" height="33" textcolor="#FF3D3F52" padding="0,0,6,0"/>
+					<Button name="invitationCodeLabel" cursor="hand" autocalcwidth="true" font="24" height="33" textcolor="#FF4D58FE" />
+					<Button name="copyCodeBtn" cursor="hand" tooltip="copyText" resourcetext="true" width="20" height="20" padding="10,0,0,0" bkimage="file='drawable/icon_copy.png'" />
+					<Control />
+				</HorizontalLayout>
+			</HorizontalLayout>
+			<!--第二步-->
+			<HorizontalLayout name="step2Layout" padding="46,40,0,0" height="56">
+				<Control name="activityStep2" width="56" height="56" bkimage="drawable/icon_free_activity_step2.png" />
+				<Label text="inviteFriendsText" resourcetext="true" padding="12,12,0,0" autocalcwidth="true" font="24" height="33" textcolor="#FF4D58FE" />
+				<Label text="registerAndLoginText" resourcetext="true" padding="0,12,0,0" autocalcwidth="true" font="24" height="33" textcolor="#FF3D3F52" />
+			</HorizontalLayout>
+			<!--已邀请的用户头像或+号-->
+			<HorizontalLayout padding="114,23,0,0" height="78" childpadding="102">
+				<RoundImage cursor="hand" name="userAvatar0" width="78" height="78" bkimage="drawable/icon_share.png" />
+				<RoundImage cursor="hand" name="userAvatar1" width="78" height="78" bkimage="drawable/icon_share.png" />
+				<RoundImage cursor="hand" name="userAvatar2" width="78" height="78" bkimage="drawable/icon_share.png" />
+				<Control />
+			</HorizontalLayout>
+			<HorizontalLayout padding="46,48,46,0" height="93">
+				<!--立即分享-->
+				<UrlImage cursor="hand" name="shareNowUrlImage" text="shareNowText" resourcetext="true" font="36" textcolor="#FFFFFFFFF" bkimage="file='drawable/icon_4d58fe_r10.png'" disabledimage="file='drawable/bg_disable_r15.png' corner='15,15,15,15'" disabledtextcolor="#FFFFFFFFF" />
+				<!--购买解锁-->
+				<UrlImage cursor="hand" name="buyUnlockUrlImage" padding="20,0,0,0" text="buyUnlockText" resourcetext="true" font="36" textcolor="#FFFFFFFFF" bkimage="file='drawable/icon_4d58fe_r10.png'" />
+			</HorizontalLayout>
+			<!--不再提示-->
+			<Button cursor="hand" name="donotPromptAgainBtn" text="donotPromptAgainText" resourcetext="true" font="20" padding="298,16,0,0" textcolor="#FF94919E" autocalcwidth="true" height="28" />
+		</VerticalLayout>
+
+		<Button name="closebtn" cursor="hand" width="80" height="80" float="true" floatalign="right" normalimage="drawable/close_activity.png" hotimage="drawable/close_activity_hot.png"/>
+	</VerticalLayout>
+	
+</Window>

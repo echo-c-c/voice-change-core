@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<Include source="x_common_styles" />
+	<TVerticalLayout width="952" childalign="left">
+		<!--温馨提示-->
+		<THorizontalLayout height="67" childvalign="vcenter" bkimage="file='drawable/bg_fffae8_10.png' corner='10,10,10,10'">
+			<Label padding="15,0,0,0" width="22" height="22" bkimage="drawable/icon_pro_tip.png" />
+			<Label text="bluetoothTip" padding="10,0,0,0" style="tv_5a5666_18"/>
+		</THorizontalLayout>
+
+		<VerticalScrollBar name="bluetoothVoiceLayout" vscrollbar="true" vbarstyle="halo" padding="0,20,0,20">
+			<!--我的设备-->
+			<TLabel name="tvMyDeviceLabel" text="myDeviceText" style="tv_main_22" padding="0,24,0,24"/>
+			<TVerticalLayout name="myBluetoothListLayout" height="100" childvalign="vcenter" bkimage="file='drawable/bg_white_r20.png' corner='20,20,20,20'" darkbkimage="file='drawable/bg_1d1f2a_r20.png' corner='20,20,20,20'">
+
+			</TVerticalLayout>
+
+			<THorizontalLayout height="30" childvalign="vcenter" padding="0,42,0,24">
+				<!--可连接设备-->
+				<TLabel text="connectableDeviceText" style="tv_main_22"/>
+				<Control/>
+				<!--刷新-->
+				<RotateImage name="btnBoxBluetoothRefresh" height="28" width="28" cursor="hand" repeat="60" clickplay="false" padding="10,0,0,0" bkimage="drawable/box/refresh.png" darkbkimage="drawable/box/refresh_dark.png" />
+			</THorizontalLayout>
+			
+			<TVerticalLayout name="connectableListLayout" height="100" childvalign="vcenter" visible="false" bkimage="file='drawable/bg_white_r20.png' corner='20,20,20,20'" darkbkimage="file='drawable/bg_1d1f2a_r20.png' corner='20,20,20,20'">
+
+			</TVerticalLayout>
+		</VerticalScrollBar>
+	</TVerticalLayout>
+</Window>

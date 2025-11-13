@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="924, 962" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout themeroot="true" name="rootLayout" height="100" inset="20,30,20,30" childalign="center" bkimage="file='drawable/bg_white_15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_15.png' corner='15,15,15,15'">
+		<!--back / close btn-->
+		<HorizontalLayout height="45" padding="10,0,10,0">
+			<Button name="backBtn" width="90" height="40" font="18" cursor="hand" text="backText" resourcetext="true" textcolor="#FF4D58FE" textpadding="18,0,0,0" foreimage="file='drawable/arrow_left_theme.png' dest='8,8,32,32'" bkimage="file='drawable/bg_4D58FE_a10_8.png' corner='10,10,10,10'" hotimage="file='drawable/bg_4D58FE_a12_8.png' corner='10,10,10,10'"/>
+			<Control/>
+			<TButton name="closebtn" width="45" height="45" cursor="hand" tooltip="closeText" resourcetext="true" bkimage="file='drawable/icon_close.png'" darkbkimage="file='drawable/icon_close_white.png'"/>
+		</HorizontalLayout>
+
+		<VerticalLayout width="816" height="154" inset="50,0,20,10" padding="0,-30,0,0" childvalign="bottom" bkimage="drawable/task/d_coin_banner.png" mouse="false">
+			<HorizontalLayout height="50" padding="0,30,0,0" childvalign="vcenter">
+				<Label font="30" text="myDCoin" resourcetext="true" textcolor="#FF3D3F52" autocalcwidth="true" padding="0,0,10,0"/>
+				<Control width="40" height="40" bkimage="drawable/task/icon_d_coin.png"/>
+				<Label name="myCoinLabel" font="3601" text="0" textcolor="#FF3D3F52" autocalcwidth="true" padding="10,0,0,0"/>
+			</HorizontalLayout>
+			<Button name="historyBtn" cursor="hand" textcolor="4d58fe" font="1801" text="exchangeHistory" resourcetext="true" autocalcwidth="true"/>
+		</VerticalLayout>
+
+		<!--exchange list-->
+		<VerticalScrollBar name="exchangeListLayout" width="820" vscrollbar="true" vbarstyle="halo333" childalign="center" padding="0,1,0,10" inset="15,15,15,15" bkimage="file='drawable/task/bg_task_exchange.png' corner='12,12,12,12'">
+			<!--音色兑换券-->
+			<TLabel name="ticketLabel" height="30" font="18" padding="0,0,0,10" resourcetext="true" text="ticketText" textcolor="#FF5A5666" darktextcolor="#FFFFFFFF" textpadding="20,0,0,0" foreimage="file='drawable/line_theme_a60.png' dest='10,8,14,22'"/>
+			<TileLayout name="ticketExchangesLayout" columns="4" vscrollbar="false" childpadding="10" padding="0,0,0,30"/>
+
+			<!--音色优惠券-->			
+			<TLabel name="couponLabel" height="32" font="18" padding="0,0,0,10" resourcetext="true" text="couponText" textcolor="#FF5A5666" darktextcolor="#FFFFFFFF" textpadding="20,0,0,0" foreimage="file='drawable/line_theme_a60.png' dest='10,9,14,23'" bkimage="file='drawable/task/shop_tip.png' dest='120,0,298,32'"/>
+			<TileLayout name="couponExchangesLayout" columns="4" vscrollbar="false" childpadding="10" padding="0,0,0,30"/>
+			
+			<!--补签卡-->			
+			<TLabel name="cardLabel" height="32" font="18" padding="0,0,0,10" resourcetext="true" text="signInCardText" textcolor="#FF5A5666" darktextcolor="#FFFFFFFF" textpadding="20,0,0,0" foreimage="file='drawable/line_theme_a60.png' dest='10,9,14,23'"/>
+			<TileLayout name="cardExchangesLayout" columns="4" vscrollbar="false" childpadding="10" padding="0,0,0,30"/>
+			
+			<!--永久音色-->
+			<TLabel name="voiceLabel" height="30" font="18" text="voiceText" padding="0,0,0,10" resourcetext="true" textcolor="#FF5A5666" darktextcolor="#FFFFFFFF" textpadding="20,0,0,0" foreimage="file='drawable/line_theme_a60.png' dest='10,8,14,22'" bkimage="file='drawable/task/shop_refresh.png' dest='100,1,238,29'"/>
+			<TileLayout name="voiceExchangesLayout" columns="4" vscrollbar="false" childpadding="10"/>
+			
+			<Label height="30" font="20" text="voiceMoreText" padding="0,50,0,0" resourcetext="true" autocalcwidth="true" textcolor="#FF94919E"/>
+		</VerticalScrollBar>
+	</TVerticalLayout>
+</Window>

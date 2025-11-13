@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="924, 698" bktrans="true" textrenderinghint="4">
+	<VerticalLayout width="924" height="698" childalign="center" bkimage="file='drawable/bg_white_15.png' corner='15,15,15,15'">
+		<Control width="924" height="698" bkimage="drawable/task/setup_instruction_image.png"/>
+		
+		<VerticalLayout width="924" height="140" float="true" floatalign="bottom" childalign="center">
+			<HorizontalLayout width="924" height="50" childalign="right">
+				<Button name="showInstructionBtn" cursor="hand" height="30" font="1801" text="stepupTipText" textcolor="#FF4D58FE" autocalcwidth="true" padding="0,0,40,20" resourcetext="true"/>
+			</HorizontalLayout>
+			<Button name="closebtn" width="210" height="52" cursor="hand" bkimage="file='drawable/icon_4d58fe_r10.png' corner='10,10,10,10'" textcolor="#ffffffff" font="20" text="iknowText" resourcetext="true"/>
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

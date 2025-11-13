@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="694, 546" bktrans="true" textrenderinghint="4">
+	<Include source="x_common_styles" />
+	<TVerticalLayout themeroot="true" height="100" inset="30,30,30,30" childalign="center" bkimage="file='drawable/bg_white_15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_r15.png' corner='15,15,15,15'">
+		<!--title / close btn-->
+		<HorizontalLayout height="45">
+			<TLabel name="titleLabel" width="400" height="40" font="2801" text="boxTitle" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+			<Control/>
+			<TButton name="closebtn" width="45" height="45" cursor="hand" visible="false" tooltip="closeText" resourcetext="true" normalimage="file='drawable/icon_close.png'" darknormalimage="file='drawable/icon_close_white.png'"/>
+		</HorizontalLayout>
+		<Label name="tvRewardCoinInfo" height="54" font="20" text="rewardCoinTip" textcolor="#94919E" resourcetext="true" wordbreak="true" visible="false"/>
+
+		<VerticalLayout height="184" childalign="center" padding="0,80,0,80">
+			<UrlImage name="rewardImage" width="134" height="134" bkimage="drawable/task/icon_d_coin_134.png"/>
+			<TLabel name="rewardName" height="50" font="18" autocalcwidth="true" text="D-Coin" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+		</VerticalLayout>
+		
+		<Button name="pickupBtn" width="160" height="52" text="pickup" style="btn_fill_style"/>
+		
+		<TLabel name="pickupTip" height="50" font="16" autocalcwidth="true" text="pickupTip" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+		
+		<TButton name="errorBtn" width="694" height="470" cursor="hand" textcolor="#94919E" text="unknownErrorText" resourcetext="true" font="18" padding="0,20,0,0" float="true" floatalign="bottom" visible="false" bkimage="file='drawable/bg_white_15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_r15.png' corner='15,15,15,15'"/>
+	</TVerticalLayout>
+</Window>

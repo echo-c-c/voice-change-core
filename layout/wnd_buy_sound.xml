@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="684, 848" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout themeroot="true" bkimage="file='drawable/bg_ffffff_r15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_r15.png' corner='15,15,15,15'">
+		<RoundImage name="ivTopPic" width="684" height="300" iscircle="false" radius="15" cornerMode="tl,tr"/>
+		<!--描述-->
+		<Label resourcetext="true" height="20" font="16" textcolor="#94919E"  padding="36,15,36,0" text="商品介绍"/>
+		<TLabel name="tvSoundDescription" height="24" resourcetext="true" font="20" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" padding="36,8,36,0"/>
+		
+		<Label resourcetext="true" height="20" font="16" textcolor="#94919E" text="试听部分语音" padding="36,32,36,0"/>
+
+		<!--试听列表-->
+		<VerticalLayout name="soundLayout" padding="36,10,36,0" childpadding="20" vscrollbar="true" vbarstyle="halo">
+			
+		</VerticalLayout>
+
+		<!--购买-->
+		<HorizontalLayout height="92" childalign="center" childvalign="vcenter" padding="36,30,36,10">
+			<Button name="btnBuy" height="92" width="612" bkimage="file='drawable/icon_4d58fe_r10.png' corner='10,10,10,10'" float="true" cursor="hand" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'"/>
+			<Label name="soundPriceNow" autocalcwidth="true" height="39" text="¥0" font="4201" textcolor="#FFFFFF" mouse="false" padding="0,0,10,0"/>
+			<StrikeThroughLabel name="soundPriceOrigin" autocalcwidth="true" height="39" text="¥0" font="2601" textcolor="#c9cdfe" linecolor="#ffc9cdfe" textpadding="10,0,10,0" mouse="false"/>
+		</HorizontalLayout>
+		
+		<!--协议-->
+		<HorizontalLayout height="30" childalign="center" childvalign="vcenter" padding="0,0,0,20">
+			<TLabel autocalcwidth="true" font="16" textcolor="#777777" darktextcolor="#FFFFFFFF" text="请阅读"/>
+			<Button name="soundProtocol" cursor="hand" autocalcwidth="true" font="16" textcolor="#4D58FE" text="《大饼语音包购买须知》"/>
+			<TLabel autocalcwidth="true" font="16" textcolor="#777777" darktextcolor="#FFFFFFFF" text="，购买后不支持退换"/>
+		</HorizontalLayout>
+
+		<TLabel name="loadLabel" width="684" height="848" text="Loading..." align="center" font="18" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" bkimage="file='drawable/bg_ffffff_r15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_r15.png' corner='15,15,15,15'" float="true"/>
+		
+		<HorizontalLayout width="684" height="65" inset="0,15,15,0"  float="true">
+			<Control />
+			<Button name="closebtn" tooltip="closeText" cursor="hand" width="45" height="45" resourcetext="true" normalimage="file='drawable/icon_close.png'" />
+		</HorizontalLayout>
+
+	</TVerticalLayout>
+</Window>

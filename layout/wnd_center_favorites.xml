@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<TVerticalLayout name="favoriteRootLayout" vscrollbar="false">
+		<!--顶部搜索和过滤-->
+		<HorizontalLayout height="60" childvalign="vcenter" padding="20,10,20,10">
+			<!--搜索-->
+			<THorizontalLayout childvalign="vcenter" height="45" width="400" bkimage="res='i_b_1a4d58fe_ffffff_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'">
+				<Control width="26" height="26" bkimage="drawable/icon_search.png" padding="10,0,10,0" />
+				<TEdit name="favoriteSearchEdit" tipvalue="searchText" resourcetext="true" font="20" bkcolor="#00000000" nativebkcolor="#00000000" textcolor="#ff000000" darktextcolor="#ff999999"/>
+				<Button cursor="hand" name="favoriteSearchCleanBtn" width="24" height="24" bkimage="drawable/icon_text_delete.png" padding="10,0,10,0" visible="false"/>
+			</THorizontalLayout>
+
+			<Control/>
+			
+			<!--刷新-->
+			<RotateImage name="favoriteRefreshBtn" repeat="1000" clickplay="false" cursor="hand" height="34" width="34" bkimage="drawable/icon_refresh_voice.png" padding="25,10,15,0"/>
+		</HorizontalLayout>
+		
+		<TabLayout name="favoriteTabLayout">
+			<!--收藏列表为空-->
+			<VerticalLayout>
+				<HorizontalLayout padding="0,174,0,0" height="344" childalign="center">
+					<Control width="366" height="344" bkimage="drawable/icon_favorite_empty.png" />
+				</HorizontalLayout>
+				<HorizontalLayout padding="0,38,0,0" height="30" childalign="center">
+					<Label text="beEmptyOfText" resourcetext="true" autocalcwidth="true" font="22" textcolor="#FF94919E" />
+					<Button name="goAllVoiceBtn" cursor="hand" text="menuMallText" resourcetext="true" autocalcwidth="true" font="22" textcolor="#FF4D58FE" padding="5,0,0,0"/>
+					<Label text="favoriteEmptyOfText" resourcetext="true" autocalcwidth="true" font="22" textcolor="#FF94919E" />
+				</HorizontalLayout>
+			</VerticalLayout>
+			
+			<VerticalScrollBar name="favoriteVoiceLayout" vscrollbar="true" vbarstyle="halo" inset="0,5,0,0">
+				<!--收藏列表-->
+				<TMLabel name="tvFaVoice" text="voice" visible="false" resourcetext="true" font="1802" textcolor="textmain" padding="30,0,0,0"/>
+				<TileLayoutEx name="favoriteVoiceList" vscrollbar="false" itemsize="156,192" maxheight="1000000">
+				</TileLayoutEx>
+
+				<!--音效列表-->
+				<TMLabel name="tvFaSound" text="soundText" visible="false" resourcetext="true" font="1802" textcolor="textmain" padding="30,0,0,0"/>
+				<TileLayoutEx name="tlFaSoundList" itemsize="170,228" visiable="false" padding="0,13,0,65">
+
+				</TileLayoutEx>
+				<FaSoundHoverView name="alFaHover" radius="24" float="true" shadowwidth="3" width="172" height="304" visible="false">
+					<TMControl rbkcolor="bgmain" rarc="24" xy="0,0" width ="172" height="304"/>
+					<RoundImage name="ivFaHoverAvatar" iscircle="false" width="120" height="120" xy="26,16" bkimage="drawable/icon_default_clone_voice.png"/>
+					<SoundItemAnim name="animFaSHPlay" width="120" height="120" xy="26,16"/>
+					<Button name="eventFaSHAvatar" cursor="hand" width="120" height="120" xy="22,16"/>
+					<Option name="btnFaSoundFav" xy="74,250" cursor="hand" width="38" height="38" normalimage="drawable/icon_favorite.png" hotimage="drawable/icon_favorite_hover.png" selectedimage="drawable/icon_favorite_select.png" />
+					<Button name="btnFaSHDownload" xy="122,112" width="34" height="34" cursor="hand"
+							normalimage="drawable/icon_download_effect.png"
+							hotimage="drawable/icon_download_effect_hover.png" />
+					<RotateBtn name="btnFaSHLoading" xy="129,119" width="20" height="20"
+							   imgPrefix="drawable/icon_effect_downloading.png" visible="false"/>
+					<TMLabel name="tvFaSHName" endellipsis="true" xy="0,170" width="172" height="28" font="20" textcolor="textmain" text="abcdef" align="center"/>
+					<TMAbsLayout xy="21,198" width="144" height="36" rarc="10" rbkcolor="#FFF4F4F5" darkrbkcolor="#FF262937">
+						<TTabLayout name="ttFaSHKey" xy="0,0" selectedid="0" width="144" height="36">
+							<TButton text="addkeybind" name="btnFaSHAdd" valign="vcenter" cursor="hand" resourcetext="true" font="16" height="36" textcolor="#FF94919E"/>
+							<TMAbsLayout height="36" >
+								<SoundKeyEdit name="stkFaSHShort" font="16" xy="24,0" width="96" height="36" align="center" valign="vcenter"
+											 textcolor="#FF94919E" bkcolor="#00000000" nativebkcolor="#FFF4F4F5" darknativebkcolor="#FF262937" hasmodifierskey="false" onlyalphanumeric="false"/>
+								<TButton cursor="hand" name="btnFaSHClear" xy="120,8" width="20" height="20" bkimage="drawable/icon_close_20.png" darkbkimage="drawable/icon_close_20_dark.png" />
+							</TMAbsLayout>
+						</TTabLayout>
+					</TMAbsLayout>
+				</FaSoundHoverView>
+				<Control height="86"/>
+			</VerticalScrollBar>
+			<BkImgAnimUI name="faLoading" width="78" height="78" float="true" floatalign="center,vcenter"
+					totalFrame="34" realFrame="24" duration="1100" imgPrefix="drawable/loading/icon_loading"/>
+			<!--回到顶部-->
+			<VerticalLayout name="gotoTopFavoriteLayout" width="73" height="200" float="true" floatalign="right,bottom" visible="false" mouse="false">
+				<Button name="gotoTopFavoriteBtn" cursor="hand" width="44" height="44" normalimage="drawable/icon_goto_top.png" hotimage="drawable/icon_goto_top_hover.png"/>
+			</VerticalLayout>
+		</TabLayout>
+	</TVerticalLayout>
+	
+</Window>

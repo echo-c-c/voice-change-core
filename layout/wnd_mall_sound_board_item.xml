@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<PackRoot vscrollbar="false" width="366" height="282" childalign="center">
+		<!--背景-->
+		<RoundImage name="ivSoundBoardCover" width="350" height="200" iscircle="false" radius="9" padding="0,8,0,8"/>
+		
+		<!--边框-->
+		<TControl name="vSoundBoardBorder" width="352" height="268" bkimage="drawable/pack/pack_item_bg.png" darkbkimage="drawable/pack/pack_item_bg_dark.png" float="true" pos="7,7,359,275"/>
+
+		<!--阴影-->
+		<Control name="vSoundBoardShadow" width="366" height="282" bkimage="file='drawable/border_theme_r9_a10.png' corner='16,16,16,16'" float="true" visible="false"/>
+
+		<!--名称-->
+		<TLabel name="tvSoundBoardName" height="20" font="1802" text="¥100" textcolor="#000000" darktextcolor="#FFFFFFFF" padding="18,-38,18,0" endellipsis="true"/>
+
+		<!--数量-->
+		<HorizontalLayout height="30" childvalign="vcenter" padding="18,3,18,0">
+			<Label name="tvSoundCount" height="24" autocalcwidth="true" textpadding="24,0,4,0" font="1401" text="x1" textcolor="#4D58FE" foreimage="file='drawable/pack/music_small.png' dest='2,2,22,22'" bkimage="file='drawable/pack/bg_theme_r3_a10.png' corner='3,3,3,3'"/>
+			<Control/>
+		</HorizontalLayout>
+
+		<HorizontalLayout height="1" padding="0,5,0,0">
+			<TLabel height="1" bkcolor="#88D8D8D8" darkbkcolor="#11FFFFFF" padding="18,0,150,0"/>
+		</HorizontalLayout>
+
+		<!--价格和状态-->
+		<HorizontalLayout height="28" childvalign="bottom" padding="26,3,8,2">
+			<TLabel name="tvPriceNow" height="26" autocalcwidth="true" font="2002" text="¥100" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+			<StrikeThroughLabel name="tvPriceOrigin" autocalcwidth="true" height="18" text="¥0" font="16" textcolor="#94919E" linecolor="#aa94919E" textpadding="3,0,3,2" padding="4,0,0,4"/>
+			<Control/>
+			<Label name="tvOwn" width="84" height="28" resourcetext="true" font="1601" align="center" textcolor="#ffffff" bkimage="drawable/pack/btn_unlock.png"/>
+		</HorizontalLayout>
+		
+		<Button name="btnSoundBoardShow" width="366" height="282" cursor="hand" float="true"/>
+	</PackRoot>
+</Window>

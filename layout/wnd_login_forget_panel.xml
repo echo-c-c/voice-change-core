@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<VerticalLayout name="vlForget" xy="560,0" width="562" height="828">
+		<Control padding="191,48,0,0" width="180" height="172" bkimage="drawable/login_logo.png" />
+		<Label name="passwordResetLabel2" text="passwordResetText" resourcetext="true" padding="35,28,0,0" font="16" height="18" textcolor="#94919E" />
+		<!--账号输入-->
+		<THorizontalLayout name="userIdLayout2" padding="35,12,0,0" width="496" height="68" bkimage="res='i_b_e9e9eb_f2f4f7_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'">
+			<TabLayout name="phoneTabLayout2" width="108" inset="1,1,1,1">
+				<THorizontalLayout width="108" height="66" bkimage="res='i_b_1a4d58fe_ffffff_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_dark_r10.png' corner='10,10,10,10'">
+					<Label name="areaCodeLabel2" textcolor="#94919E" font="20" padding="0,0,35,0" align="center"/>
+					<Button name="areaCodeBtn2" cursor="hand" width="108" height="68" float="true" bkimage="file='drawable/icon_drop_down.png' dest='56,14,96,54'" />
+				</THorizontalLayout>
+				<HorizontalLayout padding="30,20,0,0" width="28" height="28" bkimage="drawable/icon_phone.png">
+				</HorizontalLayout>
+			</TabLayout>
+			<TEdit name="userIdEdit2" tipvalue="userIdTip" padding="12,0,0,0" font="20" bkcolor="#00000000" nativebkcolor="#00000000" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+		</THorizontalLayout>
+		<!--密码输入-->
+		<VerticalLayout name="passwordLayout2" padding="35,42,0,0" width="496" height="92">
+			<HorizontalLayout width="496" height="68">
+				<THorizontalLayout name="passwordEditLayout2" childpadding="12" childvalign="vcenter"
+					bkimage="res='i_b_e9e9eb_f2f4f7_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'">
+					<Control padding="30,20,0,0" width="28" height="28" bkimage="drawable/icon_pwd.png"/>
+					<TEdit name="passWordEdit2" tipvalue="newPasswordTip" passwordchar="●" resourcetext="true" font="20" bkcolor="#00000000" nativebkcolor="#00000000" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+					<Button name="btnEye2" width="30" height="30" padding="0,0,21,0" cursor="hand"
+						normalimage="drawable/icon_close_eye_normal.png" hotimage="drawable/icon_close_eye_blue.png"/>
+				</THorizontalLayout>
+			</HorizontalLayout>
+			<Label visible="false" name="pwdErrorTip2" text="pwdUnqualified" resourcetext="true" padding="0,3,0,0"
+				   bkimage="file='drawable/icon_red_i_16.png' dest='0,3,16,19'" textpadding="22,0,0,0"
+				   font="18" autocalcwidth="true" height="24" textcolor="#E94F4F" />
+		</VerticalLayout>
+		<!--验证码输入-->
+		<VerticalLayout name="keycodeLayout2" padding="35,18,0,0" width="496" height="68">
+			<HorizontalLayout width="496" height="68">
+				<THorizontalLayout name="keycodeEditLayout2" childpadding="12" bkimage="res='i_b_e9e9eb_f2f4f7_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_262937_r10.png' corner='10,10,10,10'">
+					<Control padding="30,20,0,0" width="28" height="28" bkimage="drawable/icon_sms_code.png"/>
+					<TEdit name="keycodeEdit2" tipvalue="verCodeTip" resourcetext="true" font="20" bkcolor="#00000000" nativebkcolor="#00000000" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+				</THorizontalLayout>
+				<Button cursor="hand" name="sendKeyCodeBtn2" text="sendKeyText" resourcetext="true" padding="32,0,0,0" textcolor="#4D58FE" width="160" height="68" bkimage="res='i_b_4d58fe_r10' corner='10,10,10,10'" hotimage="file='drawable/icon_fill_4d58fe_r10.png' corner='10,10,10,10'" align="center" font="20"/>
+			</HorizontalLayout>
+			<Label name="autoRegisterTip2" text="autoRegisterTipText" resourcetext="true" padding="0,10,0,0" font="18" height="20" textcolor="#94919E" />
+		</VerticalLayout>
+		<!--登录按钮-->
+		<Button cursor="hand" name="loginBtn2" padding="35,42,0,0" font="24" textcolor="#ffffffff" width="496" height="68" text="loginText" resourcetext="true" bkimage="res='i_5058f5_r14' corner='14,14,14,14'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'"/>
+		<HorizontalLayout padding="35,22,0,0" width="496" height="20">
+			<Option name="agreeBtn2" selected="false" width="20" height="20" normalimage="drawable/checkbox_unselect.png" selectedimage="drawable/checkbox_select.png" />
+			<TButton name="agreeTextBtn2" cursor="hand" text="agreeText" resourcetext="true" padding="12,0,0,0" autocalcwidth="true" textcolor="#000000" darktextcolor="#FFFFFFFF" font="18" />
+			<Button cursor="hand" name="userAgreementBtn2" resourcetext="true" text="userAgreementText" autocalcwidth="true" textcolor="#4D58FE" font="18" />
+			<Button cursor="hand" name="privacyPolicyBtn2" text="privacyPolicyText" resourcetext="true" autocalcwidth="true" textcolor="#4D58FE" font="18" />
+			<Control />
+		</HorizontalLayout>
+		<VerticalLayout>
+			<Control name="agreeTip2" width="156" height="35" padding="40,10,0,0" bkimage="drawable/icon_read_tip.png" visible="false"/>
+		</VerticalLayout>
+		<Button cursor="hand" name="btnForgetBack" bkimage="drawable/icon_login_step_back.png" widht="96" height="40" float="true" pos="42,34,138,74"/>
+		<PwdTipView visible="false" name="pwdTip2" pos="14,457,550,629" float="true" bkimage="drawable/icon_login_pwd_tip_bg.png" darkbkimage="drawable/icon_login_pwd_tip_bg_dark.png">
+			<Control name="iconLength" xy="40,48" width="16" height="16" bkimage="drawable/icon_pwd_error.png"/>
+			<Control name="iconWord" xy="40,82" width="16" height="16" bkimage="drawable/icon_pwd_error.png"/>
+			<Control name="iconFormat" xy="40,116" width="16" height="16" bkimage="drawable/icon_pwd_error.png"/>
+			<TMLabel xy="64,43" width="470" height="22" font="18" textcolor="#FF3D3F52" text="pwdTip1" resourcetext="true"/>
+			<TMLabel xy="64,77" width="470" height="22" font="18" textcolor="#FF3D3F52" text="pwdTip2" resourcetext="true"/>
+			<TMLabel xy="64,111" width="470" height="22" font="18" textcolor="#FF3D3F52" text="pwdTip3" resourcetext="true"/>
+		</PwdTipView>	
+</VerticalLayout>
+</Window>

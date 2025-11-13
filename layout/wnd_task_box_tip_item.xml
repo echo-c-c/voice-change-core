@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="647, 657" bktrans="true" textrenderinghint="4">
+	<HorizontalLayout height="20" childvalign="vcenter">
+		<Label name="rewardProbability" width="48" font="13" textcolor="#ffffff"/>
+		<Label name="rewardValue" font="13" textcolor="#ffffff"/>
+	</HorizontalLayout>
+</Window>

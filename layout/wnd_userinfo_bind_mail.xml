@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="638, 502" bktrans="true" textrenderinghint="4">
+	<Include source="x_common_styles" />
+	<TVerticalLayout themeroot="true" bkimage="file='drawable/image_message_bg.png' corner='100,100,100,100'" darkbkimage="file='drawable/image_message_bg_dark.png' corner='100,100,100,100'">
+		<VerticalLayout padding="71,50,51,71">
+			<HorizontalLayout height="53" >
+				<TLabel text="bindMailText" resourcetext="true" font="221" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" padding="0,21,0,0" />
+				<Control width="12" />
+				<TButton name="closebtn" cursor="hand" tooltip="closeText" resourcetext="true" padding="0,0,14,0" width="45" height="45" bkimage="file='drawable/icon_close.png'" darkbkimage="file='drawable/icon_close_white.png'" />
+			</HorizontalLayout>
+			<Label text="dubbingAccountSyncUpdateText" resourcetext="true" padding="0,34,0,0" height="18" textcolor="#FF7D8592" font="16" />
+			<TEdit name="newMailEdit" tipvalue="inputNewMailTip" tipvaluecolor="#FF94919E" resourcetext="true" padding="0,18,20,0" textpadding="18,0,18,0" height="54" font="18" bkcolor="#00000000" nativebkcolor="#00000000" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" bkimage="res='i_b_white_gray_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'"/>
+			<HorizontalLayout height="54" padding="0,32,0,0" >
+				<TEdit name="keyCodeEdit" tipvalue="verCodeTip" tipvaluecolor="#FF94919E" resourcetext="true" textpadding="18,0,18,0" height="54" font="18" bkcolor="#00000000" nativebkcolor="#00000000" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" bkimage="res='i_b_white_gray_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'"/>
+				<Button name="sendMailCodeBtn" cursor="hand" padding="22,0,20,0" text="sendKeyText" resourcetext="true" width="144" height="54" bkimage="res='i_b_4d58fe_r10' corner='10,10,10,10'" hotimage="file='drawable/icon_fill_4d58fe_r10.png' corner='10,10,10,10'" textcolor="#4D58FE" disabledtextcolor="#4D58FE" font="18" />
+			</HorizontalLayout>
+			<HorizontalLayout height="52" padding="0,66,0,0" >
+				<Control />
+				<Button name="saveMailBtn" cursor="hand" width="100" height="52" text="saveText" style="btn_fill_style"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+	</TVerticalLayout>
+</Window>

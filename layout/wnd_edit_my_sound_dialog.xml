@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window size="740,516" bktrans="false" >
+	<Include source="x_common_styles" />
+	<TMAbsLayout bkcolor="#FFFFFFFF" darkbkcolor="#FF262937">
+		<TMLabel text="editSound" resourcetext="true" font="22" darktextcolor="#FFFFFFFF" textcolor="#FF3D3F52"
+				 xy="52,52" width="496" height="60" valign="top"/>
+		<TMLabel text="soundName" resourcetext="true" showhtml="true" xy="58,114" width="300" height="20" font="14" textcolor="texttip"/>
+		<TMControl xy="52,144" width="636" height="54" rarc="16" rbrcolor="brinput" rarcwidth="1"/>
+		<TMEdit name="etTagName" xy="52,144" width="636" height="54" font="18" textpadding="16,0,16,0"
+						   bkcolor="#00000000" nativebkcolor="#00000000" textcolor="textmain"/>
+
+		<TMLabel text="soundImg" resourcetext="true" xy="58,228" width="300" height="20" font="14" textcolor="texttip"/>
+		<TMRoundImg name="ivAvatar" richevent="true" xy="52,258" width="128" height="128" cursor="hand" iscircle="false"
+			bkimage="drawable/icon_sound_board_default.png"/>
+		<TMButton name="ivAvatarAdd"  xy="158,364" width="44" height="44" cursor="hand"
+				  normalimage="drawable/icon_clone_profile_add.png"
+				  hotimage="drawable/icon_clone_profile_add_hover.png"/>
+
+		<HorizontalLayout xy="0,414" height="52" width="740" >
+			<Control/>
+			<Button cursor="hand" autocalcwidth="true" textpadding="10,0,10,0" name="btnCancel" width="100" height="52" text="cancelText" style="btn_border_style"/>
+			<Button cursor="hand" autocalcwidth="true" textpadding="10,0,10,0" padding="20,0,50,0" name="btnOK" width="100" height="52" text="saveText" resourcetext="true"
+					darkdisabledimage="file='drawable/bg_BFBDC5_r10_a30.png' corner='12,12,12,12'"
+					normalimage="file='drawable/icon_4d58fe_r10.png' corner='12,12,12,12'"
+					disabledimage="file='drawable/icon_bfbec6_r10.png' corner='12,12,12,12'"
+					enabled="false" font="20" textcolor="#FFFFFFFF" disabledtextcolor="#FFFFFFFF"
+					hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'"/>
+		</HorizontalLayout>
+		<BkImgAnimUI name="animLoading" width="78" height="78" xy="331,219" visible="false"
+			totalFrame="34" realFrame="24" duration="1100" imgPrefix="drawable/loading/icon_loading"/>
+	</TMAbsLayout>
+</Window>

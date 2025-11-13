@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<MenuItemView width="160" height="42" cursor="hand" resourcetext="true" font="18" showhtml="true"
+		darkhotimage="file='drawable/bg_F2F4F7_r10_a6.png' corner='11,11,11,11'"
+		hottextcolor="#FF4D58FE" textcolor="#FF94919E"
+		disabledtextcolor="#FFDEDEE1" darkdisabledtextcolor="#FF494B58"
+		hotimage="file='drawable/bg_F0F1FB_10.png' corner='11,11,11,11'"/>
+</Window>

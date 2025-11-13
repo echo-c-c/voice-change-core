@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="148, 214" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout bkimage="drawable/icon_qq_pop.png" darkbkimage="drawable/icon_qq_pop_dark.png">
+		<VerticalLayout padding="0,26,0,0" height="32">
+			<Control />
+			<Label name="titleLabel" height="16" text="joinCommunityText" resourcetext="true" align="center" font="14" textcolor="#FF4D58FE" />
+			<Label name="activityLabel" visible="false" height="16" text="pullActivitieText" resourcetext="true" align="center" font="14" textcolor="#FF4D58FE" />
+			<Control />
+		</VerticalLayout>
+		<UrlImage name="qrcodeControl" padding="10,0,10,0" width="128" height="128"  foreimage="file='drawable/icon_logo_24.png' dest='52,52,76,76'" />
+		<Label height="16" text="weChatScanningText" padding="0,5,0,0" resourcetext="true" align="center" font="14" textcolor="#FF94919E" />
+	</TVerticalLayout>
+</Window>

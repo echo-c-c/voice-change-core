@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+
+	<Style name="menu_style" value="width=&quot;188&quot; height=&quot;52&quot; font=&quot;20&quot; selectedfont=&quot;2002&quot; borderround=&quot;20,20&quot; cursor=&quot;hand&quot; align=&quot;left&quot; valign=&quot;vcenter&quot; textcolor=&quot;#FF94919E&quot; selectedtextcolor=&quot;#FF4D58FE&quot; selectedbkcolor=&quot;#004D58FE&quot; hotbkcolor=&quot;#FFF2F4F7&quot; padding=&quot;16,3,3,0&quot; textpadding=&quot;47,0,0,0&quot; resourcetext=&quot;true&quot;"/>
+	
+	<VerticalLayout childalign="center">
+		<TOption group="leftMenu" name="menuVoice" richevent="true" text="menuVoiceText" userdata="menuVoiceText" normalimage="res='drawable/voice_lib.png' dest='7,11,37,41'" selectedimage="res='drawable/voice_lib_on.png' dest='7,11,37,41'" style="menu_style" darkhotbkcolor="#144D58FE">
+		</TOption>
+
+		<TOption group="leftMenu" name="menuCarnival" richevent="true" text="menuCarnivalText" userdata="menuCarnivalText" normalimage="res='drawable/icon_voice_carnival_unselect.png' dest='7,11,37,41'" selectedimage="res='drawable/icon_voice_carnival.png' dest='7,11,37,41'" visible="false" style="menu_style" darkhotbkcolor="#144D58FE">
+		</TOption>
+
+		<TOption group="leftMenu" name="menuMall" richevent="true" text="menuMallText" userdata="menuMallText" normalimage="res='drawable/icon_voice_square_unselect.png' dest='7,11,37,41'" selectedimage="res='drawable/icon_voice_square.png' dest='7,11,37,41'" style="menu_style" darkhotbkcolor="#144D58FE">
+		</TOption>
+
+		<TOption group="leftMenu" name="menuSoundBoard" richevent="true" text="menuMySoundBoardText" userdata="menuMySoundBoardText" normalimage="res='drawable/sound_board_unselect.png' dest='7,11,37,41'" selectedimage="res='drawable/sound_board.png' dest='7,11,37,41'" style="menu_style" darkhotbkcolor="#144D58FE">
+		</TOption>
+
+		<TOption group="leftMenu" name="menuBackpack" richevent="true" text="menuBackpackText" userdata="menuBackpackText" normalimage="res='drawable/backpack_unselect.png' dest='7,11,37,41'" selectedimage="res='drawable/backpack.png' dest='7,11,37,41'" style="menu_style" darkhotbkcolor="#144D58FE">
+		</TOption>
+
+		<TOption group="leftMenu" name="menuFavorites" richevent="true" text="menuFavoritesText" userdata="menuFavoritesText" normalimage="res='drawable/icon_favorites_unselect.png' dest='7,11,37,41'" selectedimage="res='drawable/icon_favorites.png' dest='7,11,37,41'" style="menu_style" darkhotbkcolor="#144D58FE">
+		</TOption>
+
+		<TControl height="1" padding="20,7,20,7" bkcolor="#FFE9E9EB" darkbkcolor="#ff393c49"/>
+		
+		<TOption group="leftMenu" name="menuGuide" richevent="true" text="menuGuideText" userdata="menuGuideText" normalimage="res='drawable/icon_menu_guide_unselect.png' dest='7,11,37,41'" selectedimage="res='drawable/icon_menu_guide.png' dest='7,11,37,41'" style="menu_style" darkhotbkcolor="#144D58FE">
+		</TOption>
+		
+		<TOption group="leftMenu" name="menuSetting" richevent="true" text="menuSettingText" userdata="menuSettingText" normalimage="res='drawable/icon_audio_setting_unselect.png' dest='7,11,37,41'" selectedimage="res='drawable/icon_audio_setting.png' dest='7,11,37,41'" style="menu_style" darkhotbkcolor="#144D58FE">
+		</TOption>
+		
+		<TOption group="leftMenu" name="menuDubbingBox" richevent="true" text="dubbingBoxText" userdata="dubbingBoxText" normalimage="res='drawable/icon_box_unselect.png' dest='7,11,37,41'" selectedimage="res='drawable/icon_box_unselect.png' dest='7,11,37,41'" style="menu_style" darkhotbkcolor="#144D58FE">
+		</TOption>
+
+		<Control/>
+		<Button name="naviBtn" width="30" height="30" cursor="hand" normalimage="res='drawable/icon_close_navi.png'" hotforeimage="res='drawable/icon_close_navi_light.png'" padding="0,20,0,82"/>
+	</VerticalLayout>
+</Window>

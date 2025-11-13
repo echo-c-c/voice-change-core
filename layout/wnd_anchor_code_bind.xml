@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="638, 360" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout themeroot="true" bkimage="file='drawable/image_message_bg.png' corner='100,100,100,100'" darkbkimage="file='drawable/image_message_bg_dark.png' corner='100,100,100,100'">
+		<VerticalLayout padding="71,36,51,30">
+			<HorizontalLayout height="53" >
+				<TLabel text="anchorCodeBind" resourcetext="true" font="221" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" padding="0,21,0,0" />
+				<Control width="12" />
+				<TButton cursor="hand" name="closebtn" tooltip="closeText" resourcetext="true" width="45" height="45" bkimage="file='drawable/icon_close.png'" darkbkimage="file='drawable/icon_close_white.png'" />
+			</HorizontalLayout>
+
+			<VerticalLayout height="92" padding="0,30,20,0">
+				<TEdit name="editAnchorCode" tipvalue="输入主播码" resourcetext="true" tipvaluecolor="#FF94919E" textpadding="18,0,18,0" bkcolor="#00000000" nativebkcolor="#00000000" height="54" font="18" textcolor="#000000" darktextcolor="#ffffff" bkimage="res='i_b_4d58fe_r10' corner='10,10,10,10'" />
+				<TLabel name="tvErrorInfo" height="24" textcolor="#E94F4F" font="18" text="无效主播码，请重新输入" visible="false" padding="3,6,10,0" textpadding="20,0,0,0" foreimage="file='drawable/info_red.png' dest='0,4,16,20'"/>
+			</VerticalLayout>
+			
+			<HorizontalLayout height="52" padding="0,30,0,0" >
+				<Control />
+				<Button cursor="hand" name="saveBtn" width="100" height="52" text="saveText" resourcetext="true" bkimage="res='i_4d58fe_r10' corner='10,10,10,10'" font="20" textcolor="#FFFFFFFF" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+	</TVerticalLayout>
+</Window>

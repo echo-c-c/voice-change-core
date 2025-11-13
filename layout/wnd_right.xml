@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<VerticalLayout childalign="center" padding="18,0,18,0">
+		<!--声音滤镜-->
+		<THorizontalLayout width="218" height="50" inset="16,0,16,0" childvalign="vcenter">
+			<TButton name="proVoiceFilterBtn" width="218" height="50" cursor="hand" float="true" floatalign="center,vcenter" bkimage="drawable/filter_right_bg.png" hotimage="drawable/filter_right_bg_hot.png" darkbkimage="drawable/filter_right_bg_dark.png" darkhotimage="drawable/filter_right_bg_dark_hot.png"/>
+			<TLabel text="voiceFilter" height="24" autocalcwidth="true" resourcetext="true" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" font="18" mouse="false"/>
+			<Control  mouse="false"/>
+			<RoundImage name="proFilterAvatar" padding="0,0,6,0"  width="30" height="30" bkimage="drawable/filter_empty_30.png" mouse="false"/>
+			<Label name="proFilterName" height="24" autocalcwidth="true" text="filterEmpty" resourcetext="true" textcolor="#4D58FE" font="18" mouse="false"/>
+		</THorizontalLayout>
+
+		<!--音色-->
+		<RoundImage name="rightVoiceAvatar" padding="0,20,0,10"  width="90" height="90" bkimage="drawable/icon_halo_jiangwan.png" />
+		<TLabel name="rightVoiceName" text="currentVoiceText" height="28" resourcetext="true" textcolor="#FF000000" darktextcolor="#FFFFFFFF" font="2002" align="center"/>
+
+		<!--Pro自动校准中-->
+		<VerticalLayout name="adjustingLayout" childalign="center" childvalign="vcenter" visible="false">
+			<Control bkimage="drawable/pro_adjusting.png" width="80" height="72" padding="0,0,0,15"/>
+			<TLabel text="proAdjustingText" height="30" autocalcwidth="true" resourcetext="true" textcolor="#FF000000" darktextcolor="#FFFFFFFF" font="16"/>
+		</VerticalLayout>
+
+		<VerticalLayout name="adjustNormalLayout" childalign="center">
+			<!--自动校准-->
+			<Button name="proAutoAdjustBtn" padding="0,20,0,0" width="194" height="40" bkimage="drawable/icon_auto_adjust.png" cursor="hand"/>
+
+			<!--情感起伏-->
+			<HorizontalLayout childvalign="vcenter" height="50" padding="0,30,0,0">
+				<TLabel text="emotionText" height="28" width="80" resourcetext="true" textcolor="#FF000000" darktextcolor="#FFFFFFFF" font="18"/>
+				<Control/>
+				<TEdit name="emotionVolumeEdit" text="50" width="52" height="26" font="16" align="center" numberonly="true" maxchar="3" textcolor="#FF3D3F52" bkcolor="#00000000"  nativebkcolor="#00000000" bkimage="res='i_b_e9e9eb_white_5' corner='5,5,5,5'" darkbkimage="file='drawable/border_dark_5.png' corner='5,5,5,5'" darktextcolor="#FFCCCCCC"/>
+			</HorizontalLayout>
+			<TSlider name="emotionVolumeSlider" width="220" sendmove="true" bkimage="file='drawable/slider_bg.png' mask='#ffff00ff'" foreimage="drawable/slider_progress.png"  value="50" min="-30" max="30" height="16" thumbimage="drawable/slider_thumb.png" thumbsize="16, 16" darkbkimage="file='drawable/slider_bg_dark.png' mask='#ffff00ff'"/>
+			<HorizontalLayout width="220" height="30">
+				<Label name="emotionRecommendLabel" text="proRecommendText" height="30" textcolor="#ff4d58fe" resourcetext="true" autocalcwidth="true" font="16"/>
+			</HorizontalLayout>
+
+			<!--高音起伏-->
+			<HorizontalLayout childvalign="vcenter" height="40" padding="0,16,0,0" >
+				<TLabel text="highPitchText" height="28" width="80" resourcetext="true" textcolor="#FF000000" darktextcolor="#FFFFFFFF" font="18"/>
+				<Control/>
+				<TEdit name="highPitchVolumeEdit" text="50" width="52" height="26" font="16" align="center" numberonly="true" maxchar="4" textcolor="#FF3D3F52" bkcolor="#00000000"  nativebkcolor="#00000000" bkimage="res='i_b_e9e9eb_white_5' corner='5,5,5,5'" darkbkimage="file='drawable/border_dark_5.png' corner='5,5,5,5'" darktextcolor="#FFCCCCCC"/>
+			</HorizontalLayout>
+			<TSlider name="highPitchVolumeSlider" width="220" sendmove="true" bkimage="file='drawable/slider_bg.png' mask='#ffff00ff'" foreimage="drawable/slider_progress.png" value="50" min="-200" max="200" height="16" thumbimage="drawable/slider_thumb.png" thumbsize="16, 16" darkbkimage="file='drawable/slider_bg_dark.png' mask='#ffff00ff'"/>
+			<HorizontalLayout width="220" height="30">
+				<Label name="highPitchRecommendLabel" text="proRecommendText" height="30" textcolor="#ff4d58fe" resourcetext="true" autocalcwidth="true" font="16"/>
+			</HorizontalLayout>
+
+			<!--混响-->
+			<HorizontalLayout childvalign="vcenter" height="40" padding="0,16,0,0" >
+				<TLabel text="reverbText" height="28" width="80" resourcetext="true" textcolor="#FF000000" darktextcolor="#FFFFFFFF" font="18"/>
+				<Control/>
+				<TEdit name="reverbVolumeEdit" text="0" width="52" height="26" font="16" align="center" numberonly="true" maxchar="4" textcolor="#FF3D3F52" bkcolor="#00000000"  nativebkcolor="#00000000" bkimage="res='i_b_e9e9eb_white_5' corner='5,5,5,5'" darkbkimage="file='drawable/border_dark_5.png' corner='5,5,5,5'" darktextcolor="#FFCCCCCC"/>
+			</HorizontalLayout>
+			<TSlider name="reverbVolumeSlider" width="220" sendmove="true" bkimage="file='drawable/slider_bg.png' mask='#ffff00ff'" foreimage="drawable/slider_progress.png" value="0" min="0" max="100" height="16" thumbimage="drawable/slider_thumb.png" thumbsize="16, 16" darkbkimage="file='drawable/slider_bg_dark.png' mask='#ffff00ff'"/>
+
+			<!--高频增益-->
+			<HorizontalLayout childvalign="vcenter" height="40" padding="0,16,0,0" >
+				<TLabel text="highGain" height="28" width="80" resourcetext="true" textcolor="#FF000000" darktextcolor="#FFFFFFFF" font="18"/>
+				<Control/>
+				<TEdit name="highGainVolumeEdit" text="0" width="52" height="26" font="16" align="center" numberonly="true" maxchar="4" textcolor="#FF3D3F52" bkcolor="#00000000"  nativebkcolor="#00000000" bkimage="res='i_b_e9e9eb_white_5' corner='5,5,5,5'" darkbkimage="file='drawable/border_dark_5.png' corner='5,5,5,5'" darktextcolor="#FFCCCCCC"/>
+			</HorizontalLayout>
+			<TSlider name="highGainVolumeSlider" width="220" sendmove="true" bkimage="file='drawable/slider_bg.png' mask='#ffff00ff'" foreimage="drawable/slider_progress.png" value="0" min="-12" max="12" height="16" thumbimage="drawable/slider_thumb.png" thumbsize="16, 16" darkbkimage="file='drawable/slider_bg_dark.png' mask='#ffff00ff'"/>
+
+			<!--低频增益-->
+			<HorizontalLayout childvalign="vcenter" height="40" padding="0,16,0,0" >
+				<TLabel text="lowGain" height="28" width="80" resourcetext="true" textcolor="#FF000000" darktextcolor="#FFFFFFFF" font="18"/>
+				<Control/>
+				<TEdit name="lowGainVolumeEdit" text="0" width="52" height="26" font="16" align="center" numberonly="true" maxchar="4" textcolor="#FF3D3F52" bkcolor="#00000000"  nativebkcolor="#00000000" bkimage="res='i_b_e9e9eb_white_5' corner='5,5,5,5'" darkbkimage="file='drawable/border_dark_5.png' corner='5,5,5,5'" darktextcolor="#FFCCCCCC"/>
+			</HorizontalLayout>
+			<TSlider name="lowGainVolumeSlider" width="220" sendmove="true" bkimage="file='drawable/slider_bg.png' mask='#ffff00ff'" foreimage="drawable/slider_progress.png" value="0" min="-12" max="12" height="16" thumbimage="drawable/slider_thumb.png" thumbsize="16, 16" darkbkimage="file='drawable/slider_bg_dark.png' mask='#ffff00ff'"/>
+
+
+			<!--对校准结果不满意?-->
+			<VerticalLayout childalign="center" childvalign="vcenter">
+				<Label text="unhappyText" height="20" resourcetext="true" textcolor="#FF777777" font="16" align="center" />
+				<Button name="clickRecordBtn" text="clickRecordText" height="28" resourcetext="true" textcolor="#FF4d58fe" font="16" cursor="hand"/>
+			</VerticalLayout>
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

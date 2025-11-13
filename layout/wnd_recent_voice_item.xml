@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<THorizontalLayout height="72" childvalign="vcenter" padding="0,4,0,4" inset="14,6,14,6">
+		<TButton name="btnRecentVoiceChange" float="0,0,1,1" borderround="20,20" cursor="hand" hotbkcolor="#FFF2F4F7" darkhotbkcolor="#144D58FE"/>
+		<RoundImage name="ivRecentVoiceCover" width="60" height="60" iscircle="false" radius="10" mouse="false" bkimage="drawable/icon_default_clone_voice.png"/>
+		<TLabel name="tvRecentVoiceName" height="26" autocalcwidth="false" padding="10,0,10,0" font="2002" text="秋天" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" mouse="false"/>
+		<TButton name="btnRecentVoiceLove" cursor="hand" width="28" height="28" richevent="true" normalimage="drawable/love_28_normal.png" hotimage="drawable/love_28_hot.png"/>
+
+	</THorizontalLayout>
+</Window>

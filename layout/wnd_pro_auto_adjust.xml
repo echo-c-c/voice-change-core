@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="820, 600" bktrans="true" textrenderinghint="4">
+	<Include source="x_common_styles" />
+	<TVerticalLayout themeroot="true" bkimage="file='drawable/bg_white_15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_r15.png' corner='15,15,15,15'">
+		<HorizontalLayout height="50" childvalign="vcenter" padding="0,30,0,0">
+			<TLabel name="titleLabel" text="proAutoText" resourcetext="true" padding="40,0,0,0" font="20" width="160" height="24" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+			<TipButton tip="proRecordTip"  resourcetext="true" padding="0,0,0,0"   height="22"  width="22"   bkimage="drawable/icon_pro_tip.png"  />
+			<Control/>
+			<TButton name="closebtn" cursor="hand" tooltip="closeText" resourcetext="true" padding="0,0,20,0" width="45" height="45" bkimage="file='drawable/icon_close.png'" darkbkimage="file='drawable/icon_close_white.png'"/>
+		</HorizontalLayout>
+
+		<TVerticalLayout height="360" padding="40,20,40,20" bkimage="file='drawable/bg_eeefff_r15.png' corner='15,15,15,15'" darkbkimage="file='drawable/icon_4d58fe_r15_a10.png' corner='15,15,15,15'">
+			<!--文本部分-->
+			<HorizontalLayout height="30" padding="0,40,0,0" childalign="center" childvalign="vcenter">
+				<Control width="32" height="16" bkimage="drawable/star_left.png"/>
+				<TLabel width="80" text="readTitleText" resourcetext="true" padding="10,0,10,0" font="20" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" align="center"/>
+				<Control width="32" height="16" bkimage="drawable/star_right.png"/>
+			</HorizontalLayout>
+			<Label text="readContentText" resourcetext="true" padding="120,10,120,0" font="18" textcolor="#4d58fe" align="center" wordbreak="true"/>
+
+			<!--动画和计时部分-->
+			<TVerticalLayout height="200" bkimage="file='drawable/bg_ffffff_r15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_181922_10.png' corner='10,10,10,10'" padding="1,10,1,1" childalign="center" childvalign="vcenter">
+				<HorizontalLayout height="108" childalign="center" childvalign="vcenter">
+					<AnimImageEx name="voiceAnim" bkimage="file='drawable/icon_pro_record.png'" width="252" height="108"/>
+					<Button name="playBtn" cursor="hand" resourcetext="true" font="18" width="54" height="64" bkimage="drawable/icon_play_pro_record.png" padding="10,0,00,0" visible="false"/>
+				</HorizontalLayout>
+				<Label name="recordLabel" width="60" height="16" text="00:00" resourcetext="true" font="20" textcolor="#4d58fe"/>
+			</TVerticalLayout>
+		</TVerticalLayout>
+
+		<HorizontalLayout>
+			<Control/>
+			<Button name="reRecordBtn" text="reRecordText" cursor="hand" resourcetext="true" font="18" width="100" height="52" textcolor="#4d58fe" bkimage="res='i_b_4d58fe_r10' corner='10,10,10,10'" hotimage="file='drawable/icon_fill_4d58fe_r10.png' corner='10,10,10,10'" padding="0,20,15,0" visible="false"/>
+			<Button name="startRecordBtn" text="startText" cursor="hand" resourcetext="true" font="18" width="100" height="52" textcolor="#ffffffff" bkimage="res='i_4d58fe_r10' corner='10,10,10,10'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'" padding="0,20,40,0" disabledtextcolor="#888888"/>
+		</HorizontalLayout>
+		<Control />
+	</TVerticalLayout>
+</Window>

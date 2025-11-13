@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="1000, 800" bktrans="true" textrenderinghint="4">
+	<CenterLayout name="clMaskBg" bkcolor="#4D01042c" >
+		<TMControl name="cBg" width="0" height="0" rarc="36" rbkcolor="bgmain" visible="false"/>
+	</CenterLayout>
+</Window>

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<AddSoundItemView width="178" height="246">
+		<TMButton name="btnUploadComm" richevent="true" width="120" height="120" xy="29,16" cursor="hand"
+				normalimage="drawable/icon_upload_comm.png"
+			    pushedimage="drawable/icon_upload_comm_hover.png"
+			    hotimage="drawable/icon_upload_comm_hover.png"/>
+		
+		<TMLabel name="tvAddTip" resourcetext="true" wordbreak="true" xy="0,170" width="178" height="60" font="20" textcolor="textmain" align="center"/>
+		
+	</AddSoundItemView>
+</Window>

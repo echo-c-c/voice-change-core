@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<Include source="x_common_styles" />
+	<VerticalLayout padding="32,28,392,10">
+		<!--头像-->
+		<TLabel text="personalInfoText" resourcetext="true" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" font="2002" height="20" />
+		<HorizontalLayout height="88" padding="0,48,0,0" >
+			<HorizontalLayout width="88" height="88">
+				<RoundImage name="userHeadBtn" richevent="true" float="true" pos="0,0,88,88" width="88" height="88" bkimage="drawable/avatar_default.png"/>
+				<Button name="uploadAvatarBtn" text="editText" richevent="true" float="true" pos="0,0,88,88" visible="false" width="88" height="88" cursor="hand" resourcetext="true" bkimage="drawable/avatar_mask.png" textcolor="#FFFFFFFF" font="22" />
+			</HorizontalLayout>
+			<Control />
+		</HorizontalLayout>
+		<!--用户名/ID-->
+		<HorizontalLayout height="50" padding="0,32,0,0">
+			<VerticalLayout>
+				<TLabel name="userNameLabel" text="用户" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" font="20" height="20" />
+				<HorizontalLayout padding="2,8,0,0">
+					<Label text="ID:" textcolor="#94919E" font="16" height="16" width="20"/>
+					<Button name="userIdLabel" cursor="hand" text="0000000000000" textcolor="#4D58FE" padding="3,0,0,0" font="16" height="16" autocalcwidth="true"/>
+					<Button name="uidCopyBtn" cursor="hand" resourcetext="true" width="16" height="16" bkimage="drawable/icon_copy.png" padding="4,0,0,0"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+			<Control />
+			<Button name="editBtn" text="editText" width="82" height="40" style="btn_border_style"/>
+		</HorizontalLayout>
+		<Control padding="0,28,0,0" bkcolor="#337C7899" height="1" />
+		<!--手机号-->
+		<HorizontalLayout height="50" padding="0,48,0,0">
+			<VerticalLayout>
+				<TLabel text="phoneNumText" resourcetext="true" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" font="20" height="20" />
+				<Label name="phoneNumLabel" text="132333333333" textcolor="#94919E" padding="0,3,0,0" font="16" height="16" />
+			</VerticalLayout>
+			<Control />
+			<Button name="changeBtn" text="changeText" width="82" height="40" style="btn_border_style"/>
+		</HorizontalLayout>
+		<!--邮箱-->
+		<HorizontalLayout height="50" padding="0,44,0,0">
+			<VerticalLayout>
+				<TLabel text="mailText" resourcetext="true" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" font="20" height="20" />
+				<Label name="emailLabel" text="findAccountText" resourcetext="true" padding="0,3,0,0" textcolor="#94919E" font="16" height="16" />
+			</VerticalLayout>
+			<Control />
+			<Button name="bindingBtn" text="bindingText" width="82" height="40" style="btn_border_style"/>
+		</HorizontalLayout>
+		<!--登录密码-->
+		<HorizontalLayout height="50" padding="0,44,0,0">
+			<VerticalLayout>
+				<TLabel text="loginPasswordText" resourcetext="true" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" font="20" height="20" />
+				<Label text="setPasswordText" resourcetext="true" padding="0,3,0,0" textcolor="#94919E" font="16" height="16" />
+			</VerticalLayout>
+			<Control />
+			<Button name="setBtn" text="setText" width="82" height="40" style="btn_border_style"/>
+		</HorizontalLayout>
+		<!--主播码-->
+		<HorizontalLayout height="50" padding="0,44,0,0">
+			<HorizontalLayout height="40">
+				<TLabel text="anchorCode" padding="0,0,6,0" autocalcwidth="true" resourcetext="true" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" font="20" height="20" />
+				<TipButton name="btnAnchorCodeTip" tip="anchorTip" resourcetext="true" height="18" width="18" remove="true" normalimage="drawable/ok_circle_gray.png"  hotimage="drawable/ok_circle_gray.png" pushedimage="drawable/ok_circle_gray.png" />
+			</HorizontalLayout>
+			<Label name="tvAnchorCodeValue" width="300" height="30" float="true" floatalign="bottom" text="findAccountText" resourcetext="true" padding="0,3,0,0" textcolor="#94919E" font="16"/>
+			<Control />
+			<Button name="btnBindAnchorCode" text="bindingText"  width="82" height="40" style="btn_border_style"/>
+		</HorizontalLayout>
+		<!--退出登录-->
+		<HorizontalLayout height="52" padding="0,60,0,0">
+			<Control />
+			<Button name="logoutBtn" text="logoutText" width="188" height="52" style="btn_fill_style"/>
+		</HorizontalLayout>
+	</VerticalLayout>
+</Window>

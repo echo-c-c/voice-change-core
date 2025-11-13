@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<KeyBindSoundView width="526" height="40" childvalign="vcenter">
+		<RoundImage radius="5" iscircle="false" padding="24,0,0,0" name="ivAvatar" richevent="true" width="40" height="40" bkimage="drawable/icon_sound_board_default.png"/>
+		<TMLabel name="tvName" endellipsis="true" padding="12,0,12,0" width="234" height="24" font="16" textcolor="textmain"/>
+		<THorizontalLayout height="34" width="180" childvalign="vcenter" bkimage="res='i_b_e9e9eb_white_8' corner='8,8,8,8'" darkbkimage="file='drawable/border_dark_10.png' corner='10,10,10,10'">
+			<SoundKeyEdit name="skKey" font="16" width="152" height="30" textcolor="textmain" bkcolor="#00FFFFFF" darkbkcolor="#00FFFFFF" nativebkcolor="#FFFFFFFF" darknativebkcolor="#FF262937" align="center" />
+			<TButton cursor="hand" name="btnKBSClear" width="24" height="24" bkimage="drawable/icon_close.png" darkbkimage="drawable/icon_close_white.png" />
+		</THorizontalLayout>
+	</KeyBindSoundView>
+</Window>

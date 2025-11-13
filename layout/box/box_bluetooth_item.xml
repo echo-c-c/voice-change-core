@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<Include source="x_common_styles" />
+	<BluetoothRoot childvalign="vcenter" inset="44,0,44,0">
+		<Button name="btnBluetoothHeadset" float="0,0,1,1" cursor="hand"/>
+		<THorizontalLayout height="40" childvalign="vcenter" mouse="false">
+			<Switch name="switchBluetoothHeadset" group="myBluetoothGroup" width="20" height="20" cursor="hand" offimage="drawable/box/bluetooth_normal.png" hotimage="drawable/box/bluetooth_hot.png" onimage="drawable/box/bluetooth_select.png"/>
+			<Control width="32" height="32" mouse="false" padding="20,0,12,0" bkimage="drawable/box/bluetooth_headset.png"/>
+			<TLabel name="tvBluetoothHeadsetName" mouse="false" text="Bose Open Earbuds Ultra" style="tv_main_20"/>
+			<Control mouse="false"/>
+			<TLabel name="tvBluetoothStatus" visible="false" mouse="false" text="正在连接" style="tv_gray_20" padding="0,0,30,0"/>
+			<TControl name="ivArrow" width="24" height="24" cursor="hand" mouse="false" bkimage="drawable/box/arrow_right.png" darkbkimage="drawable/box/arrow_right_94919e.png"/>
+		</THorizontalLayout>
+		<THorizontalLayout height="30" childvalign="vcenter" inset="84,0,0,0" childpadding="22" mouse="false" mousechild="false">
+			<TLabel name="tvBluetoothConnectStatus" text="已连接" darktextcolor="#FFD9DBFF" style="tv_theme_18"/>
+			<Control name="vBluetoothConnectDivide" height="19" width="2" bkcolor="#FFD8D8D8"/>
+			<TLabel name="tvBluetoothUseStatus" text="使用中" darktextcolor="#FFD9DBFF" style="tv_theme_18"/>
+		</THorizontalLayout>
+	</BluetoothRoot>
+</Window>

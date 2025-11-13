@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<THorizontalLayout name="taskItemLayout" childvalign="vcenter">
+		<UrlImage name="taskIconImage" width="66" height="66"/>
+		
+		<VerticalLayout height="66" padding="10,0,0,0">
+			<TLabel name="taskNameLabel" height="30" font="18" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+			<Control/>
+			<Label name="taskCoinLabel" height="30" font="18" textpadding="30,0,0,0" textcolor="#FFE28113" foreimage="file='drawable/task/icon_d_coin_24.png' dest='0,3,24,27'"/>
+		</VerticalLayout>
+
+		<VerticalLayout width="120" padding="10,0,0,0" childvalign="vcenter">
+			<Button name="taskStatusBtn" width="119" height="44" font="18" cursor="hand" textcolor="#FFFFFFFF" disabledtextcolor="#FFFFFFFF" bkimage="file='drawable/icon_4d58fe_r10.png' corner='10,10,10,10'" disabledimage="file='drawable/bg_disable_r10.png' corner='10,10,10,10'"/>
+			<TLabel name="taskProgressLabel" width="119" height="30" font="18" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" padding="0,3,0,0" align="center" showhtml="true"/>
+		</VerticalLayout>
+	</THorizontalLayout>
+</Window>

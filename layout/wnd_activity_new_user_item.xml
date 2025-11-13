@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<ActivityNUserRoot width="186" height="220" childalign="center" childvalign="vcenter">
+		<!--Shadow-->
+		<Control name="voiceShadowImage" cursor="hand" visible="false" width="186" height="220" bkimage="file='drawable/shadow_yellow.png' corner='10,10,10,10'"/>
+		
+		<!--音色图-->
+		<UrlImage name="voiceCoverImage" width="166" height="200" float="true" pos="10,10,176,210" bordersize="10,10" cursor="hand"/>
+
+		<!--边框-->
+		<Control name="voiceBorderImage" cursor="hand" visible="false" width="175" height="208" float="true" pos="5,6,180,214" bkimage="file='drawable/border_blue.png' corner='10,10,10,10'" mouse="false"/>
+		
+		<!--已拥有-->
+		<Control name="voiceOwnerControl" cursor="hand" width="34" height="34" float="true" pos="15,17,95,49" bkimage="file='drawable/icon_own.png' corner='17,17,17,17'" mouse="false"/>
+		
+		<!--播放-->
+		<PlayButton name="voicePlayBtn" cursor="hand" width="34" height="34" float="true" pos="136,16,170,50"/>
+	</ActivityNUserRoot>
+</Window>

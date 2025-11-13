@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="364, 259" bktrans="true" textrenderinghint="4">
+	<Include source="x_common_styles" />
+	<TTabLayout themeroot="true" name="mainTabLayout" selectedid="0" bkcolor="#01ffffff" bkimage="file='drawable/bg_floating.png' corner='15,35,35,15'" darkbkimage="file='drawable/bg_floating_dark.png' corner='15,35,35,15'">
+		<VerticalLayoutEx name="main1Layout">
+			<HorizontalLayout height="81">
+				<TButton cursor="hand" name="goMainWndBtn" padding="20,25,0,0" width="214" height="52" bkimage="drawable/logo.png" darkbkimage="drawable/logo_dark.png"/>
+				<Control width="37" height="16" padding="0,25,0,0" bkimage="file='drawable/icon_floating_beta.png'" />
+				<Control />
+				<HorizontalLayout width="65" height="32" padding="0,35,40,0" childalign="right" >
+					<Label name="useIconMore" visible="false" float="true" pos="0,0,65,32" width="65" height="32"  textpadding="5,0,10,0" align="right" font="18" textcolor="#FF4D58FE" bkimage="file='drawable/bg_4D58FE_a10_12.png' corner='12,12,12,12'" />
+					<Control name="useIcon0" width="30" height="30" padding="0,1,0,0" />
+					<Control name="useIcon1" width="30" height="30" padding="5,1,0,0" />
+				</HorizontalLayout>
+				<Button cursor="hand"  name="closebtn" visible="false" float="true" floatalign="right,top" width="39" height="39" bkimage="drawable/icon_close_floating.png" />
+			</HorizontalLayout>
+			<VerticalLayout padding="18,0,38,15">
+				<TControl height="1" bkcolor="#FFE9E9EB" darkbkcolor="#1AE9E9EB"/>
+				<HorizontalLayout padding="0,18,0,0" >
+					<RoundImage name="voiceHeadImage" width="82" height="82"/>
+					<VerticalLayout padding="10,8,0,0">
+						<HorizontalLayout height="28">
+							<TLabel name="nameLabel" text="小团团" font="18" autocalcwidth="true" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+							<Control />
+							<Switch cursor="hand" name="voiceChangeOpt" width="54" height="28" offimage="drawable/switch_off.png" onimage="drawable/switch_on.png" darkoffimage="drawable/switch_off_dark.png" darkonimage="drawable/switch_on.png"/>
+						</HorizontalLayout>
+						<TProgress name="volumeProgress" padding="0,26,0,8" width="212" height="14" isstretchfore="false" bkimage="drawable/float_volume_progress_bg.png" darkbkimage="drawable/float_volume_progress_bg_dark.png" foreimage="drawable/float_volume_progress_fg.png" min="0" max="100" value="0" hor="true" />
+					</VerticalLayout>
+				</HorizontalLayout>
+				<TControl height="1" padding="10,18,0,0" bkcolor="#FFE9E9EB" darkbkcolor="#1AE9E9EB"/>
+				<HorizontalLayout height="32" padding="0,13,0,0"  >
+					<Switch cursor="hand" name="openMicOpt" width="32" height="32" offimage="drawable/icon_mic_volume.png" onimage="drawable/icon_mic_open.png" />
+					<TSlider name="volumeSlider" sendmove="true" width="215" bkimage="file='drawable/slider_bg.png' mask='#ffff00ff'" darkbkimage="file='drawable/slider_bg_dark.png' mask='#ffff00ff'" foreimage="drawable/slider_progress.png"  value="50" min="0" max="100" padding="14,8,0,0"  height="16" thumbimage="drawable/slider_thumb.png" thumbsize="16, 16" />
+					<Control />
+					<Label name="volumeLabel" text="100" width="45" height="32" textcolor="#FF4D58FE" font="18" align="right" />
+				</HorizontalLayout>
+			</VerticalLayout>
+		</VerticalLayoutEx>
+		<VerticalLayoutEx name="main2Layout">
+			<Control padding="146,49,0,0" width="52" height="52" bkimage="drawable/icon_close_floating_logo.png" />
+			<TLabel padding="37,18,0,0" text="nextVoiceChangeText" resourcetext="true" height="26" font="18" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+			<HorizontalLayout padding="18,36,0,24">
+				<Button name="noNeedBtn" text="noNeedText" width="144" height="54" style="btn_border_style"/>
+				<Button name="okBtn" text="rightText" padding="20,0,0,0" width="144" height="54" style="btn_fill_style"/>
+			</HorizontalLayout>
+		</VerticalLayoutEx>
+	</TTabLayout>
+</Window>

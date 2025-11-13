@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window size="500, 300">
+	<HorizontalLayout height="60" childpadding="5" childvalign="vcenter">
+		<HorizontalLayout name="xx_tag_layout" height="60" padding="0,0,0,0" hscrollbar="true" childpadding="15" childvalign="vcenter" enabled="false"/>
+		<Control name="xx_mask_left" width="124" height="60" mouse="false" float="true" floatalign="left,vcenter" visible="false" bkimage="drawable/icon_tag_shadow_left.png" darkbkimage="drawable/icon_tag_shadow_left_dark.png"/>
+		<Control name="xx_mask_right" width="124" height="60" mouse="false" float="true" floatalign="right,vcenter" visible="false" bkimage="drawable/icon_tag_shadow_right.png" darkbkimage="drawable/icon_tag_shadow_right_dark.png"/>
+		<Button name="xx_btn_tag_to_left" width="30" height="38" cursor="hand" float="true" floatalign="left,vcenter" normalimage="drawable/icon_pre.png" hotimage="drawable/icon_pre_hover.png" visible="false" padding="0,1,0,0"/>
+		<Button name="xx_btn_tag_to_right" width="30" height="38" cursor="hand" float="true" floatalign="right,vcenter" normalimage="drawable/icon_next.png" hotimage="drawable/icon_next_hover.png" visible="false" padding="0,1,0,0"/>
+	</HorizontalLayout>
+</Window>

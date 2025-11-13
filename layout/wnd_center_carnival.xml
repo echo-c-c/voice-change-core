@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<VerticalLayout name="carnivalRootLayout" bkimage="drawable/icon_carnival_bg_center.png">
+		<HorizontalLayout height="516">
+			<Control name="carnivalLeftImage" bkimage="drawable/icon_carnival_bg_top_left.png" width="334" height="516"/>
+			<Control/>
+			<Control name="carnivalRightImage" bkimage="drawable/icon_carnival_bg_top_right.png" width="334" height="516"/>
+		</HorizontalLayout>
+
+		<VerticalLayout padding="20,20,20,20" childalign="center" childvalign="vcenter" bkcolor="#22ffcc00" float="0,0,1,1">
+			<UrlImage name="carnivalBannerView" width="742" height="234"/>
+			<!--tabs-->
+			<HorizontalLayout name="carnivalTagLayout" childalign="center" height="74" childpadding="30" padding="0,40,0,10">
+				<Option group="carnivalTabs" name="carnivalTab1" height="74" cursor="hand" width="226" normalimage="drawable/icon_carnival_tag1.png" hotimage="drawable/icon_carnival_tag1_hover.png" selectedimage="drawable/icon_carnival_tag1_select.png"/>
+			</HorizontalLayout>
+
+			<HorizontalLayout childpadding="30" childalign="center" childvalign="vcenter" padding="60,0,60,0" width="1000" height="460">
+				<Button name="carnivalPreBtn" height="62" cursor="hand" width="62" normalimage="drawable/icon_carnival_pre.png" hotimage="drawable/icon_carnival_pre_hover.png"/>
+				<AnimationTabLayout name="carnivalTabSwitch">
+					<TileLayoutEx name="carnivalVoiceList1" vscrollbar="false" columns="4" childpadding="10" padding="20,0,20,10"/>
+					<TileLayoutEx name="carnivalVoiceList2" vscrollbar="false" columns="4" childpadding="10" padding="20,0,20,10"/>
+					<TileLayoutEx name="carnivalVoiceList3" vscrollbar="false" columns="4" childpadding="10" padding="20,0,20,10"/>
+				</AnimationTabLayout>
+				<Button name="carnivalNextBtn" height="62" cursor="hand" width="62" normalimage="drawable/icon_carnival_next.png" hotimage="drawable/icon_carnival_next_hover.png"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

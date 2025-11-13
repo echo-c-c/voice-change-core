@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window size="600,300" bktrans="false" >
+	<Include source="x_common_styles" />
+	
+	<TMAbsLayout bkcolor="#FFFFFFFF" darkbkcolor="#FF262937">
+		<TMLabel text="giveSoundTagName" resourcetext="true" font="20" darktextcolor="#FFFFFFFF" textcolor="#FF3D3F52"
+				 xy="52,52" width="548" height="60" valign="top"/>
+		<TMControl xy="52,113" width="496" height="54" rarc="16" rbrcolor="brinput" rarcwidth="1"/>
+		<TMEdit name="etTagName" xy="52,113" width="496" height="54" font="18" textpadding="16,0,16,0"
+						   bkcolor="#00000000" nativebkcolor="#00000000" textcolor="textmain"/>
+		<Button cursor="hand" xy="350,197" name="btnCancel" width="100" height="52" text="cancelText" style="btn_border_style"/>
+		<Button cursor="hand" xy="468,197" name="btnOK" width="100" height="52" text="saveText" resourcetext="true"
+				darkdisabledimage="file='drawable/bg_BFBDC5_r10_a30.png' corner='12,12,12,12'"
+				normalimage="file='drawable/icon_4d58fe_r10.png' corner='12,12,12,12'"
+				disabledimage="file='drawable/icon_bfbec6_r10.png' corner='12,12,12,12'"
+				enabled="false" textcolor="#FFFFFFFF" disabledtextcolor="#FFFFFFFF" style="btn_fill_style"/>
+	</TMAbsLayout>
+</Window>

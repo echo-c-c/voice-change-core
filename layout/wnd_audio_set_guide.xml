@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window caption="0,0,0,40" showshadow="true" shadowsize="20" shadowdarkness="20" shadowsharpness="30" shadowposition="0,6" sizebox="4,4,6,6" textrenderinghint="4">
+	<Include source="x_default_res" />
+	<TVerticalLayout themeroot="true">
+		<HorizontalLayout height="30" bkcolor="#FFF1F1F1">
+			<Include source="x_top_bar"/>
+		</HorizontalLayout>
+		<HorizontalLayout>
+			<!--左侧界面-->
+			<TVerticalLayout bkcolor="#FFF4F5FF" darkbkcolor="#ff181922" minwidth="660">
+				<HorizontalLayout height="60" padding="36,40,0,0" >
+				<CircleProgress name="curProgressLabel" height="60" width="60" circlewidth="2" min="1" max="100" value="33" bgcolor="#224d58fe" fgcolor="#ff4d58fe" fillcolor="#224d58fe" valign="vcenter" textcolor="#ff4d58fe" darktextcolor="#ffffffff" font="18" text="1/3"/>
+					<HorizontalLayout visible="false" name="hlThirdGuide" childvalign="vcenter" height="60" padding="38,0,0,0" childpadding="10">
+						<Option name="btnYY" cursor="hand" width="122" height="60"
+								normalimage="drawable/guide_yy.png"
+								hotimage="drawable/guide_yy_hover.png"
+								selectedimage="drawable/guide_yy_select.png"/>
+						<Option name="btnOBS" cursor="hand" width="122" height="60"
+								normalimage="drawable/guide_obs.png"
+								hotimage="drawable/guide_obs_hover.png"
+							    selectedimage="drawable/guide_obs_select.png"/>
+						<Option name="btnValorant" cursor="hand" height="60" width="122"
+								normalimage="drawable/guide_valorant.png"
+								hotimage="drawable/guide_valorant_hover.png"
+							    selectedimage="drawable/guide_valorant_select.png"/>
+						<Option name="btnGeneral" cursor="hand" width="122" height="60"
+								normalimage="drawable/guide_general.png"
+								hotimage="drawable/guide_general_hover.png"
+							    selectedimage="drawable/guide_general_select.png"/>
+					</HorizontalLayout>
+				</HorizontalLayout>
+
+				<Label name="curProgressLabel_delete" visible="false" text="1/3" padding="76,50,0,0" width="56" height="56" font="24" align="center" valign="center" textcolor="#4D58FE" bkimage="res='i_1a4d58fe_r10' corner='10,10,10,10'" />
+
+				<TabLayout name="leftTabLayout" selectedid="0">
+					<!--左侧第一步:欢迎-->
+					<HorizontalLayout>
+						<Control />
+						<VerticalLayout width="588" padding="96,0,0,0"  childvalign="vcenter">
+							<Label text="welcomeUseCakeText" resourcetext="true" height="24" font="24" textcolor="#4D58FE" />
+							<TLabel text="bestAudioExperienceText" resourcetext="true" wordbreak="true" padding="0,36,0,0" width="432" height="104" font="36" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+							<Button name="continue0Btn" cursor="hand" text="continueText" resourcetext="true" padding="0,92,0,0" width="242" height="68" bkimage="res='i_4d58fe_r10' corner='10,10,10,10'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'" font="24" align="center" textcolor="#FFFFFF" />
+						</VerticalLayout>
+					</HorizontalLayout>
+
+					<!--左侧第二步:选择设备-->
+					<HorizontalLayout>
+						<Control />
+						<Include source="x_audio_setting_guide2" />
+						<Control />
+					</HorizontalLayout>
+
+					<!--左侧第二点五步:没有检测到设备-->
+					<HorizontalLayout>
+						<Control />
+						<VerticalLayout width="660" padding="96,0,0,0"  childvalign="vcenter">
+							<HorizontalLayout height="30">
+								<Control height="30" width="30" foreimage="file='drawable/icon_err_30.png'" />
+								<Label text="noDetectedText" resourcetext="true" padding="12,3,0,0" height="24" font="22" textcolor="#E94F4F" />
+								<Control />
+							</HorizontalLayout>
+							<TLabel text="supportsWinInstallationText" resourcetext="true" wordbreak="true" padding="0,43,0,0" width="404" height="104" font="36" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+							<TipButton name="tipBtn" width="30" height="30" hotforeimage="drawable/icon_guide_close_left_light.png" foreimage="drawable/icon_guide_close_left.png" padding="260,-44,0,0"/>
+							<RLabel text="differentApplicationsText" resourcetext="true" textcolor="#3D3F52" padding="0,32,0,0" width="660" height="22" font="22" darktextcolor="#FFFFFFFF" />
+							<HorizontalLayout width="660" height="22"  padding="0,12,0,0" >
+								<TLabel text="pleaseReferToText" resourcetext="true" autocalcwidth="true" height="22" font="22" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+								<Button name="usingTutorialsBtn" cursor="hand" text="usingTutorialsText" resourcetext="true" autocalcwidth="true" height="22" font="2201" textcolor="#4D58FE" />
+								<TLabel text="thirdSoundCardsText" resourcetext="true" autocalcwidth="true" height="22" font="22" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+							</HorizontalLayout>
+							<HorizontalLayout width="660" height="22" padding="0,12,0,0">
+								<Button name="cableBtn" cursor="hand" text="cableOutputText" resourcetext="true" autocalcwidth="true" height="22" font="2201" textcolor="#4D58FE"/>
+								<TLabel text="inputDeviceText" resourcetext="true" autocalcwidth="true" height="22" font="22" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+							</HorizontalLayout>
+							<Button cursor="hand" name="noDeviceContinue" text="continueText" resourcetext="true" padding="0,138,0,0" width="242" height="68" bkimage="res='i_4d58fe_r10' corner='10,10,10,10'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'" font="24" align="center" textcolor="#FFFFFF" />
+						</VerticalLayout>
+						<Control />
+					</HorizontalLayout>
+
+					<!--左侧第三步-->
+					<VerticalScrollBar padding="96,0,0,0" vscrollbar="true" vbarstyle="halo">
+						<!--discord-->
+						<VerticalLayout name="vlDiscord" height="520">
+							<TMLabel height="160" text="guideSetDiscordTitle" resourcetext="true" wordbreak="true" showhtml="true" font="36" textcolor="textmain" padding="0,72,0,0"/>
+							<HorizontalLayout>
+								<VerticalLayout width="48" childalign="center">
+									<Control width="48" height="48" bkimage="drawable/guide_set_step1.png"/>
+									<Control width="2" height="74" bkimage="drawable/guide_set_step_line.png"/>
+									<Control width="48" height="48" bkimage="drawable/guide_set_step2.png"/>
+								</VerticalLayout>
+								<VerticalLayout>
+									<TMLabel height="122" valign="top" padding="12,9,0,0" text="guideSetDiscordStep1" resourcetext="true" wordbreak="true" showhtml="true" font="24" textcolor="#FF5A5666" darktextcolor="#FFFFFFFF"/>
+									<TMLabel height="122" valign="top" padding="12,0,0,0" text="guideSetStep2" resourcetext="true" wordbreak="true" showhtml="true" font="24" textcolor="#FF5A5666" darktextcolor="#FFFFFFFF"/>
+								</VerticalLayout>
+							</HorizontalLayout>
+						</VerticalLayout>
+						<!--obs-->
+						<VerticalLayout name="vlOBS" visible="false" height="520">
+							<TMLabel height="160" text="guideSetOBSTitle" resourcetext="true" wordbreak="true" showhtml="true" font="36" textcolor="textmain" padding="0,72,0,0"/>
+							<HorizontalLayout>
+								<VerticalLayout width="48" childalign="center">
+									<Control width="48" height="48" bkimage="drawable/guide_set_step1.png"/>
+									<Control width="2" height="74" bkimage="drawable/guide_set_step_line.png"/>
+									<Control width="48" height="48" bkimage="drawable/guide_set_step2.png"/>
+								</VerticalLayout>
+								<VerticalLayout>
+									<TMLabel height="122" valign="top" padding="12,9,0,0" text="guideSetOBSStep1" resourcetext="true" wordbreak="true" showhtml="true" font="24" textcolor="#FF5A5666" darktextcolor="#FFFFFFFF"/>
+									<TMLabel height="122" valign="top" padding="12,0,0,0" text="guideSetStep2" resourcetext="true" wordbreak="true" showhtml="true" font="24" textcolor="#FF5A5666" darktextcolor="#FFFFFFFF"/>
+								</VerticalLayout>
+							</HorizontalLayout>
+						</VerticalLayout>
+						<!--zoom-->
+						<VerticalLayout name="vlZoom" visible="false" height="520">
+							<TMLabel height="160" text="guideSetZoomTitle" resourcetext="true" wordbreak="true" showhtml="true" font="36" textcolor="textmain" padding="0,72,0,0"/>
+							<HorizontalLayout>
+								<VerticalLayout width="48" childalign="center">
+									<Control width="48" height="48" bkimage="drawable/guide_set_step1.png"/>
+									<Control width="2" height="74" bkimage="drawable/guide_set_step_line.png"/>
+									<Control width="48" height="48" bkimage="drawable/guide_set_step2.png"/>
+								</VerticalLayout>
+								<VerticalLayout>
+									<TMLabel height="122" valign="top" padding="12,9,0,0" text="guideSetZoomStep1" resourcetext="true" wordbreak="true" showhtml="true" font="24" textcolor="#FF5A5666" darktextcolor="#FFFFFFFF"/>
+									<TMLabel height="122" valign="top" padding="12,0,0,0" text="guideSetStep2" resourcetext="true" wordbreak="true" showhtml="true" font="24" textcolor="#FF5A5666" darktextcolor="#FFFFFFFF"/>
+								</VerticalLayout>
+							</HorizontalLayout>
+						</VerticalLayout>
+						<!--general-->
+						<VerticalLayout name="vlGeneral" visible="false" height="688">
+							<TMLabel valign="top" height="147" text="guideSetGeneralTitle" resourcetext="true" wordbreak="true" showhtml="true" font="36" textcolor="textmain" padding="0,167,0,0"/>
+							<HorizontalLayout padding="0,0,0,0">
+								<VerticalLayout width="48" childalign="center">
+									<Control width="48" height="48" bkimage="drawable/guide_set_step1.png"/>
+									<Control width="2" height="74" bkimage="drawable/guide_set_step_line.png"/>
+									<Control width="48" height="48" bkimage="drawable/guide_set_step2.png"/>
+								</VerticalLayout>
+
+								<VerticalLayout>
+									<TMLabel height="122" valign="top" padding="12,9,0,0" text="guideSetGeneralStep1" resourcetext="true" wordbreak="true" showhtml="true" font="24" textcolor="#FF5A5666" darktextcolor="#FFFFFFFF"/>
+									<TMLabel height="122" valign="top" padding="12,0,0,0" text="guideSetStep2" resourcetext="true" wordbreak="true" showhtml="true" font="24" textcolor="#FF5A5666" darktextcolor="#FFFFFFFF"/>
+								</VerticalLayout>
+							</HorizontalLayout>
+						</VerticalLayout>
+
+						<HorizontalLayout padding="0,0,0,100" name="hlThirdSelected" childvalign="vcenter" bkimage="drawable/guide_device_not_select.png" width="536" height="68">
+							<Control name="cThirdMic" width="48" height="48" bkimage="drawable/mic_red.png"/>
+							<Label name="tvThirdState" padding="12,0,0,0" text="dubbingNotSelected" resourcetext="true" showhtml="true" font="24" textcolor="#FFE94F4F"/>
+						</HorizontalLayout>
+						<Button padding="0,0,0,0" textpadding="10,0,10,0" minwidth="242" height="68" autocalcwidth="true"  cursor="hand" name="exploreMoreSoundsBtn" text="exploreMoreSoundsText" resourcetext="true" normalimage="res='i_4d58fe_r10' corner='10,10,10,10'" disabledimage="file='drawable/bg_BFBDC5_r10_a30.png' corner='12,12,12,12'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'" font="24" align="center" textcolor="#FFFFFF" />
+						<Button cursor="hand" name="btnSetUpLater" text="SetUpLater" resourcetext="true" font="2001" textcolor="#FF4D58FE" visible="false" align="left"/>
+					</VerticalScrollBar>
+				</TabLayout>
+				<Button cursor="hand" name="needHelpBtn" text="needHelpText" resourcetext="true" padding="96,0,0,72" width="116" height="28" foreimage="file='drawable/icon_question_mark.png' dest='1,1,27,27'" font="20" align="right" textcolor="#94919E" />
+			</TVerticalLayout>
+
+			<!--右侧界面-->
+			<TVerticalLayout bkcolor="#FFFFE700" darkbkcolor="#ff262937" minwidth="660" >
+				<TabLayout name="rightTabLayout" selectedid="0" >
+					<!--右侧第一步-->
+					<HorizontalLayout childalign="left" childvalign="vcenter">
+						<Control bkimage="drawable/icon_guide_step1.png" width="660" height="1024" padding="60,0,0,0" />
+					</HorizontalLayout>
+
+					<!--右侧第二步1-->
+					<HorizontalLayout childalign="center">
+						<VerticalLayout name="unmuteLayout" width="660" childalign="center" childvalign="vcenter">
+							<Control bkimage="drawable/icon_guide_step2_2.png" width="440" height="400" />
+							<TLabel text="chooseRecordPlaybackDeviceText" resourcetext="true" padding="0,36,0,0" font="36" height="40" align="center" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+							<TLabel text="hearYourselfVoiceText" resourcetext="true" padding="0,10,0,0" font="36" height="40" align="center" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+							<Button cursor="hand" name="continue1Btn" text="continueText" resourcetext="true" padding="209,66,0,0" width="242" height="68" bkimage="res='i_4d58fe_r10' corner='10,10,10,10'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'" font="24" align="center" textcolor="#FFFFFF" />
+						</VerticalLayout>
+
+						<VerticalLayout name="muteLayout" width="660" childalign="center" childvalign="vcenter" visible="false">
+							<TLabel text="guideMuteText1" showhtml="true" resourcetext="true" padding="0,0,0,10" font="36" align="center" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+							<TLabel text="guideMuteText2" resourcetext="true" font="36" align="center" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF"/>
+						</VerticalLayout>
+					</HorizontalLayout>
+
+					<!--右侧第二步2-->
+					<HorizontalLayout childalign="center">
+						<VerticalLayout width="660" childalign="center" childvalign="vcenter">
+							<VerticalLayout width="350" height="350">
+								<Wave name="guideWave" width="350" height="350" fill="true" color="#FFC47878" speed="20"/>
+								<Control name="speakerAvatar" width="256" height="256" float="true" floatalign="center,vcenter"/>
+							</VerticalLayout>
+							<TLabel text="hearTheEffectText" resourcetext="true" padding="0,60,0,60" font="36" height="40" align="center" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+							<Button cursor="hand" name="allCompletedBtn" text="allCompletedText" resourcetext="true" width="242" height="68" bkimage="res='i_4d58fe_r10' corner='10,10,10,10'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'" font="24" align="center" textcolor="#FFFFFF" />
+						</VerticalLayout>
+						<Control />
+					</HorizontalLayout>
+					<!--右侧第二点五步：正在检测-->
+					<HorizontalLayout childalign="center">
+						<VerticalLayout width="660">
+							<Control />
+							<Label text="checkingAudioDriverText" resourcetext="true" textcolor="#3D3F52" align="center" height="40" font="36" />
+							<Control />
+						</VerticalLayout>
+						<Control />
+					</HorizontalLayout>
+					
+					<!--右侧第二点五步：检测成功/失败-->
+					<VerticalLayout childalign="center" childvalign="vcenter">
+						<Control name="checkResultImage" bkimage="drawable/icon_guide_step3_1.png" width="494" height="378" />
+						<Button height="24" padding="0,-24,0,0"/>
+					</VerticalLayout>
+
+					<!--右侧第三步-->
+					<VerticalLayout childalign="center" childvalign="vcenter">
+						<Control bkimage="drawable/guide_right_logo.png" width="494" height="71" />
+						<Control bkimage="drawable/guide_yy_tip.png" width="584" height="466" padding="0,-27,0,0"/>
+					</VerticalLayout>
+					<VerticalLayout childalign="center" childvalign="vcenter">
+						<Control bkimage="drawable/guide_right_logo.png" width="494" height="71" />
+						<Control bkimage="drawable/guide_obs_tip.png" width="584" height="466" padding="0,-27,0,0"/>
+					</VerticalLayout>
+					<VerticalLayout childalign="center" childvalign="vcenter">
+						<Control bkimage="drawable/guide_right_logo.png" width="494" height="71" />
+						<Control bkimage="drawable/guide_valorant_tip.png" width="584" height="466" padding="0,-27,0,0"/>
+					</VerticalLayout>
+					<VerticalLayout childalign="center" childvalign="vcenter">
+						<Control bkimage="drawable/guide_right_logo.png" width="494" height="71" />
+						<Control bkimage="drawable/guide_general_tip.png" width="584" height="466" padding="0,-27,0,0"/>
+					</VerticalLayout>
+				</TabLayout>
+			</TVerticalLayout>
+		</HorizontalLayout>
+
+		<THorizontalLayout float="true" floatalign="right" pos="0,60,79,105" width="79" height="45">
+			<TButton cursor="hand" name="returnBtn" tooltip="closeText" resourcetext="true" width="45" height="45" bkimage="file='drawable/icon_close.png'" darkbkimage="file='drawable/icon_close_white.png'" />
+			<Control />
+		</THorizontalLayout>
+
+		<VerticalLayout float="0,0,1,1" mouse="false">
+			<TVerticalLayout name="tipLayout" width="600" height="144" inset="20,20,20,20" childvalign="vcenter" visible="false" bkimage="res='i_b_e9e9eb_f2f4f7_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'">
+				<TLabel text="guideTip1Text" resourcetext="true" textcolor="#ff000000" height="20" font="20" darktextcolor="#ffcccccc"/>
+				<TLabel text="guideTip2Text" resourcetext="true" textcolor="#ff000000" height="20" font="16" darktextcolor="#ffcccccc" padding="0,10,0,0" foreimage="file='drawable/dot_theme.png' dest='0,5,9,14'" textpadding="18,0,0,0"/>
+				<TLabel text="guideTip3Text" resourcetext="true" textcolor="#ff000000" height="20" font="16" darktextcolor="#ffcccccc" padding="0,6,0,6" foreimage="file='drawable/dot_theme.png' dest='0,5,9,14'" textpadding="18,0,0,0"/>
+				<TLabel text="guideTip4Text" resourcetext="true" textcolor="#ff000000" height="20" font="16" darktextcolor="#ffcccccc" foreimage="file='drawable/dot_theme.png' dest='0,5,9,14'" textpadding="18,0,0,0"/>
+			</TVerticalLayout>
+		</VerticalLayout>
+
+	</TVerticalLayout>
+</Window>

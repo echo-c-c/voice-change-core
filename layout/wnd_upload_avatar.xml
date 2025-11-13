@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="372, 466" bktrans="true" textrenderinghint="4">
+	<Include source="x_common_styles" />
+	<TVerticalLayout themeroot="true" bkimage="file='drawable/bg_ffffff_r15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_r15.png' corner='15,15,15,15'">
+		<HorizontalLayout padding="52,30,0,0" height="55" >
+			<TLabel text="uploadAvatarText" resourcetext="true" font="221" padding="0,25,0,0" height="30" textcolor="#3D3F52" darktextcolor="#FFFFFFFF"/>
+			<Control />
+			<TButton cursor="hand"  name="closebtn" padding="0,1,30,0" height="45" width="45" bkimage="drawable/icon_close.png" darkbkimage="drawable/icon_close_white.png"/>
+		</HorizontalLayout>
+		<HorizontalLayout padding="0,37,0,0" height="192">
+			<Control />
+			<TabLayout name="fileTabLayout" width="192" height="192" selectedid="0" >
+				<RoundImage name="headImage" bkimage="drawable/login_bg.png" width="192" height="192" />
+				<VerticalLayout bkimage="drawable/icon_free_activity_bg.png">
+					<Label padding="81,50,0,0" width="30" height="30" bkimage="drawable/icon_err_30.png" />
+					<Label text="uploadAvatarViolationText" resourcetext="true" padding="21,12,0,0" width="150" height="50" font="18" align="center" wordbreak="true" textcolor="#FFE94F4F" />
+				</VerticalLayout>
+				<VerticalLayout bkimage="drawable/icon_free_activity_bg.png">
+					<Label padding="81,37,0,0" width="30" height="30" bkimage="drawable/icon_err_30.png" />
+					<Label text="imageFormatSupportsText" resourcetext="true" padding="37,12,0,0" width="118" height="75" font="18" align="center" wordbreak="true" textcolor="#FFE94F4F" />
+				</VerticalLayout>
+			</TabLayout>
+			<Control />
+		</HorizontalLayout>
+		<HorizontalLayout padding="0,50,0,0" height="52">
+			<Control />
+			<Button name="reselectedBtn" text="reselectedText" width="120" height="52" style="btn_border_style" font="18" />
+			<Control width="28" />
+			<Button name="saveAndCloseBtn" text="saveAndCloseText" width="120" height="52" style="btn_fill_style" font="18" />
+			<Control />
+		</HorizontalLayout>
+	</TVerticalLayout>
+</Window>

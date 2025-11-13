@@ -1,0 +1,118 @@
+==========================================
+  前端文件快速定位
+==========================================
+
+位置：C:\Users\Ehco\Desktop\voice-changer-clean\client\demo\
+
+==========================================
+🎯 我想修改...
+==========================================
+
+【登录/注册界面】
+  → src\components\auth\ModernLoginPage.tsx
+  → src\components\auth\RegisterPage.tsx
+  → src\components\auth\ModernLoginPage.css
+
+【认证流程逻辑】
+  → src\components\auth\AuthFlow.tsx
+  → src\001_provider\002_AuthProvider.tsx
+
+【用户认证API】
+  → src\utils\userAuthClient.ts  ⭐ 已修复
+
+【授权码相关】
+  → src\utils\licenseClient.ts   ⭐ 已修复
+
+【主界面】
+  → src\components\demo\010_Demo.tsx
+
+【模型管理】
+  → src\components\demo\904_ModelSlotManagerDialog.tsx
+
+【参数调节界面】
+  → src\components\demo\components2\101_CharacterArea.tsx
+  → src\components\demo\components2\102_ConfigArea.tsx
+
+【系统配置】
+  → src\001_globalHooks\002_useSystemConfig.ts
+
+【样式主题】
+  → src\css\App.css
+  → src\styles\animeStyles.css
+
+==========================================
+🔧 构建配置
+==========================================
+
+【编译配置】
+  → webpack_web.dev.js       # 开发版
+  → webpack_web.prod.js      # 生产版
+
+【TypeScript配置】
+  → tsconfig.json
+
+【依赖管理】
+  → package.json
+
+==========================================
+📦 编译输出
+==========================================
+
+【编译后的文件】（服务器使用）
+  → dist\index.js (5.12 MB)  # 所有前端代码
+  → dist\index.html          # HTML页面
+  → dist\assets\             # 静态资源
+
+==========================================
+🚀 快速操作
+==========================================
+
+【开始开发】
+  cd client\demo
+  npm install              # 首次需要安装依赖
+  npm start                # 启动开发服务器
+
+【编译前端】
+  npm run build:web:dev    # 开发版（快速）
+  npm run build:web:prod   # 生产版（优化）
+
+【清理构建】
+  npm run clean:web        # 清除 dist_web/
+
+==========================================
+⚠️ 已修复的文件（重要）
+==========================================
+
+这些文件已经包含最新的修复：
+
+1. src\utils\licenseClient.ts
+   - 修复了 process is not defined 错误
+   - 使用 window.location.origin
+   - 默认端口改为 18888
+
+2. src\utils\userAuthClient.ts
+   - 使用核心服务器地址
+   - 通过代理访问授权服务器
+
+3. src\components\auth\AuthFlow.tsx
+   - 正确的API调用
+   - 错误处理优化
+
+如果重新编译，确保使用这些修复后的文件！
+
+==========================================
+📊 文件统计
+==========================================
+
+TypeScript源代码：74个文件
+React组件：42个
+工具模块：5个
+Hooks：8个
+样式文件：6个
+配置文件：9个
+编译输出：25个文件
+公共资源：44个文件
+
+总计：182个前端相关文件
+
+==========================================

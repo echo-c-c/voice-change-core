@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window size="600,336" bktrans="false" >
+	<Include source="x_common_styles" />
+	<TMAbsLayout bkcolor="#FFFFFFFF" darkbkcolor="#FF262937">
+		<HorizontalLayout xy="52,52" width="500" height="33" childvalign="vcenter">
+			<Control padding="0,0,8,0" width="20" height="20" bkimage="drawable/icon_notice_cat_cake.png"/>
+			<TMLabel text="delSoundTitle" resourcetext="true" font="24" darktextcolor="#FFFFFFFF" textcolor="#FF3D3F52"
+				   height="33" autocalcwidth="true"/>
+		</HorizontalLayout>
+		<TMLabel text="delSoundMsg" resourcetext="true" font="18" darktextcolor="#FFFFFFFF" textcolor="#FF3D3F52" xy="52,115" width="528" height="150" valign="vtop" wordbreak="true" />
+		<Button cursor="hand" xy="305,239" name="btnCancel" width="100" height="52" text="cancelText" style="btn_border_style"/>
+		<Button cursor="hand" xy="425,239" name="btnOK" width="100" height="52" text="delete" style="btn_fill_style"/>
+	</TMAbsLayout>
+</Window>

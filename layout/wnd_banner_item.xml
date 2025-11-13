@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<VerticalLayout vscrollbar="false" height="246" childalign="center">
+		<!--背景-->
+		<RoundImage name="ivBannerCover" height="246" cursor="hand" iscircle="false" radius="20"/>
+		<!--中-->
+		<RoundImage name="ivBannerCenter" width="430" height="246" iscircle="false" radius="0" float="true" floatalign="center,vcenter" mouse="false"/>
+		<!--左-->
+		<RoundImage name="ivBannerLeft" width="205" height="246" iscircle="false" radius="20" float="true" floatalign="left,bottom" mouse="false"/>
+		<!--右-->
+		<RoundImage name="ivBannerRight" width="205" height="246" iscircle="false" radius="20" float="true" floatalign="right,bottom" mouse="false"/>
+		
+	</VerticalLayout>
+</Window>

@@ -1,0 +1,426 @@
+/**
+ * Anime Styles - Global CSS
+ * 动漫风格全局样式
+ */
+
+/* ===== CSS Variables ===== */
+:root {
+    /* Colors - Primary */
+    --color-primary-light: #FFA8C5;
+    --color-primary-main: #FF6B9D;
+    --color-primary-dark: #FF4081;
+    --gradient-primary: linear-gradient(135deg, #FF6B9D 0%, #FFA8C5 100%);
+    
+    /* Colors - Secondary */
+    --color-secondary-light: #A855F7;
+    --color-secondary-main: #C471F5;
+    --color-secondary-dark: #9333EA;
+    --gradient-secondary: linear-gradient(135deg, #C471F5 0%, #A855F7 100%);
+    
+    /* Colors - Accent */
+    --color-accent-light: #7DD3FC;
+    --color-accent-main: #4FC3F7;
+    --color-accent-dark: #0EA5E9;
+    --gradient-accent: linear-gradient(135deg, #4FC3F7 0%, #7DD3FC 100%);
+    
+    /* Background */
+    --color-bg-main: #FFF5F7;
+    --color-bg-secondary: #F0F4FF;
+    --gradient-bg: linear-gradient(135deg, #FFF5F7 0%, #F0F4FF 100%);
+    --color-bg-overlay: rgba(255, 255, 255, 0.9);
+    
+    /* Card */
+    --color-card-main: rgba(255, 255, 255, 0.85);
+    --color-card-hover: rgba(255, 255, 255, 0.95);
+    --gradient-card: linear-gradient(135deg, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0.95) 100%);
+    
+    /* Text */
+    --color-text-primary: #2D3748;
+    --color-text-secondary: #718096;
+    --color-text-light: #A0AEC0;
+    --color-text-white: #FFFFFF;
+    
+    /* Status */
+    --color-success: #10B981;
+    --color-error: #EF4444;
+    --color-warning: #F59E0B;
+    --color-info: #3B82F6;
+    
+    /* Shadows */
+    --shadow-small: 0 2px 8px rgba(255, 107, 157, 0.15);
+    --shadow-medium: 0 4px 16px rgba(255, 107, 157, 0.2);
+    --shadow-large: 0 8px 32px rgba(255, 107, 157, 0.25);
+    --shadow-glow: 0 0 20px rgba(255, 107, 157, 0.4);
+    
+    /* Spacing */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-xxl: 48px;
+    
+    /* Border Radius */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 20px;
+    --radius-full: 9999px;
+    
+    /* Font Size */
+    --font-xs: 12px;
+    --font-sm: 14px;
+    --font-md: 16px;
+    --font-lg: 18px;
+    --font-xl: 20px;
+    --font-xxl: 24px;
+    --font-huge: 32px;
+    
+    /* Font Weight */
+    --weight-light: 300;
+    --weight-normal: 400;
+    --weight-medium: 500;
+    --weight-semibold: 600;
+    --weight-bold: 700;
+    
+    /* Transitions */
+    --transition-fast: 150ms ease-in-out;
+    --transition-normal: 300ms ease-in-out;
+    --transition-slow: 500ms ease-in-out;
+}
+
+/* ===== Keyframe Animations ===== */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+@keyframes glow {
+    0%, 100% {
+        box-shadow: var(--shadow-medium);
+    }
+    50% {
+        box-shadow: var(--shadow-glow);
+    }
+}
+
+/* ===== Utility Classes ===== */
+.anime-card {
+    background: var(--color-card-main);
+    backdrop-filter: blur(10px);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-medium);
+    padding: var(--spacing-lg);
+    transition: all var(--transition-normal);
+}
+
+.anime-card:hover {
+    background: var(--color-card-hover);
+    box-shadow: var(--shadow-large);
+    transform: translateY(-2px);
+}
+
+.anime-gradient-primary {
+    background: var(--gradient-primary);
+}
+
+.anime-gradient-secondary {
+    background: var(--gradient-secondary);
+}
+
+.anime-gradient-accent {
+    background: var(--gradient-accent);
+}
+
+.anime-text-gradient {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.anime-shadow-glow {
+    box-shadow: var(--shadow-glow);
+}
+
+.anime-animation-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+.anime-animation-fadeIn {
+    animation: fadeIn 0.5s ease-out forwards;
+}
+
+.anime-animation-slideIn {
+    animation: slideIn 0.5s ease-out forwards;
+}
+
+.anime-animation-scaleIn {
+    animation: scaleIn 0.3s ease-out forwards;
+}
+
+/* ===== Button Styles ===== */
+.anime-button {
+    background: var(--gradient-primary);
+    color: var(--color-text-white);
+    border: none;
+    border-radius: var(--radius-full);
+    padding: var(--spacing-sm) var(--spacing-lg);
+    font-size: var(--font-md);
+    font-weight: var(--weight-semibold);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    box-shadow: var(--shadow-small);
+    position: relative;
+    overflow: hidden;
+}
+
+.anime-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left var(--transition-slow);
+}
+
+.anime-button:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: var(--shadow-glow);
+}
+
+.anime-button:hover::before {
+    left: 100%;
+}
+
+.anime-button:active {
+    transform: translateY(0) scale(0.98);
+}
+
+.anime-button-secondary {
+    background: var(--gradient-secondary);
+}
+
+.anime-button-accent {
+    background: var(--gradient-accent);
+}
+
+.anime-button-outline {
+    background: transparent;
+    border: 2px solid var(--color-primary-main);
+    color: var(--color-primary-main);
+}
+
+.anime-button-outline:hover {
+    background: var(--gradient-primary);
+    color: var(--color-text-white);
+    border-color: transparent;
+}
+
+/* ===== Input Styles ===== */
+.anime-input {
+    width: 100%;
+    padding: var(--spacing-md);
+    border: 2px solid transparent;
+    border-radius: var(--radius-md);
+    background: var(--color-card-main);
+    color: var(--color-text-primary);
+    font-size: var(--font-md);
+    transition: all var(--transition-normal);
+    outline: none;
+}
+
+.anime-input:focus {
+    border-color: var(--color-primary-main);
+    box-shadow: 0 0 0 3px rgba(255, 107, 157, 0.1);
+    background: var(--color-card-hover);
+}
+
+.anime-input::placeholder {
+    color: var(--color-text-light);
+}
+
+/* ===== Badge Styles ===== */
+.anime-badge {
+    display: inline-block;
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--radius-full);
+    font-size: var(--font-xs);
+    font-weight: var(--weight-semibold);
+    background: var(--gradient-primary);
+    color: var(--color-text-white);
+}
+
+.anime-badge-secondary {
+    background: var(--gradient-secondary);
+}
+
+.anime-badge-success {
+    background: var(--color-success);
+}
+
+.anime-badge-error {
+    background: var(--color-error);
+}
+
+.anime-badge-warning {
+    background: var(--color-warning);
+}
+
+/* ===== Decorative Elements ===== */
+.anime-sparkle {
+    position: relative;
+}
+
+.anime-sparkle::before,
+.anime-sparkle::after {
+    content: '✨';
+    position: absolute;
+    animation: float 2s ease-in-out infinite;
+}
+
+.anime-sparkle::before {
+    top: -10px;
+    left: -10px;
+    animation-delay: 0s;
+}
+
+.anime-sparkle::after {
+    bottom: -10px;
+    right: -10px;
+    animation-delay: 1s;
+}
+
+.anime-heart {
+    position: relative;
+}
+
+.anime-heart::before {
+    content: '💖';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: var(--font-huge);
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+/* ===== Loading Spinner ===== */
+.anime-loading {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border: 4px solid var(--color-primary-light);
+    border-top-color: var(--color-primary-main);
+    border-radius: 50%;
+    animation: rotate 1s linear infinite;
+}
+
+/* ===== Scrollbar Styles ===== */
+::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-sm);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--gradient-primary);
+    border-radius: var(--radius-sm);
+    border: 2px solid var(--color-bg-secondary);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--gradient-secondary);
+}
+
+/* ===== Selection Styles ===== */
+::selection {
+    background: var(--color-primary-light);
+    color: var(--color-text-white);
+}
+
+::-moz-selection {
+    background: var(--color-primary-light);
+    color: var(--color-text-white);
+}
+

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window size="1080,849" bktrans="true" textrenderinghint="4">
+	<TMAbsLayout>
+		<Control name="ivGuideBigPhoto" xy="40,49" width="1000" height="800"/>
+		<Button name="btnClose" xy="1040,0" width="40" height="40" bkimage="drawable/guide/guide_photo_close.png" cursor="hand"/>
+	</TMAbsLayout>
+
+</Window>

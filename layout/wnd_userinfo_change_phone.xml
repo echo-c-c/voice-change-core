@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="638, 502" bktrans="true" textrenderinghint="4">
+	<Include source="x_common_styles" />
+	<TVerticalLayout themeroot="true" bkimage="file='drawable/image_message_bg.png' corner='100,100,100,100'" darkbkimage="file='drawable/image_message_bg_dark.png' corner='100,100,100,100'">
+		<VerticalLayout padding="71,50,50,71">
+			<HorizontalLayout height="53" >
+				<TLabel text="changePhoneText" resourcetext="true" font="221" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" padding="0,21,0,0"/>
+				<Control width="12" />
+				<TButton cursor="hand" name="closebtn" tooltip="closeText" resourcetext="true" padding="0,0,14,0" width="45" height="45" bkimage="file='drawable/icon_close.png'" darkbkimage="file='drawable/icon_close_white.png'"/>
+			</HorizontalLayout>
+			<Label text="dubbingAccountSyncUpdateText" resourcetext="true" padding="0,34,0,0" height="18" textcolor="#FF7D8592" font="16" />
+			<THorizontalLayout name="newPhoneLayout" visible="false" height="54" padding="0,18,13,0" bkimage="res='i_b_1a4d58fe_ffffff_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'" >
+				<THorizontalLayout width="108" height="68" bkimage="res='i_b_1a4d58fe_ffffff_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'" >
+					<Button name="areaCodeBtn" cursor="hand" text="+86" width="60" textcolor="#94919E" autocalcwidth="true" font="20" align="right"/>
+					<Button name="areaCodeArrowBtn" cursor="hand" padding="0,7,10,0" width="40" height="40" bkimage="drawable/icon_drop_down.png" />
+				</THorizontalLayout>
+				<TEdit name="newPhoneEdit" padding="12,0,0,0" tipvalue="inputNicknameTip" resourcetext="true" tipvaluecolor="#FF94919E" textpadding="18,0,18,0" bkcolor="#00000000" nativebkcolor="#00000000" height="54" font="18" textcolor="#000000" darktextcolor="#ffffff" />
+			</THorizontalLayout>
+			<HorizontalLayout height="54" padding="0,18,0,0">
+				<TEdit name="codeEdit" tipvalue="verCodeTip" resourcetext="true" tipvaluecolor="#FF94919E" textpadding="18,0,18,0" height="54" font="18" bkcolor="#00000000" nativebkcolor="#00000000" textcolor="#000000" darktextcolor="#ffffff" bkimage="res='i_b_white_gray_r10' corner='10,10,10,10'" darkbkimage="file='drawable/bg_border_dark_10.png' corner='10,10,10,10'" />
+				<Button name="sendPhoneCodeBtn" cursor="hand" padding="22,0,20,0" text="sendKeyText" resourcetext="true" width="144" height="54" bkimage="res='i_b_4d58fe_r10' corner='10,10,10,10'" hotimage="file='drawable/icon_fill_4d58fe_r10.png' corner='10,10,10,10'" textcolor="#4D58FE" disabledtextcolor="#4D58FE" font="18" />
+			</HorizontalLayout>
+			<HorizontalLayout name="oldPhoneLayout" height="18" padding="0,18,0,0" childpadding="3">
+				<TLabel text="protectAccountSecurityText" resourcetext="true" autocalcwidth="true" height="18" textcolor="#FF3D3F52" darktextcolor="#33FFFFFF" font="16" />
+				<Label name="oldPhoneLabel" text="138****0000" resourcetext="true" autocalcwidth="true" height="18" textcolor="#FF4D58FE" font="16" />
+				<TLabel text="verifyIdentityText" resourcetext="true" autocalcwidth="true" height="18" textcolor="#FF3D3F52" darktextcolor="#33FFFFFF" font="16" />
+				<Control />
+			</HorizontalLayout>
+			<HorizontalLayout name="buttonLayout" height="52" padding="0,115,20,0" >
+				<Control />
+				<Button cursor="hand" name="nextOrSaveBtn" width="100" height="52" text="nextText" style="btn_fill_style"/>
+			</HorizontalLayout>
+		</VerticalLayout>
+	</TVerticalLayout>
+</Window>

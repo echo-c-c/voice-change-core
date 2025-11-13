@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="788,596" bktrans="true" textrenderinghint="4">
+	<TMAbsLayout bkimage="file='drawable/bg_white_15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_r15.png' corner='15,15,15,15'">
+		<TMLabel xy="32,32" width="200" height="32" text="detail" resourcetext="true" font="2801" textcolor="textmain"/>
+		<TMButton cursor="hand" name="btnClose" xy="727,16" width="45" height="45" bkimage="drawable/icon_close.png" darkbkimage="drawable/icon_close_white.png" />
+
+		<TMAbsLayout xy="35,90" width="718" height="381" bkimage="drawable/icon_email_info_bg.png">
+			<TMLabel name="tvTitle" xy="31,29" width="680" height="24" font="2002" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" endellipsis="true"/>
+			<TMRichEdit xy="31,74" width="670" height="139"  bkcolor="#00000000" nativebkcolor="#00000000" vscrollbar="true" vbarstyle="halo" autovscroll="false" readonly="true" autocalcheight="true" name="tvDesc" font="18" textcolor="#FF5A5666" darktextcolor="#FF94919E" wordbreak="true"/>
+		</TMAbsLayout>
+		<HorizontalScrollBar hscrollbar="true" hbarstyle="halo" childalign="center" xy="35,338" width="718" height="140" name="hlList">
+
+		</HorizontalScrollBar>
+		<TMButton name="btnGo" xy="315,508" width="158" height="52" valign="center" align="center" showhtml="true"
+							darkdisabledimage="file='drawable/bg_BFBDC5_r10_a30.png' corner='12,12,12,12'"
+							normalimage="file='drawable/icon_4d58fe_r10.png' corner='12,12,12,12'"
+							disabledimage="file='drawable/icon_bfbec6_r10.png' corner='12,12,12,12'"
+							hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'"
+							text="pickup" cursor="hand" visible="false"
+							resourcetext="true" font="20" textcolor="#FFFFFFFF" disabledtextcolor="#FFFFFFFF" darkdisabledtextcolor="#FF94919E"/>
+	</TMAbsLayout>
+</Window>

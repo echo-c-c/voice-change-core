@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="500, 300" bktrans="true" textrenderinghint="4">
+	<VerticalLayout childalign="center" childvalign="vcenter">
+		<Label name="messageLabel" textpadding="20,10,20,10" text="content" resourcetext="true" font="2002" textcolor="#F0AA2C" autocalcwidth="true" align="center" bkimage="res='i_b_white_gray_r10' corner='10,10,10,10'"/>
+	</VerticalLayout>
+</Window>

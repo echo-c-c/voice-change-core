@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<THorizontalLayout childvalign="vcenter" bkimage="file='drawable/icon_1a4d58fe_r10.png' corner='10,10,10,10'">
+		<BkImgAnimUI  name="animPlayLeft" width="46" height="29" imgPrefix="drawable/sound_play/sound_play" totalFrame="12" duration="1000" padding="20,0,0,0"/>
+		<TLabel name="tvSoundName" font="20" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" text="test" padding="20,0,20,0"/>
+		<PlayButton name="btnSoundPlay" width="46" height="46" playimage="drawable/play_normal_46.png" playhotimage="drawable/play_hot_46.png" stopimage="drawable/stop_normal_46.png" stophotimage="drawable/stop_hot_46.png"/>
+		<BkImgAnimUI name="animPlayRight" width="46" height="29" autoplay="false" imgPrefix="drawable/sound_play/sound_play" totalFrame="12" duration="1000" padding="20,0,20,0"/>
+	</THorizontalLayout>
+</Window>

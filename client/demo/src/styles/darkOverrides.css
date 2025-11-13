@@ -1,0 +1,348 @@
+/*
+ * Dark Modern Theme Overrides
+ * 站点统一深色现代风格（仅UI覆盖，不改动功能逻辑）
+ * 依赖 modernTheme.css 的变量。
+ */
+
+/* ===== 全局基础色优化 ===== */
+:root {
+  /* 深蓝为主，辅以紫色与白色 */
+  --color-primary: #2563EB;        /* Deep Blue */
+  --color-primary-dark: #1E40AF;   /* Darker Blue */
+  --color-primary-light: #3B82F6;  /* Light Blue */
+  --color-accent-purple: #7C3AED;  /* Purple Accent */
+  --color-accent-purple-dark: #5B21B6;
+}
+body {
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+/* 移除“更多操作”区块：
+   1) 作为最后一个区块
+   2) 或者该区块只有标题没有内容（MoreActionArea 返回空导致）
+*/
+.page-container > .setting-section:last-of-type { display: none !important; }
+.page-container > .setting-section:has(> .setting-section-title):not(:has(> *:not(.setting-section-title))) {
+  display: none !important;
+}
+
+/* 清理设置卡片内层任何浅色背景 */
+.setting-section .config-area,
+.setting-section .config-sub-area,
+.setting-section .config-sub-area-control,
+.setting-section .config-sub-area-control-field,
+.setting-section .config-sub-area-buttons {
+  background: transparent !important;
+}
+
+/* ===== 卡片/分区（设置页等） ===== */
+.setting-section,
+.modern-card {
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+.setting-section:hover,
+.modern-card:hover {
+  background: var(--color-card-hover);
+  border-color: var(--color-border-light);
+}
+
+.setting-section-title,
+.page-header h2 {
+  color: var(--color-text-primary);
+}
+
+/* 设置区内文字默认提升对比度 */
+.setting-section .config-sub-area-control-title,
+.setting-section .character-area-control-title,
+.setting-section .character-area-text,
+.setting-section label,
+.setting-section .setting-row label {
+  color: var(--color-text-primary) !important;
+  font-weight: var(--weight-semibold) !important;
+  letter-spacing: 0.2px;
+}
+.setting-section .setting-section-title { color: var(--color-text-primary) !important; font-weight: var(--weight-bold) !important; }
+
+/* 提升整体可读性 */
+.setting-section { color: var(--color-text-primary) !important; }
+.setting-section .setting-row .control { color: var(--color-text-primary) !important; }
+
+/* ===== 按钮（统一去粉色/渐变） ===== */
+/* 动漫/区域按钮统一为中性深色，减少刺眼的主色填充 */
+.anime-button,
+.character-area-button,
+.model-slot-button,
+.config-sub-area-button,
+.belongings-button {
+  background: var(--color-bg-tertiary) !important;
+  color: var(--color-text-primary) !important;
+  border: 1px solid var(--color-border) !important;
+  border-radius: var(--radius-md) !important;
+  padding: 8px 14px !important;
+  font-size: var(--font-md) !important;
+  font-weight: var(--weight-medium) !important;
+  cursor: pointer !important;
+  box-shadow: var(--shadow-sm) !important;
+  transition: none !important;
+}
+.anime-button::before { display: none !important; content: none !important; }
+.anime-button:hover,
+.character-area-button:hover,
+.model-slot-button:hover,
+.config-sub-area-button:hover,
+.belongings-button:hover {
+  background: var(--color-bg-elevated) !important;
+  border-color: var(--color-border-light) !important;
+  box-shadow: var(--shadow-sm) !important;
+  transform: none !important;
+}
+.anime-button:active,
+.character-area-button:active,
+.model-slot-button:active,
+.config-sub-area-button:active,
+.belongings-button:active {
+  transform: none !important;
+}
+.anime-button:disabled,
+.character-area-button:disabled,
+.model-slot-button:disabled,
+.config-sub-area-button:disabled,
+.belongings-button:disabled {
+  background: var(--color-bg-tertiary);
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* 其它动漫风按钮别名 */
+.anime-button-secondary { background: var(--color-bg-tertiary) !important; color: var(--color-text-primary) !important; box-shadow:none !important; }
+.anime-button-accent { background: var(--color-primary-dark) !important; color: var(--color-text-white) !important; box-shadow:none !important; }
+.anime-button-outline { background: transparent !important; color: var(--color-text-primary) !important; border: 1px solid var(--color-border) !important; box-shadow:none !important; }
+
+/* Toggle 风格按钮（激活态用主色） */
+.character-area-toggle-button,
+.config-sub-area-control-field-screen-select-button {
+  background: var(--color-bg-tertiary) !important;
+  color: var(--color-text-primary) !important;
+  border: 1px solid var(--color-border) !important;
+  border-radius: var(--radius-md) !important;
+  transition: none !important;
+}
+.character-area-toggle-button:hover,
+.config-sub-area-control-field-screen-select-button:hover {
+  border-color: var(--color-border-light) !important;
+}
+.character-area-toggle-button-active,
+.config-sub-area-control-field-screen-select-button-active {
+  background: linear-gradient(0deg, var(--color-primary-dark), var(--color-primary));
+  color: var(--color-text-white) !important;
+  border-color: var(--color-primary-dark) !important;
+  transition: none !important;
+}
+
+/* 去除历史粉色边框/背景（#faa/#fdd/#f66/#844 等） */
+.character-area-button:hover,
+.model-slot-button:hover,
+.config-sub-area-button:hover {
+  border-color: var(--color-primary-light) !important;
+}
+.character-area-control-passthru-button-active {
+  background: var(--color-primary-alpha) !important;
+}
+
+/* ===== 下拉框（全站统一深色样式） ===== */
+/* 基础下拉：统一深色、定制箭头、聚焦描边 */
+select,
+.body-select,
+.body-select-50,
+.config-sub-area-control-field-auido-io-select,
+.config-sub-area-control-field-auido-io-filter {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-color: var(--color-bg-tertiary);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 8px 36px 8px 12px;
+  outline: none;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast);
+  background-image: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="%23E5E5E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"%3E%3Cpolyline points="6 9 12 15 18 9"%3E%3C/polyline%3E%3C/svg%3E');
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 18px;
+}
+select:hover,
+.body-select:hover,
+.body-select-50:hover,
+.config-sub-area-control-field-auido-io-select:hover,
+.config-sub-area-control-field-auido-io-filter:hover {
+  border-color: var(--color-border-light);
+}
+select:focus,
+.body-select:focus,
+.body-select-50:focus,
+.config-sub-area-control-field-auido-io-select:focus,
+.config-sub-area-control-field-auido-io-filter:focus {
+  border-color: var(--color-border-focus);
+  box-shadow: 0 0 0 2px var(--color-primary-alpha);
+}
+/* 选项文本（部分浏览器生效） */
+select option {
+  background: var(--color-bg-tertiary);
+  color: var(--color-text-primary);
+}
+select option:checked { background: var(--color-primary-dark); color: var(--color-text-white); }
+select option:hover { background: var(--color-bg-elevated); }
+
+/* 修正旧的白底按钮与浅色状态（body-button 系列） */
+.body-button,
+.body-button-disabled,
+.body-button-active,
+.body-button-stanby {
+  border: 1px solid var(--color-border) !important;
+  border-radius: var(--radius-md) !important;
+  background: var(--color-bg-tertiary) !important;
+  color: var(--color-text-primary) !important;
+}
+.body-button-active { background: var(--color-primary) !important; color: var(--color-text-white) !important; border-color: var(--color-primary-dark) !important; }
+.body-button-stanby { background: var(--color-bg-tertiary) !important; }
+.body-button-disabled { background: var(--color-bg-tertiary) !important; color: var(--color-text-disabled) !important; }
+
+/* 调整单选、复选、滑块主题色为深蓝/紫色 */
+input[type="radio"],
+input[type="checkbox"],
+input[type="range"] {
+  accent-color: var(--color-primary) !important;
+}
+
+/* 去除任意 hover 变白的动画/高光 */
+.anime-button:hover::before,
+.anime-button::after { display: none !important; content: none !important; }
+.config-sub-area-button:hover { background: var(--color-bg-elevated) !important; }
+
+/* 修正红色/粉色强调类为紫色强调 */
+.select-option-red { color: var(--color-accent-purple) !important; }
+
+/* ===== 音频控件尽可能深色化 ===== */
+audio::-webkit-media-controls-panel { background-color: var(--color-bg-tertiary) !important; color: var(--color-text-primary) !important; }
+audio::-webkit-media-controls-enclosure { background-color: var(--color-bg-tertiary) !important; }
+audio { background-color: var(--color-bg-tertiary) !important; color: var(--color-text-primary) !important; }
+
+/* 修正旧样式把 select 文本设为深色的问题 */
+.body-select,
+.body-select-50 {
+  color: var(--color-text-primary) !important;
+}
+
+/* 进阶美化：更紧凑的现代下拉（可选类） */
+.select-modern {
+  min-height: 36px;
+  line-height: 36px;
+  padding: 6px 36px 6px 12px !important;
+  border-radius: 8px !important;
+}
+
+/* 隐藏音频模式切换（客户端/服务器单选） */
+.config-sub-area-noise-container .config-sub-area-noise-checkbox-container { display: none !important; }
+
+/* ===== 表单输入统一深色（保持功能不变） ===== */
+input[type="text"],
+input[type="number"],
+input[type="password"],
+textarea {
+  background: var(--color-bg-tertiary);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 8px 10px;
+  outline: none;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+input:focus,
+textarea:focus {
+  border-color: var(--color-border-focus);
+  box-shadow: 0 0 0 2px var(--color-primary-alpha);
+}
+
+/* 动漫风输入统一暗色 */
+.anime-input { background: var(--color-bg-tertiary) !important; color: var(--color-text-primary) !important; border: 1px solid var(--color-border) !important; }
+.anime-input:focus { border-color: var(--color-border-focus) !important; box-shadow: 0 0 0 2px var(--color-primary-alpha) !important; }
+
+/* ===== 浮动控制面板按钮统一（右下角） ===== */
+.floating-control-panel button,
+.floating-control-panel .modern-button {
+  background: var(--color-primary);
+  color: var(--color-text-white);
+  border: 1px solid transparent;
+}
+.floating-control-panel button:hover,
+.floating-control-panel .modern-button:hover {
+  background: var(--color-primary-dark);
+}
+
+/* ===== 微调：分割线、滚动条对比 ===== */
+.divider-horizontal, .divider-vertical { background: var(--color-border); }
+.content-area::-webkit-scrollbar-thumb { background: var(--color-border); }
+
+/* ===== 兼容：覆盖动漫风渐变/卡片为深色 ===== */
+.anime-card { background: var(--color-card-bg) !important; border: 1px solid var(--color-card-border) !important; box-shadow: var(--shadow-sm) !important; }
+.anime-card:hover { background: var(--color-card-hover) !important; }
+.anime-gradient-primary,
+.anime-gradient-secondary,
+.anime-gradient-accent,
+.anime-text-gradient {
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  -webkit-text-fill-color: inherit !important;
+  color: var(--color-text-primary) !important;
+}
+
+/* ===== 浮动面板按钮（移除悬浮变白、统一深蓝/中性） ===== */
+.vc-btn {
+  background: var(--color-bg-tertiary) !important;
+  color: var(--color-text-primary) !important;
+  border: 2px solid var(--select-border-focus) !important;
+  border-radius: var(--radius-md) !important;
+  font-size: var(--font-md) !important;
+  font-weight: var(--weight-semibold) !important;
+  box-shadow: var(--shadow-sm) !important;
+  transition: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 8px 16px !important;
+}
+.vc-btn:hover { background: var(--color-bg-elevated) !important; border-color: var(--color-border-light) !important; }
+.vc-btn-primary { background: var(--color-primary-dark) !important; color: var(--color-text-white) !important; border-color: var(--select-border-focus) !important; }
+.vc-btn-primary:hover { background: var(--color-primary) !important; }
+.vc-btn-danger { background: #B91C1C !important; color: var(--color-text-white) !important; border-color: var(--select-border-focus) !important; }
+.vc-btn-secondary { background: transparent !important; color: var(--color-text-primary) !important; border-color: var(--select-border-focus) !important; }
+.vc-btn-success { background: #0E9F6E !important; color: var(--color-text-white) !important; border-color: #0B7F58 !important; }
+
+/* 让变声主区按钮长度为容器的一半（两列布局） */
+.character-area-control-buttons { flex-wrap: wrap !important; justify-content: center !important; }
+.character-area-control-buttons .vc-btn { flex: 0 0 calc(50% - 12px) !important; max-width: 50% !important; }
+.config-sub-area-buttons .vc-btn { flex: 0 0 calc(50% - 12px) !important; max-width: 50% !important; }
+
+/* 兜底：把旧的纯文字按钮也加上外框（不改逻辑） */
+.config-sub-area-button,
+.character-area-button {
+  background: transparent !important;
+  color: var(--color-text-primary) !important;
+  border: 2px solid var(--select-border-focus) !important;
+  border-radius: var(--radius-md) !important;
+  padding: 8px 16px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+@media (max-width: 768px) {
+  .character-area-control-buttons .vc-btn,
+  .config-sub-area-buttons .vc-btn { flex-basis: 100% !important; max-width: 100% !important; }
+}

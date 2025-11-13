@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="638, 360" bktrans="true" textrenderinghint="4">
+	<Include source="x_common_styles" />
+	<TVerticalLayout themeroot="true" inset="36,40,30,30" bkimage="file='drawable/bg_white_15.png' corner='15,15,15,15'" darkbkimage="file='drawable/bg_dark_r15.png' corner='15,15,15,15'">
+		<HorizontalLayout height="30">
+			<TLabel name="titleLabel" text="messageBoxTitleText" resourcetext="true" autocalcwidth="true" font="221" height="30" textcolor="#3D3F52" darktextcolor="#ffffff"/>
+			<TLabel name="titleIconLabel" visible="false" bkimage="file='drawable/icon_notice_cat_cake.png'" padding="12,5,0,0" width="20" height="20" textcolor="#000000" darktextcolor="#ffffff"/>
+		</HorizontalLayout>
+		<TButton cursor="hand" name="closebtn" tooltip="closeText" width="45" height="45" float="true" pos="570, 20, 615, 65" resourcetext="true" normalimage="file='drawable/icon_close.png'" darknormalimage="file='drawable/icon_close_white.png'" />
+		<TLabel name="contentLabel" text="messageBoxContentText" wordbreak="true" width="580" height="200" font="18" textcolor="#FF010101" darktextcolor="#ffffff"/>
+		<HorizontalLayout name="buttonLayout" height="52" childalign="right">
+			<Button name="leftBtn" cursor="hand" text="okText" textpadding="10,0,10,0" autocalcwidth="true" minwidth="120" height="52" align="center" style="btn_border_style"/>
+			<Button name="rightBtn" cursor="hand" padding="16,0,0,0" text="cancelText" textpadding="10,0,10,0" autocalcwidth="true" minwidth="120" height="52" align="center" style="btn_fill_style"/>
+		</HorizontalLayout>
+	</TVerticalLayout>
+</Window>

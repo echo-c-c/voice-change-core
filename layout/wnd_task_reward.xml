@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="647, 657" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout themeroot="true" name="rootLayout" inset="20,60,20,30" childalign="center" bkimage="drawable/task/icon_sign_in_tip_bg.png" darkbkimage="drawable/task/icon_sign_in_tip_bg_dark.png">
+
+		<Control name="rewardImage" width="404" height="222" bkimage="drawable/task/icon_sign_in_tip_top.png"/>
+
+		<TLabel name="rewardTypeLabel" font="30" text="claimSuccessText" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" autocalcwidth="true" padding="0,10,0,0" showHtml="true"/>
+
+		<!--任务奖励/签到-->
+		<HorizontalLayout name="rewardLayout" width="463" height="124" inset="20,0,20,0" padding="0,30,0,0" childalign="center" childvalign="vcenter" bkimage="drawable/task/icon_sign_in_tip_mid.png">
+			<TLabel name="rewardInfoLabel" height="34" font="24" text="totalText" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" autocalcwidth="true" padding="0,0,10,0" resourcetext="true" valign="vcenter"/>
+			<Label name="totalCoinLabel" height="36" font="28" text="+0" resourcetext="true" autocalcwidth="true" textcolor="#FFE28113" padding="30,0,0,0" textpadding="40,0,0,0" foreimage="file='drawable/task/icon_d_coin_36.png' dest='0,0,36,36'"/>
+		</HorizontalLayout>
+
+		<!--补签奖励-->
+		<HorizontalLayout name="makeupLayout" width="590" height="124" inset="20,0,20,0" padding="0,30,0,0" childalign="center" childvalign="vcenter" bkimage="drawable/task/icon_sign_in_tip_max.png">
+			<VerticalLayout width="350" childvalign="vcenter">
+				<HorizontalLayout height="46">
+					<TLabel height="40" font="24" text="makeupText" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" autocalcwidth="true" padding="0,0,10,0" resourcetext="true" valign="vcenter"/>
+					<Control/>
+					<TLabel name="tvMakupValue" height="40" width="100" font="24" text="-1" resourcetext="true" autocalcwidth="true" textcolor="#3D3F52" darktextcolor="#FF94919E" textpadding="45,0,0,0" foreimage="file='drawable/task/signIn_card_22.png' dest='0,9,36,31'"/>
+				</HorizontalLayout>
+				<HorizontalLayout  height="46">
+					<TLabel name="tvSignTitle" height="40" font="24" text="signText" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" autocalcwidth="true" padding="0,0,10,0" resourcetext="true" valign="vcenter"/>
+					<Control/>
+					<Label name="tvSignValue" height="40" width="100" font="24" text="+0" resourcetext="true" autocalcwidth="true" textcolor="#FFE28113" textpadding="45,0,0,0" foreimage="file='drawable/task/icon_d_coin_24.png' dest='5,8,29,32'"/>
+				</HorizontalLayout>
+			</VerticalLayout>
+			<VerticalLayout width="160" childalign="center" childvalign="vcenter" padding="30,0,0,0">
+				<Label name="tvTotalValue" height="36" font="28" text="+0" resourcetext="true" autocalcwidth="true" textcolor="#FFE28113" textpadding="40,0,0,0" foreimage="file='drawable/task/icon_d_coin_36.png' dest='0,0,36,36'"/>
+				<TLabel height="34" font="24" text="totalText" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" autocalcwidth="true" padding="0,10,0,0" resourcetext="true" valign="vcenter"/>
+			</VerticalLayout>
+		</HorizontalLayout>
+
+		<VerticalLayout childalign="center" childvalign="vcenter" padding="0,30,0,0">
+			<Button name="excellentBtn" width="266" height="52" cursor="hand" textcolor="#ffffffff" font="20" text="excellentText" resourcetext="true" bkimage="file='drawable/icon_4d58fe_r10.png' corner='10,10,10,10'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'"/>
+		</VerticalLayout>
+	</TVerticalLayout>
+</Window>

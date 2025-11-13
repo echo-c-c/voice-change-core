@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="692, 460" bktrans="true" textrenderinghint="4">
+	<VerticalLayout bkimage="file='drawable/image_message_bg.png' corner='100,100,100,100'">
+		<VerticalLayout padding="30,20,30,20">
+			<HorizontalLayout height="260" padding="10,0,20,20">
+				<!--左边音色头像-->
+				<VerticalLayout width="250" height="250" childalign="center" childvalign="vcenter">
+					<!--音色图-->
+					<UrlImage name="voiceCoverImage" width="236" height="236" padding="7,7,7,7"/>
+					<!--边框-->
+					<Button name="voiceBorderImage" cursor="hand" width="236" height="236" float="true" pos="7,7,243,243" bkimage="file='drawable/icon_square_info_bg.png' corner='10,10,10,10'"/>
+					<PlayButton name="voicePlayBtn" float="true" pos ="194,20,228,54"/>
+				</VerticalLayout>
+
+				<!--右边音色信息-->
+				<VerticalLayout height="210" padding="10,36,0,0">
+					<HorizontalLayout height="30">
+						<!--音色名-->
+						<Label name="voiceNameLabel" height="26" font="20" valign="vcenter" autocalcwidth="true" padding="0,0,0,6"/>
+						<!--热度-->
+						<TipButton name="voidHotLabel" height="26" font="16" textpadding="22,0,10,0" autocalcwidth="true" foreimage="file='drawable/icon_square_item_hot_bg.png' dest='6,6,18,20'"/>
+						<Control/>
+					</HorizontalLayout>
+
+					<!--音色标签-->
+					<HorizontalLayout name="voiceTagLayout1" height="30" childvalign="vcenter" childpadding="5" width="352"></HorizontalLayout>
+					<HorizontalLayout name="voiceTagLayout2" height="30" childvalign="vcenter" childpadding="5" width="322" visible="false"></HorizontalLayout>
+
+					<!--音色描述-->
+					<Label name="voiceDescription" font="16" valign="vcenter" wordbreak="true" textcolor="#FF999999" />
+
+					<HorizontalLayout height="52" childvalign="vcenter" padding="0,10,0,0">
+						<!--试用券-->
+						<HorizontalLayout name="ticketUseLayout" height="52" width="110" childalign="center" childvalign="vcenter" padding="0,0,10,0" visible="false">
+							<Button name="ticketUseBtn" height="52" width="110" normalimage="file='drawable/icon_border_4d58fe_r10.png' corner='10,10,10,10'" hotimage="file='drawable/icon_fill_4d58fe_r10.png' corner='10,10,10,10'" float="true" cursor="hand"/>
+							<Control height="39" width="58" bkimage="drawable/ticket/ticket_logo_price.png" mouse="false"/>
+							<Label name="ticketNum" width="20" height="39" text="x1" font="2002" textcolor="#4D58FE" mouse="false"/>
+						</HorizontalLayout>
+						<!--试用券倒计时-->
+						<Countdown name="ticketCountdownBtn" height="52" width="110" normalimage="file='drawable/icon_border_4d58fe_r10.png' corner='10,10,10,10'" hotimage="file='drawable/icon_fill_4d58fe_r10.png' corner='10,10,10,10'" cursor="hand" textcolor="#4d58fe" font="18" textpadding="22,0,0,0" foreimage="file='drawable/icon_free_time.png' dest='16,17,34,35'" padding="0,0,10,0" visible="false"/>
+						<!--购买-->
+						<IconButton name="voiceBuyBtn" width="340" height="52" font="18" textcolor="#ffffffff" disabledtextcolor="#ffffffff" icon="drawable/icon_cat_cake.png" normalimage="file='drawable/icon_4d58fe_r10.png' corner='10,10,10,10'" hotimage="file='drawable/icon_4d58fe_hot_r10.png' corner='10,10,10,10'" disabledimage="res='i_4d58fe_disable_r10' corner='10,10,10,10'"/>
+					</HorizontalLayout>
+				</VerticalLayout>
+			</HorizontalLayout>
+
+			<!--热度tip-->
+			<HorizontalLayout name="tipLayout" width="340" height="100" float="true" childalign="right" visible="false">
+				<Label name="voiceHotTip" height="40" font="16" textpadding="10,0,10,6" padding="0,0,0,0" valign="vcenter" autocalcwidth="true" textcolor="#ffffffff" bkimage="file='drawable/bg_tip_right.png' corner='10,10,10,10'"/>
+			</HorizontalLayout>
+
+			<!--关闭-->
+			<Button cursor="hand" name="closebtn" tooltip="closeText" resourcetext="true" width="45" height="45" float="true" floatalign="right" normalimage="file='drawable/icon_close.png'" />
+
+			<!--相关音色标题-->
+			<Label height="30" font="16" text="otherSpeakerText" resourcetext="true" align="left" padding="20,0,0,10"/>
+			<!--相关音色列表-->
+			<HorizontalLayout height="60" padding="20,0,15,0">
+				<HorizontalLayout name="moreSpeakerLayout" height="60" childvalign="vcenter" childpadding="20"></HorizontalLayout>
+				<Button name="moreSpeakerBtn" text="moreText" cursor="hand" resourcetext="true" width="60" height="46" font="16" textcolor="#FF777777" foreimage="file='drawable/icon_arrow_right_8_16.png' dest='52,15,60,31'" />
+			</HorizontalLayout>
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

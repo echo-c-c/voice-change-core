@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="540,620" bktrans="true" textrenderinghint="4">
+	<TVerticalLayout themeroot="true" name="filterListLayout" inset="40,40,40,40" bkimage="drawable/filter_popup_bg.png" darkbkimage="drawable/filter_popup_bg_dark.png">
+		<THorizontalLayout height="40">
+			<Control/>
+			<TLabel height="28" resourcetext="true" autocalcwidth="true" text="voiceFilter" textcolor="#FF3D3F52" darktextcolor="#FFFFFFFF" font="221" align="center"/>
+			<Control/>
+		</THorizontalLayout>
+		
+		<VerticalScrollBar name="filterScrollbar" vscrollbar="true" vbarstyle="halo" padding="0,20,0,10">
+			<TileLayoutEx name="filterTileList" height="460" vscrollbar="false" itemsize="100,142" maxheight="1000000" padding="10,0,10,0">
+			</TileLayoutEx>
+		</VerticalScrollBar>
+	</TVerticalLayout>
+</Window>

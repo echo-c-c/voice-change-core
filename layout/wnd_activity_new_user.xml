@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="1127, 985" bktrans="true" textrenderinghint="4">
+	<VerticalLayout name="rootLayout" bkimage="file='drawable/activity_new_user_bg.png'">
+		<UrlImage name="bgImage" width="1127" height="965" bkimage="file='drawable/activity_new_user_bg.png'" float="true" visible="false"/>
+		
+		<VerticalLayout padding="280,500,280,100">
+			
+			<TileLayoutEx name="activityVoiceList" vscrollbar="false" itemsize="186,220" childpadding="10" height="250">
+			</TileLayoutEx>
+
+			<Label name="chooseTipLabel" height="20" resourcetext="true" text="" font="16" textcolor="#FFE94F4F" align="center" padding="0,20,0,0"/>
+			
+			<HorizontalLayout height="410" padding="0,10,0,0">
+				<Control />
+				<UrlImage cursor="hand" name="buyBtn" width="410" height="128" resourcetext="true" bkimage="drawable/activity_new_user_buy.png"/>
+				<Control />
+			</HorizontalLayout>
+		</VerticalLayout>
+	</VerticalLayout>
+</Window>

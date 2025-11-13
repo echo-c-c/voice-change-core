@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="580, 648" bktrans="true" textrenderinghint="4">
+	<Include source="x_common_styles" />
+
+	<TVerticalLayout themeroot="true" childalign="center" inset="44,30,44,30" bkcolor="#FFFFFFFF" darkbkcolor="#FF262937">
+
+		<Control width="239" height="257" bkimage="drawable/box/box_failure.png"/>
+
+		<TButton name="closebtn" tooltip="closeText" cursor="hand" resourcetext="true" width="45" height="45" float="true" pos="520,10,565,55" bkimage="file='drawable/icon_close.png'" darkbkimage="file='drawable/icon_close_white.png'" />
+		
+		<TLabel name="tvFailureType" text="upgradeFrameworkFailure" style="tv_main_22" padding="0,30,0,28"/>
+		
+		
+		<TLabel name="tvErrorContent" style="tv_main_18" width="500" height="110" wordbreak="true"/>
+		
+		<TLabel text="upgradeErrorTip" style="tv_5a5666_18" width="500" padding="0,18,0,30"/>
+
+		<!--保存-->
+		<Button name="btnComplete" width="266" height="52" text="completeText" style="btn_fill_style"/>
+	</TVerticalLayout>
+</Window>

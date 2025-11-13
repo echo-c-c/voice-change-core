@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="828, 844" bktrans="true" textrenderinghint="4">
+	<Include source="x_common_styles" />
+
+	<TVerticalLayout themeroot="true" childalign="center" inset="44,30,44,30" bkcolor="#FFFFFFFF" darkbkcolor="#FF262937">
+		<HorizontalLayout height="40" childvalign="vcenter">
+			<TLabel text="proModeText" style="tv_main_20" font="22"/>
+			<Control />
+			<TButton name="closebtn" tooltip="closeText" cursor="hand" resourcetext="true" width="45" height="45" bkimage="file='drawable/icon_close.png'" darkbkimage="file='drawable/icon_close_white.png'" />
+		</HorizontalLayout>
+
+		<!--3个音色-->
+		<THorizontalLayout height="254" childvalign="vcenter" padding="0,22,0,0" inset="56,0,56,0" bkimage="file='drawable/bg_4d58fe_r10_a3_fill_a10.png' corner='10,10,10,10'" darkbkimage="file='drawable/bg_4d58fe_r10_a6_fill_a10.png' corner='10,10,10,10'">
+			<Speaker name="speakerOne" title="音色一"/>
+			<Control/>
+			<Speaker name="speakerTwo" title="音色二"/>
+			<Control/>
+			<Speaker name="speakerThree" title="音色三"/>
+		</THorizontalLayout>
+
+		<!--自动校准-->
+		<Button name="btnProAutoAdjust" padding="0,30,0,0" width="194" height="40" bkimage="drawable/icon_auto_adjust.png" cursor="hand"/>
+
+		<!--情感起伏-->
+		<HorizontalLayout childvalign="vcenter" height="50" padding="0,30,0,0">
+			<TLabel text="emotionText" height="28" width="80" resourcetext="true" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" font="18"/>
+			<Control/>
+			<TEdit name="editEmotionVolume" text="50" width="52" height="26" font="16" align="center" numberonly="true" maxchar="3" textcolor="#FF3D3F52" bkcolor="#00000000"  nativebkcolor="#00000000" bkimage="res='i_b_e9e9eb_white_5' corner='5,5,5,5'" darkbkimage="file='drawable/border_dark_5.png' corner='5,5,5,5'" darktextcolor="#FFCCCCCC"/>
+		</HorizontalLayout>
+		<TSlider name="sliderEmotionVolume" sendmove="true" bkimage="file='drawable/slider_bg_2.png' mask='#ffff00ff'" foreimage="drawable/slider_progress.png"  value="20" min="-30" max="30" height="16" thumbimage="drawable/slider_thumb.png" thumbsize="16, 16" darkbkimage="file='drawable/slider_bg_dark.png' mask='#ffff00ff'"/>
+		<HorizontalLayout height="30">
+			<TLabel name="tvEmotionRecommend" height="30" textcolor="#ff4d58fe" darktextcolor="#FFD9DBFF" resourcetext="true" autocalcwidth="true" font="16"/>
+		</HorizontalLayout>
+
+		<!--高音起伏-->
+		<HorizontalLayout childvalign="vcenter" height="40" padding="0,16,0,0" >
+			<TLabel text="highPitchText" height="28" width="80" resourcetext="true" textcolor="#3D3F52" darktextcolor="#FFFFFFFF" font="18"/>
+			<Control/>
+			<TEdit name="editHighPitchVolume" text="50" width="52" height="26" font="16" align="center" numberonly="true" maxchar="4" textcolor="#FF3D3F52" bkcolor="#00000000"  nativebkcolor="#00000000" bkimage="res='i_b_e9e9eb_white_5' corner='5,5,5,5'" darkbkimage="file='drawable/border_dark_5.png' corner='5,5,5,5'" darktextcolor="#FFCCCCCC"/>
+		</HorizontalLayout>
+		<TSlider name="sliderHighPitchVolume" sendmove="true" bkimage="file='drawable/slider_bg_2.png' mask='#ffff00ff'" foreimage="drawable/slider_progress.png" value="50" min="-200" max="200" height="16" thumbimage="drawable/slider_thumb.png" thumbsize="16, 16" darkbkimage="file='drawable/slider_bg_dark.png' mask='#ffff00ff'"/>
+		<HorizontalLayout height="30">
+			<TLabel name="tvHighPitchRecommend" height="30" textcolor="#ff4d58fe" darktextcolor="#FFD9DBFF" resourcetext="true" autocalcwidth="true" font="16"/>
+		</HorizontalLayout>
+
+		<Control/>
+		
+		<!--保存-->
+		<Button name="btnSaveConfig" width="200" height="52" text="saveText" style="btn_fill_style" padding="0,20,0,12"/>
+		
+		<!--对校准结果不满意?-->
+		<THorizontalLayout childalign="center" childvalign="vcenter" height="30">
+			<TLabel text="unhappyText" darktextcolor="#94919E" style="tv_main_16" font="18" autocalcwidth="true" padding="0,0,5,0"/>
+			<Button name="btnBoxClickRecord" text="clickRecordText" height="30" resourcetext="true" textcolor="#FF4d58fe" font="18" cursor="hand" autocalcwidth="true"/>
+		</THorizontalLayout>
+	</TVerticalLayout>
+</Window>

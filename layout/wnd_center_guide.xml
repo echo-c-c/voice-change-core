@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<VerticalLayout>
+		<HorizontalLayout height="60" childpadding="10" padding="48,31,0,46">
+			<Option name="optYY" cursor="hand" width="122" height="60"
+					normalimage="drawable/guide/icon_yy_normal.png"
+					hotimage="drawable/guide/icon_yy_hover.png"
+					selectedimage="drawable/guide/icon_yy_select.png" />
+			<Option name="optKook" cursor="hand" width="122" height="60"
+					normalimage="drawable/guide/icon_kook_normal.png"
+					hotimage="drawable/guide/icon_kook_hover.png"
+					selectedimage="drawable/guide/icon_kook_select.png" />
+			<Option name="optOBS" cursor="hand" width="122" height="60"
+					normalimage="drawable/guide/icon_obs_normal.png"
+					hotimage="drawable/guide/icon_obs_hover.png"
+					selectedimage="drawable/guide/icon_obs_select.png" />
+			<Option name="optCS" cursor="hand" width="122" height="60"
+					normalimage="drawable/guide/icon_cs_normal.png"
+					hotimage="drawable/guide/icon_cs_hover.png"
+					selectedimage="drawable/guide/icon_cs_select.png" />
+			<Option name="optYJWJ" cursor="hand" width="122" height="60"
+					normalimage="drawable/guide/icon_yjwj_normal.png"
+					hotimage="drawable/guide/icon_yjwj_hover.png"
+					selectedimage="drawable/guide/icon_yjwj_select.png" />
+			<Option name="optValorant" cursor="hand" width="122" height="60"
+					normalimage="drawable/guide/icon_valorant_normal.png"
+					hotimage="drawable/guide/icon_valorant_hover.png"
+					selectedimage="drawable/guide/icon_valorant_select.png" />
+			<Option name="optLOL" cursor="hand" width="122" height="60"
+					normalimage="drawable/guide/icon_lol_normal.png"
+					hotimage="drawable/guide/icon_lol_hover.png"
+					selectedimage="drawable/guide/icon_lol_select.png" />
+			<Option name="optWin" cursor="hand" width="122" height="60"
+					normalimage="drawable/guide/icon_windows_normal.png"
+					hotimage="drawable/guide/icon_windows_hover.png"
+					selectedimage="drawable/guide/icon_windows_select.png" />
+		</HorizontalLayout>
+		<TMAbsLayout width="1054" height="492" rarc="40" rbkcolor="bgmain" padding="48,0,0,0">
+			<TMAbsLayout name="talStep1" xy="38,54" width="320" height="120" rarc="40" rbkcolor="bgmain" padding="48,0,0,0" bordercolor="#FF4D58FE">
+				<TMLabel name="tvStepTitle1" xy="16,10" width="304" height="30" text="textStep1" font="2002" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#FF929297"/>
+				<TMLabel name="tvStepDesc1" valign="top" xy="16,42" width="304" height="82" text="textYYDesc1" font="16" resourcetext="true" textcolor="#FF94919E" darktextcolor="#FF595862" wordbreak="true" showhtml="true"/>
+			</TMAbsLayout>
+			<TMButton name="btnStep1" xy="38,54" width="320" height="120" cursor="hand"/>
+
+			<TMAbsLayout name="talStep2" xy="38,190" width="320" height="120" rarc="40" rbkcolor="bgmain" padding="48,0,0,0" bordercolor="#FF4D58FE">
+				<TMLabel name="tvStepTitle2" xy="16,10" width="304" height="30" text="textStep2" font="2002" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#FF929297"/>
+				<TMLabel name="tvStepDesc2" valign="top" xy="16,42" width="304" height="82" text="textYYDesc2" font="16" resourcetext="true" textcolor="#FF94919E" darktextcolor="#FF595862" wordbreak="true" showhtml="true"/>
+			</TMAbsLayout>
+			<TMButton name="btnStep2" xy="38,190" width="320" height="120" cursor="hand"/>
+
+			<TMAbsLayout name="talStep3" xy="38,326" width="320" height="120" rarc="40" rbkcolor="bgmain" padding="48,0,0,0" bordercolor="#FF4D58FE">
+				<TMLabel name="tvStepTitle3" xy="16,10" width="304" height="30" text="textStep3" font="2002" resourcetext="true" textcolor="#FF3D3F52" darktextcolor="#FF929297"/>
+				<TMLabel name="tvStepDesc3" valign="top" xy="16,42" width="304" height="82" text="textYYDesc3" font="16" resourcetext="true" textcolor="#FF94919E" darktextcolor="#FF595862" wordbreak="true" showhtml="true"/>
+			</TMAbsLayout>
+			<TMButton name="btnStep3" xy="38,326" width="320" height="120" cursor="hand"/>
+
+			<Button name="btnGuideCover" xy="456,46" width="500" height="400" richevent="true"/>
+			<Button name="btnGuideCoverHover" xy="456,46" width="500" height="400" richevent="true" visible="false" bkimage="drawable/guide/icon_guide_photo_hover.png"/>
+
+			<TMButton name="btnPreStep" xy="388,227" width="48" height="48" cursor="hand"
+					  darknormalimage="drawable/guide/icon_pre_step_dark.png" darkhotimage="drawable/guide/icon_pre_step_hover_dark.png"
+					  normalimage="drawable/guide/icon_pre_step.png" hotimage="drawable/guide/icon_pre_step_hover.png"/>
+			<TMButton name="btnNextStep" xy="976,227" width="48" height="48" cursor="hand"
+					  darknormalimage="drawable/guide/icon_next_step_dark.png" darkhotimage="drawable/guide/icon_next_step_hover_dark.png"
+					  normalimage="drawable/guide/icon_next_step.png" hotimage="drawable/guide/icon_next_step_hover.png"/>
+		</TMAbsLayout>
+	</VerticalLayout>
+</Window>

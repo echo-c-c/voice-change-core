@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window >
+	<THorizontalLayout height="30" childalign="right" bkcolor="#fff1f1f1" darkbkcolor="#ff3c3f41">
+		<Control width="32" height="32" bkimage="drawable/icon_small.png"/>
+		<TLabel name="versionTitleLabel" height="32" autocalcwidth="true" text="DubbingVC-Test  v1.0.0" textcolor="#ff000000" font="14" darktextcolor="#ffcccccc"/>
+		<Control />
+		<TButton name="minbtn" width="40" tooltip="minText" cursor="hand" resourcetext="true" normalimage="file='drawable/sys_min.png'" hotimage="file='drawable/sys_min_hover.png'" pushedimage="file='drawable/sys_min_hover.png'" darknormalimage="file='drawable/sys_min_dark.png'" darkhotimage="file='drawable/sys_min_hover_dark.png'" darkpushedimage="file='drawable/sys_min_hover_dark.png'" />
+		<TButton name="maxbtn" width="40" tooltip="maxText" cursor="hand" resourcetext="true" normalimage="file='drawable/sys_max.png'" hotimage="file='drawable/sys_max_hover.png'" pushedimage="file='drawable/sys_max_hover.png'" darknormalimage="file='drawable/sys_max_dark.png'" darkhotimage="file='drawable/sys_max_hover_dark.png'" darkpushedimage="file='drawable/sys_max_hover_dark.png'" />
+		<TButton name="restorebtn" width="40" tooltip="restoreText" resourcetext="true" cursor="hand" visible="false" normalimage="file='drawable/sys_restore.png'" hotimage="file='drawable/sys_restore_hover.png'" pushedimage="file='drawable/sys_restore_hover.png'" darknormalimage="file='drawable/sys_restore_dark.png'" darkhotimage="file='drawable/sys_restore_hover_dark.png'" darkpushedimage="file='drawable/sys_restore_hover_dark.png'" />
+		<TButton name="closebtn" width="40" tooltip="closeText" cursor="hand" resourcetext="true" normalimage="file='drawable/sys_close.png'" hotimage="file='drawable/sys_close_hover.png'" pushedimage="file='drawable/sys_close_hover.png'" darknormalimage="file='drawable/sys_close_dark.png'"/>
+	</THorizontalLayout>
+</Window>

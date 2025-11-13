@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<VerticalLayout childvalign="vcenter">
+		<Label name="xx_title" height="25" font="20" textcolor="#5A5666" align="center" padding="0,0,0,18"/>
+		<VerticalLayout childalign="center" childvalign="vcenter" height="120" width="120">
+			<RoundImage name="xx_avatar" width="120" height="120"/>
+			<Control name="xx_border" width="120" height="120" visible="false" float="true" floatalign="center,vcenter" mouse="false" bkimage="drawable/box/circle_4d58fe_120_w4.png"/>
+			<BkImgAnimUI name="xx_loadingAnim" width="120" height="120" float="true" visible="false" autoplay="false" totalFrame="40" realFrame="40" duration="1335" imgPrefix="drawable/box/loading/loading"/>
+		</VerticalLayout>
+		<Label name="xx_name" height="25" font="20" textcolor="#3D3F52" align="center" padding="0,12,0,0"/>		
+	</VerticalLayout>
+</Window>

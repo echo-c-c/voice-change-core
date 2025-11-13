@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<TopBanner name="topBanner" height="246" childalign="center">
+		<!--holder-->
+		<HorizontalLayout name="xBannerHolder"  float="0,0,1,1" childalign="center" bkimage="file='drawable/banner_bg.png' corner='20,20,20,20'">
+			<Control width="430" height="246" bkimage="drawable/banner_default.png"/>
+		</HorizontalLayout>
+		
+		<!--items-->
+		<AnimationTabLayout name="xBannerTabs" height="246">
+			
+		</AnimationTabLayout>
+
+		<!--mask-->
+		<Control name="xBannerMask" float="0,0.7,1,1" visible="false" mouse="false" bkimage="file='drawable/banner_shadow.png' corner='20,20,20,20'"/>
+		
+		<!--dots-->
+		<HorizontalLayout name="xBannerDots" width="200" height="30" childalign="center" childpadding="12" float="true" floatalign="center,bottom">
+			
+		</HorizontalLayout>
+
+		<!--dot current-->
+		<HorizontalLayout width="200" height="30" childalign="left" childpadding="12" float="true" floatalign="center,bottom" mouse="false" mousechild="false">
+			<HorizontalLayout>
+				<Button name="xCurrentDot" width="10" height="10" cursor="hand" visible="false" bkimage="drawable/dot_white.png" />
+			</HorizontalLayout>
+		</HorizontalLayout>
+	</TopBanner>
+</Window>

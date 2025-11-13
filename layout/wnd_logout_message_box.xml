@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window size="638, 360" bktrans="true" textrenderinghint="4">
+	<VerticalLayout bkimage="drawable/image_message_bg.png">
+		<VerticalLayout padding="19,19,19,19">
+			<HorizontalLayout float="true" pos="52,52,0,0" width="300" height="30">
+				<Label name="titleLabel" text="messageBoxTitleText" resourcetext="true" autocalcwidth="true" font="221" height="30" textcolor="#3D3F52" />
+				<Label name="titleIconLabel" bkimage="file='drawable/icon_notice_cat_cake.png'" padding="12,5,0,0" width="20" height="20" />
+			</HorizontalLayout>
+			<Label name="contentLabel" text="otherDeviceLoginText" resourcetext="true" wordbreak="true" float="true" pos="52,117,450,60" width="450" height="60" font="18" textcolor="#FF010101" />
+			<Button cursor="hand" name="okBtn" text="okText" resourcetext="true" textcolor="#FFFFFF" float="true" pos="448,218,120,52" width="120" height="52" bkimage="res='i_4d58fe_r10' corner='10,10,10,10'" align="center" font="20"/>
+		</VerticalLayout>
+
+	</VerticalLayout>
+</Window>

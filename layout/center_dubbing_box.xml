@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window>
+	<Include source="x_common_styles" />
+	<TVerticalLayout name="boxRootLayout" themeroot="true" childalign="center" bkcolor="#FFF4F5FF" darkbkcolor="#FF181922">
+		<!--连接盒子后的顶部-->
+		<THorizontalLayout name="homeTopLayout" height="84" visible="false" childvalign="vcenter" bkcolor="#ffffffff" darkbkcolor="#FF262937">
+			<Control/>
+			<Control width="76" height="40"/>
+			<TControl width="291" height="42" padding="28,0,28,0" bkimage="drawable/box/box_icon.png" darkbkimage="drawable/box/box_icon_dark.png"/>
+			<BatteryView name="viewBattery" width="76" height="40" text="100%" font="20" textpadding="0,0,8,0" bkimage="drawable/box/battery.png" darkbkimage="drawable/box/battery_dark.png"/>
+			<Control/>
+			<TButton name="btnBackHome" style="btn_5a5666_20" width="80" visible="false" text="返回" float="true" pos="20,22,100,62" textpadding="10,0,0,0" foreimage="file='drawable/box/back_5a5666.png' dest='0,8,24,32'" hotforeimage="file='drawable/box/back_theme.png' dest='0,8,24,32'" darkforeimage="file='drawable/box/back_94919e.png' dest='0,8,24,32'" darkhotforeimage="file='drawable/box/back_white.png' dest='0,8,24,32'"/>
+			<TButton name="btnHideDubbingBox" style="btn_5a5666_20" width="100" text="收起" float="true" floatalign="right,vcenter" foreimage="file='drawable/box/exit_box.png' dest='0,8,24,32'" hotforeimage="file='drawable/box/exit_box_hot.png' dest='0,8,24,32'" darkforeimage="file='drawable/box/exit_box_dark.png' dest='0,8,24,32'" darkhotforeimage="file='drawable/box/exit_box_white.png' dest='0,8,24,32'"/>
+		</THorizontalLayout>
+		<Control height="1" bkcolor="#1AE9E9EB"/>
+
+		<!--二级界面标题和SN-->
+		<THorizontalLayout name="boxSNLayout" width="952" height="84" visible="false" childvalign="vcenter">
+			<TLabel name="tvSubject" style="tv_5a5666_w_20"/>
+			<Control/>
+			<TLabel name="tvBoxSN" style="tv_5a5666_w_16" text="设备SN序列号:000000000"/>
+		</THorizontalLayout>
+		
+		<TTabLayout name="boxTabLayout" selectedid="0">
+			<!--0未连接首页-->
+			<VerticalLayout>
+				<Include source="layout/box/box_disconnect.xml" />
+			</VerticalLayout>
+			
+			<!--1已连接首页-->
+			<TVerticalLayout>
+				<Include source="layout/box/box_home.xml" />
+			</TVerticalLayout>
+			
+			<!--2盒子音色配置-->
+			<VerticalLayout childalign="center">
+				<Include source="layout/box/box_speaker_config.xml" />
+			</VerticalLayout>
+			
+			<!--3连接蓝牙耳机-->
+			<VerticalLayout childalign="center">
+				<Include source="layout/box/box_bluetooth_connect.xml" />
+			</VerticalLayout>
+			
+			<!--4Pro模式-->
+			<VerticalLayout childalign="center">
+				<Include source="layout/box/box_pro_mode.xml" />
+			</VerticalLayout>
+			
+			<!--5固件升级-->
+			<VerticalLayout childalign="center">
+				<Include source="layout/box/box_framework_upgrade.xml" />
+			</VerticalLayout>
+			
+			<!--6恢复出厂设置-->
+			<VerticalLayout childalign="center">
+				<Include source="layout/box/box_framework_reset.xml" />
+			</VerticalLayout>
+			
+			<!--7使用教程-->
+			<VerticalLayout>
+				<Include source="layout/box/box_use_tutorials.xml" />
+			</VerticalLayout>
+		</TTabLayout>
+
+
+		<!--未连接盒子的顶部收起-->
+		<THorizontalLayout name="disTopLayout" width="300" height="200" childalign="right" inset="0,48,84,0" float="true" floatalign="top,right" mouse="false">
+			<Button name="btnHideDubbingBox" width="178" height="68" cursor="hand" normalimage="drawable/box/hide_box_normal.png" hotimage="drawable/box/hide_box_hot.png"/>
+		</THorizontalLayout>
+	</TVerticalLayout>
+</Window>
