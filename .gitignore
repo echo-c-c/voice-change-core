@@ -23,6 +23,13 @@ upload_dir/
 # 模型文件（太大，不提交）
 pretrain/*.pt
 pretrain/*.onnx
+# 递归忽略预训练模型（子目录）
+pretrain/**/*.pt
+pretrain/**/*.onnx
+# 服务端预训练权重与ONNX
+server/pretrain/
+server/pretrain/**/*.onnx
+server/pretrain/**/*.pt
 model_dir/
 
 # 编辑器
